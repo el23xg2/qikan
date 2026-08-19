@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+  <action_types>
+
+
+
+<action name="act_chariot_stand_for_movement_data"/>
+<action name="act_chariot_stand_1"/>
+<action name="act_chariot_idle_1" type="actt_idle" />
+<action name="act_chariot_forward_walk_stand" />
+<action name="act_chariot_forward_walk" />
+<action name="act_chariot_forward_walk_strafe_right" />
+<action name="act_chariot_forward_walk_strafe_left" />
+<action name="act_chariot_forward_trot_stand" />
+<action name="act_chariot_forward_trot" />
+<action name="act_chariot_forward_trot_strafe_right" />
+<action name="act_chariot_forward_trot_strafe_left" />
+<action name="act_chariot_forward_canter_stand" />
+<action name="act_chariot_forward_canter" />
+<action name="act_chariot_forward_canter_strafe_right" />
+<action name="act_chariot_forward_canter_strafe_left" />
+<action name="act_chariot_forward_gallop_left_foot_stand" />
+<action name="act_chariot_forward_gallop_left_foot" />
+<action name="act_chariot_forward_gallop_right_foot_stand" />
+<action name="act_chariot_forward_gallop_right_foot" />
+<action name="act_chariot_turn_right" />
+<action name="act_chariot_turn_left" />
+<action name="act_chariot_backward_walk_stand" />
+<action name="act_chariot_backward_walk" />
+<action type="actt_mount" name="act_mount_chariot_from_left"/>
+<action type="actt_mount" name="act_mount_chariot_fast_from_left"/>
+<action type="actt_mount" name="act_mount_chariot_from_right"/>
+<action type="actt_mount" name="act_mount_chariot_fast_from_right"/>
+
+
+
+
+	  <action name="act_assassin_perform"/>
+	  <action name="act_assassin_victim"/>
+
+	  <action name="act_dual_ready_thrust_1h" type="actt_ready_melee" usage_direction="ud_attack_down" action_stage="as_attack_ready" />
+	  <action name="act_dual_quick_release_thrust_1h" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+	  <action name="act_dual_quick_release_thrust_1h_balanced" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+	  <action name="act_dual_release_thrust_1h" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+	  <action name="act_dual_release_thrust_1h_balanced" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+	  <action name="act_dual_quick_blocked_thrust_1h" type="actt_blocked_melee" usage_direction="ud_attack_down" />
+	  <action name="act_dual_quick_blocked_thrust_1h_balanced" type="actt_blocked_melee" usage_direction="ud_attack_down" />
+	  <action name="act_dual_blocked_thrust_1h" type="actt_blocked_melee" usage_direction="ud_attack_down" />
+	  <action name="act_dual_blocked_thrust_1h_balanced" type="actt_blocked_melee" usage_direction="ud_attack_down" />
+	  <action name="act_dual_stuck_thrust_1h" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+	  <action name="act_dual_stuck_quick_thrust_1h" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+	  <action name="act_dual_ready_thrust_1h_left_stance" type="actt_ready_melee" usage_direction="ud_attack_down" action_stage="as_attack_ready" />
+	  <action name="act_dual_quick_release_thrust_1h_left_stance" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+	  <action name="act_dual_quick_release_thrust_1h_balanced_left_stance" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+	  <action name="act_dual_release_thrust_1h_left_stance" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+	  <action name="act_dual_release_thrust_1h_balanced_left_stance" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+	  <action name="act_dual_quick_blocked_thrust_1h_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_down" />
+	  <action name="act_dual_quick_blocked_thrust_1h_balanced_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_down" />
+	  <action name="act_dual_blocked_thrust_1h_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_down" />
+	  <action name="act_dual_blocked_thrust_1h_balanced_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_down" />
+	  <action name="act_dual_stuck_thrust_1h_left_stance" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+	  <action name="act_dual_stuck_quick_thrust_1h_left_stance" type="actt_release_melee" usage_direction="ud_attack_down" action_stage="as_attack_release" />
+
+	  <action name="act_dual_ready_slashright_1h" type="actt_ready_melee" usage_direction="ud_attack_right" action_stage="as_attack_ready" />
+	  <action name="act_dual_ready_from_up_slashright_1h" type="actt_ready_melee" usage_direction="ud_attack_right" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_up_slashright_1h_unbalanced" type="actt_ready_melee" usage_direction="ud_attack_right" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_right_slashright_1h" type="actt_ready_melee" usage_direction="ud_attack_right" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_right_slashright_1h_unbalanced" type="actt_ready_melee" usage_direction="ud_attack_right" action_stage="as_attack_quick_ready" />
+
+	  <action name="act_dual_quick_release_slashright_1h" type="actt_release_melee" usage_direction="ud_attack_right" action_stage="as_attack_release" />
+	  <action name="act_dual2_quick_release_slashright_1h" type="actt_release_melee" usage_direction="ud_attack_right" action_stage="as_attack_release" />
+
+	  <action name="act_dual_quick_release_slashright_1h_balanced" type="actt_release_melee" usage_direction="ud_attack_right" action_stage="as_attack_release" />
+	  <action name="act_dual2_quick_release_slashright_1h_balanced" type="actt_release_melee" usage_direction="ud_attack_right" action_stage="as_attack_release" />
+
+	  <action name="act_dual_release_slashright_1h" type="actt_release_melee" usage_direction="ud_attack_right" action_stage="as_attack_release" />
+	  <action name="act_dual_release_slashright_1h_balanced" type="actt_release_melee" usage_direction="ud_attack_right" action_stage="as_attack_release" />
+	  <action name="act_dual_quick_blocked_slashright_1h" type="actt_blocked_melee" usage_direction="ud_attack_right" />
+	  <action name="act_dual_quick_blocked_slashright_1h_balanced" type="actt_blocked_melee" usage_direction="ud_attack_right" />
+	  <action name="act_dual_blocked_slashright_1h" type="actt_blocked_melee" usage_direction="ud_attack_right" />
+	  <action name="act_dual_blocked_slashright_1h_balanced" type="actt_blocked_melee" usage_direction="ud_attack_right" />
+	  <action name="act_dual_ready_slashright_1h_left_stance" type="actt_ready_melee" usage_direction="ud_attack_right" action_stage="as_attack_ready" />
+	  <action name="act_dual_ready_from_up_slashright_1h_left_stance" type="actt_ready_melee" usage_direction="ud_attack_right" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_up_slashright_1h_unbalanced_left_stance" type="actt_ready_melee" usage_direction="ud_attack_right" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_right_slashright_1h_left_stance" type="actt_ready_melee" usage_direction="ud_attack_right" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_right_slashright_1h_unbalanced_left_stance" type="actt_ready_melee" usage_direction="ud_attack_right" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_quick_release_slashright_1h_left_stance" type="actt_release_melee" usage_direction="ud_attack_right" action_stage="as_attack_release" />
+	  <action name="act_dual_quick_release_slashright_1h_balanced_left_stance" type="actt_release_melee" usage_direction="ud_attack_right" action_stage="as_attack_release" />
+	  <action name="act_dual_release_slashright_1h_left_stance" type="actt_release_melee" usage_direction="ud_attack_right" action_stage="as_attack_release" />
+	  <action name="act_dual_release_slashright_1h_balanced_left_stance" type="actt_release_melee" usage_direction="ud_attack_right" action_stage="as_attack_release" />
+	  <action name="act_dual_quick_blocked_slashright_1h_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_right" />
+	  <action name="act_dual_quick_blocked_slashright_1h_balanced_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_right" />
+	  <action name="act_dual_blocked_slashright_1h_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_right" />
+	  <action name="act_dual_blocked_slashright_1h_balanced_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_right" />
+
+
+
+
+
+
+
+
+
+
+
+
+	  <action name="act_dual_ready_slashleft_1h" type="actt_ready_melee" usage_direction="ud_attack_left" action_stage="as_attack_ready" />
+	  <action name="act_dual_ready_from_up_slashleft_1h" type="actt_ready_melee" usage_direction="ud_attack_left" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_up_slashleft_1h_unbalanced" type="actt_ready_melee" usage_direction="ud_attack_left" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_left_slashleft_1h" type="actt_ready_melee" usage_direction="ud_attack_left" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_left_slashleft_1h_unbalanced" type="actt_ready_melee" usage_direction="ud_attack_left" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_quick_release_slashleft_1h" type="actt_release_melee" usage_direction="ud_attack_left" action_stage="as_attack_release" />
+	  <action name="act_dual_quick_release_slashleft_1h_balanced" type="actt_release_melee" usage_direction="ud_attack_left" action_stage="as_attack_release" />
+	  <action name="act_dual_release_slashleft_1h" type="actt_release_melee" usage_direction="ud_attack_left" action_stage="as_attack_release" />
+	  <action name="act_dual_release_slashleft_1h_balanced" type="actt_release_melee" usage_direction="ud_attack_left" action_stage="as_attack_release" />
+	  <action name="act_dual_quick_blocked_slashleft_1h" type="actt_blocked_melee" usage_direction="ud_attack_left" />
+	  <action name="act_dual_quick_blocked_slashleft_1h_balanced" type="actt_blocked_melee" usage_direction="ud_attack_left" />
+	  <action name="act_dual_blocked_slashleft_1h" type="actt_blocked_melee" usage_direction="ud_attack_left" />
+	  <action name="act_dual_blocked_slashleft_1h_balanced" type="actt_blocked_melee" usage_direction="ud_attack_left" />
+	  <action name="act_dual_ready_slashleft_1h_left_stance" type="actt_ready_melee" usage_direction="ud_attack_left" action_stage="as_attack_ready" />
+	  <action name="act_dual_ready_from_up_slashleft_1h_left_stance" type="actt_ready_melee" usage_direction="ud_attack_left" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_up_slashleft_1h_unbalanced_left_stance" type="actt_ready_melee" usage_direction="ud_attack_left" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_left_slashleft_1h_left_stance" type="actt_ready_melee" usage_direction="ud_attack_left" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_ready_from_left_slashleft_1h_unbalanced_left_stance" type="actt_ready_melee" usage_direction="ud_attack_left" action_stage="as_attack_quick_ready" />
+	  <action name="act_dual_quick_release_slashleft_1h_left_stance" type="actt_release_melee" usage_direction="ud_attack_left" action_stage="as_attack_release" />
+	  <action name="act_dual_quick_release_slashleft_1h_balanced_left_stance" type="actt_release_melee" usage_direction="ud_attack_left" action_stage="as_attack_release" />
+	  <action name="act_dual_release_slashleft_1h_left_stance" type="actt_release_melee" usage_direction="ud_attack_left" action_stage="as_attack_release" />
+	  <action name="act_dual_release_slashleft_1h_balanced_left_stance" type="actt_release_melee" usage_direction="ud_attack_left" action_stage="as_attack_release" />
+	  <action name="act_dual_quick_blocked_slashleft_1h_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_left" />
+	  <action name="act_dual_quick_blocked_slashleft_1h_balanced_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_left" />
+	  <action name="act_dual_blocked_slashleft_1h_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_left" />
+	  <action name="act_dual_blocked_slashleft_1h_balanced_left_stance" type="actt_blocked_melee" usage_direction="ud_attack_left" />
+
+
+
+
+
+
+
+
+
+	  <action name="act_walk_idle_1h_with_d_shld" />
+	  <action name="act_walk_forward_1h_with_d_shld" />
+	  <action name="act_walk_idle_1h_with_d_shld_left_stance" />
+	  <action name="act_walk_forward_1h_with_d_shld_left_stance" />
+	  <action name="act_run_idle_1h_with_d_shld" />
+	  <action name="act_run_forward_1h_with_d_shld" />
+	  <action name="act_run_idle_1h_with_d_shld_left_stance" />
+	  <action name="act_run_forward_1h_with_d_shld_left_stance" />
+
+	  <action name="act_elephant_rider_fall_right" />
+	  <action name="act_elephant_rider_fall_left" />
+	  <action
+		  name="act_elephant_stand_1" type="actt_idle"/>
+	  <action
+		  name="act_elephant_stand_2" type="actt_idle"/>
+	  <action
+		  name="act_elephant_stand_3" type="actt_idle"/>
+	  <action
+		  name="act_elephant_forward_walk"/>
+	  <action
+		  name="act_elephant_forward_walk_stand"/>
+	  <action
+		  name="act_elephant_attack_1"/>
+	  <action
+		  name="act_elephant_attack_2" />
+	  <action
+		  name="act_elephant_attack_3" />
+	  <action
+		  name="act_elephant_attack_4" />
+	  <action
+		  name="act_elephant_stand_for_movement_data" />
+	  <action
+		  name="act_elephant_turn_right" />
+	  <action
+		  name="act_elephant_turn_left" />
+	  <action
+		  name="act_elephant_forward_gallop_right_foot" />
+	  <action
+		  name="act_elephant_forward_gallop_right_foot_stand" />
+	  <action
+		  name="act_elephant_forward_gallop_left_foot" />
+	  <action
+		  name="act_elephant_forward_gallop_left_foot_stand" />
+	  <action
+		  name="act_elephant_forward_trot_stand" />
+	  <action
+		  name="act_elephant_forward_trot" />
+	  <action
+		  name="act_elephant_forward_canter_stand" />
+	  <action
+		  name="act_elephant_forward_canter" />
+	  <action
+		  name="act_dismount_elephant_to_left" />
+	  <action
+		  name="act_dismount_elephant_to_right" />
+	  <action
+		  name="act_elephant_forward_walk_strafe_left" />
+	  <action
+		  name="act_elephant_forward_walk_strafe_right" />
+	  <action
+		  name="act_elephant_forward_trot_strafe_right" />
+	  <action
+		  name="act_elephant_forward_trot_strafe_left" />
+	  <action
+		  name="act_elephant_forward_canter_strafe_right" />
+	  <action
+		  name="act_elephant_forward_canter_strafe_left" />
+	  <action
+		  name="act_elephant_forward_gallop_right_foot_strafe_right" />
+	  <action
+		  name="act_elephant_forward_gallop_right_foot_strafe_left" />
+	  <action
+		  name="act_elephant_forward_gallop_left_foot_strafe_right" />
+	  <action
+		  name="act_elephant_forward_gallop_left_foot_strafe_left" />
+	  <action
+		  name="act_elephant_turn_right_head" />
+	  <action
+		  name="act_elephant_turn_left_head" />
+	  <action
+		  name="act_elephant_walk_turn_right_head" />
+	  <action
+		  name="act_elephant_walk_turn_left_head" />
+	  <action
+		  name="act_elephant_trot_turn_right_head" />
+	  <action
+		  name="act_elephant_trot_turn_left_head" />
+	  <action
+		  name="act_elephant_canter_turn_right_head" />
+	  <action
+		  name="act_elephant_canter_turn_left_head" />
+	  <action
+		  name="act_elephant_gallop_turn_right_head" />
+	  <action
+		  name="act_elephant_gallop_turn_left_head" />
+	  <action
+		  name="act_elephant_backward_walk" />
+	  <action
+		  name="act_elephant_backward_walk_strafe_right" />
+	  <action
+		  name="act_elephant_backward_walk_strafe_left" />
+	  <action
+		  name="act_elephant_backward_walk_stand" />
+	  <action
+		  name="act_elephant_strafe_right" />
+	  <action
+		  name="act_elephant_strafe_left" />
+	  <action
+		  name="act_elephant_rear" type="actt_rear"/>
+	  <action
+		  name="act_elephant_rear_damaged" type="actt_rear"/>
+	  <action
+		  name="act_elephant_dash" type="actt_dash" />
+	  <action
+		  name="act_elephant_jump_start" type="actt_dash" />
+	  <action
+		  name="act_elephant_kick" type="actt_kick"/>
+	  <action
+		  name="act_elephant_quick_stop_when_fast" type="actt_mount_quick_stop"/>
+	  <action
+		  name="act_elephant_gallop_acceleration_head" />
+	  <action
+		  name="act_elephant_quick_stop" type="actt_mount_quick_stop"/>
+	  <action
+		  name="act_elephant_hit_object" type="actt_hit_object" />
+	  <action
+		  name="act_elephant_hit_object_while_falling" type="actt_hit_object" />
+
+	  <action name="act_elephant_strike_back" type="actt_mount_strike" />
+	  <action name="act_elephant_strike_front" type="actt_mount_strike" />
+	  <action name="act_elephant_strike_back_while_moving" type="actt_mount_strike" />
+	  <action name="act_elephant_strike_front_while_moving" type="actt_mount_strike" />
+
+
+	  <action name="act_elephant_fall_right" type="actt_fall"/>
+	  <action name="act_elephant_fall_left" type="actt_fall"/>
+	  <action name="act_elephant_fall_right_continue" type="actt_fall"/>
+	  <action name="act_elephant_fall_left_continue" type="actt_fall"/>
+	  <action name="act_elephant_fall_roll" type="actt_fall"/>
+	  <action name="act_elephant_fall_roll_continue" type="actt_fall"/>
+	  <action name="act_elephant_fall_backwards" type="actt_fall"/>
+	  <action name="act_elephant_fall_slow_right" type="actt_fall"/>
+	  <action name="act_elephant_fall_slow_right_continue" type="actt_fall"/>
+	  <action name="act_elephant_fall_slow_left" type="actt_fall"/>
+	  <action name="act_elephant_fall_slow_left_continue" type="actt_fall"/>
+
+	  <action
+	  name="act_run_idle_1h_alt"
+	  type="actt_idle" />
+
+
+	  
+
+  </action_types>

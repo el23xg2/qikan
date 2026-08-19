@@ -1,0 +1,4455 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_freefolk"
+		name="stage_2_page_0_branch_0_battania"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.freefolk"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_battania" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.thenn_helmet3" />
+				<equipment
+					slot="Cape"
+					id="Item.thenn_shoulders" />
+				<equipment
+					slot="Body"
+					id="Item.thenn_plate_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.thenn_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.thenn_fur_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_nightswatch"
+		name="stage_2_page_0_branch_0_battania"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.nightswatch"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_battania" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.ranger_hood" />
+				<equipment
+					slot="Cape"
+					id="Item.nw_cloak" />
+				<equipment
+					slot="Body"
+					id="Item.nightswatch_brigandine" />
+				<equipment
+					slot="Gloves"
+					id="Item.renly_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.targ_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_skagosi"
+		name="stage_2_page_0_branch_0_battania"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.skagosi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_battania" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.battania_fur_helmet" />
+				<equipment
+					slot="Cape"
+					id="Item.bearskin" />
+				<equipment
+					slot="Body"
+					id="Item.bone_tunic" />
+				<equipment
+					slot="Gloves"
+					id="Item.kingsguard_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.thenn_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_vale"
+		name="stage_2_page_0_branch_0_vlandia"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.vale"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_vlandia" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.vale_helmet" />
+				<equipment
+					slot="Body"
+					id="Item.vale_armor3" />
+				<equipment
+					slot="Gloves"
+					id="Item.lord_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.jon_snow_boots" />
+				<equipment
+					slot="Cape"
+					id="Item.vale_pauldrons3" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_dragonstone"
+		name="stage_2_page_0_branch_0_vlandia"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.dragonstone"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_vlandia" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.baratheon_barbute" />
+				<equipment
+					slot="Body"
+					id="Item.dragonstone_plate" />
+				<equipment
+					slot="Gloves"
+					id="Item.dragonstone_plate_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.baratheon_boots" />
+				<equipment
+					slot="Cape"
+					id="Item.dragonstone_shoulder_cape" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_river"
+		name="stage_2_page_0_branch_0_vlandia"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.river"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_vlandia" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.riverlands_helmet" />
+				<equipment
+					slot="Body"
+					id="Item.riverlands_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.karstark_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.riverlands_boots" />
+				<equipment
+					slot="Cape"
+					id="Item.riverlands_shoulders" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_stormlands"
+		name="stage_2_page_0_branch_0_vlandia"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.stormlands"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_vlandia" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.stormlands_helmet" />
+				<equipment
+					slot="Body"
+					id="Item.stormlands_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.kingsguard_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.jon_snow_boots" />
+				<equipment
+					slot="Cape"
+					id="Item.stormlands_shoulders" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_reach"
+		name="stage_2_page_0_branch_0_vlandia"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.reach"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_vlandia" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.reach_heavy_helmet" />
+				<equipment
+					slot="Body"
+					id="Item.reach_heavy_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.reach_gauntlets" />
+				<equipment
+					slot="Leg"
+					id="Item.reach_plate_boots" />
+				<equipment
+					slot="Cape"
+					id="Item.reach_heavy_shoulders" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_lorathi"
+		name="stage_2_page_0_branch_0_vlandia"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.nord"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_vlandia" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.lorathi_closed_helmet" />
+				<equipment
+					slot="Body"
+					id="Item.lorathi_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.lorathi_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.lorathi_boots" />
+				<equipment
+					slot="Cape"
+					id="Item.lorathi_pauldrons" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_ghiscari"
+		name="stage_2_page_0_branch_0_aserai"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.ghiscari"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_aserai" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.ghiscari_helmet" />
+				<equipment
+					slot="Cape"
+					id="Item.ghiscari_shoulders" />
+				<equipment
+					slot="Body"
+					id="Item.ghiscari_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.ghiscari_bracers" />
+				<equipment
+					slot="Leg"
+					id="Item.ghiscari_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_pentoshi"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.pentoshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.knight_helmet2" />
+				<equipment
+					slot="Cape"
+					id="Item.knight_shoulders" />
+				<equipment
+					slot="Body"
+					id="Item.knight_armor2" />
+				
+				<equipment
+					slot="Leg"
+					id="Item.knight_plate_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_qohorik"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qohorik"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.qohorik_visor_helmet" />
+				<equipment
+					slot="Cape"
+					id="Item.qohorik_pauldrons" />
+				<equipment
+					slot="Body"
+					id="Item.qohorik_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.qohorik_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.qohorik_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_norvos"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.norvos"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.norvoshi_priest_helmet" />
+				<equipment
+					slot="Cape"
+					id="Item.norvoshi_priest_shoulders_cape" />
+				<equipment
+					slot="Body"
+					id="Item.norvoshi_priest_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.norvoshi_priest_bracers" />
+				<equipment
+					slot="Leg"
+					id="Item.norvoshi_priest_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_myrish"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.myrish"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.myrish_helmet" />
+				<equipment
+					slot="Cape"
+					id="Item.myrish_shoulders" />
+				<equipment
+					slot="Body"
+					id="Item.myrish_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.myrish_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.myrish_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_tyroshi"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.tyroshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.tyroshi_helmet3" />
+				<equipment
+					slot="Cape"
+					id="Item.tyroshi_shoulders2" />
+				<equipment
+					slot="Body"
+					id="Item.tyroshi_armor2" />
+				<equipment
+					slot="Gloves"
+					id="Item.tyroshi_bracers2" />
+				<equipment
+					slot="Leg"
+					id="Item.tyroshi_boots2" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_lyseni"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.lyseni"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.lyseni_helmet6" />
+				<equipment
+					slot="Cape"
+					id="Item.lyseni_shoulders" />
+				<equipment
+					slot="Body"
+					id="Item.lyseni_lord_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.lyseni_bracers2" />
+				<equipment
+					slot="Leg"
+					id="Item.lyseni_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_volantine"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.volantine"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.tigercloak_helmet2" />
+				<equipment
+					slot="Cape"
+					id="Item.volantis_tiger_pauldrons" />
+				<equipment
+					slot="Body"
+					id="Item.volantis_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.volantis_bracers" />
+				<equipment
+					slot="Leg"
+					id="Item.targ_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_valyrian"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.valyrian"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.valyrian_helmet" />
+				<equipment
+					slot="Cape"
+					id="Item.targ_lord_gorget" />
+				<equipment
+					slot="Body"
+					id="Item.targ_armor2" />
+				<equipment
+					slot="Gloves"
+					id="Item.targ_gauntlets" />
+				<equipment
+					slot="Leg"
+					id="Item.targ_plate_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_crownlands"
+		name="stage_2_page_0_branch_0_vlandia"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.crownlands"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_vlandia" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.goldcloak_helmet2" />
+				<equipment
+					slot="Body"
+					id="Item.goldcloak_armor2" />
+				<equipment
+					slot="Gloves"
+					id="Item.goldcloak_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.goldcloak_boots" />
+				<equipment
+					slot="Cape"
+					id="Item.goldcloak_golden_cloak" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_sarnor"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.sarnor"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_sarnor" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.sarnori_officer_helmet" />
+				<equipment
+					slot="Cape"
+					id="Item.sarnor_shoulders" />
+				<equipment
+					slot="Body"
+					id="Item.sarnor_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.sarnor_bracers" />
+				<equipment
+					slot="Leg"
+					id="Item.sarnor_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_summer"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.summer"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_summer" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.summer_helmet3" />
+				<equipment
+					slot="Cape"
+					id="Item.summer_shoulders" />
+				<equipment
+					slot="Body"
+					id="Item.summer_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.summer_bracers" />
+				<equipment
+					slot="Leg"
+					id="Item.ghiscari_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_yiti"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.yiti"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_khuzait" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.samurai_helmet3" />
+				<equipment
+					slot="Cape"
+					id="Item.samurai_shoulders" />
+				<equipment
+					slot="Body"
+					id="Item.samurai_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.samurai_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.samurai_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_khuzait"
+		name="stage_2_page_0_branch_0_khuzait"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_dothraki" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.dothraki_hair" />
+				<equipment
+					slot="Cape"
+					id="Item.dothraki_shoulders" />
+				<equipment
+					slot="Body"
+					id="Item.dothraki_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.dothraki_bracers" />
+				<equipment
+					slot="Leg"
+					id="Item.dothraki_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_vlandia"
+		name="stage_2_page_0_branch_0_vlandia"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_vlandia" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.lannister_helmet" />
+				<equipment
+					slot="Body"
+					id="Item.lannister_officer_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.lannister_vambraces" />
+				<equipment
+					slot="Leg"
+					id="Item.archer_boots" />
+				<equipment
+					slot="Cape"
+					id="Item.west_top" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_aserai"
+		name="stage_2_page_0_branch_0_aserai"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.aserai"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_aserai" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.dorne_helmet7" />
+				<equipment
+					slot="Cape"
+					id="Item.dorne_shoulders2" />
+				<equipment
+					slot="Body"
+					id="Item.dorne_armor4" />
+				<equipment
+					slot="Gloves"
+					id="Item.dorne_bracers2" />
+				<equipment
+					slot="Leg"
+					id="Item.lyseni_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_empire"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.empire"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.braavosi_helmet" />
+				<equipment
+					slot="Cape"
+					id="Item.braavosi_pauldrons" />
+				<equipment
+					slot="Body"
+					id="Item.braavosi_plate" />
+				<equipment
+					slot="Gloves"
+					id="Item.braavosi_plate_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.targ_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_sturgia"
+		name="stage_2_page_0_branch_0_sturgia"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_sturgia" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.ironborn_helmet" />
+				<equipment
+					slot="Cape"
+					id="Item.ironborn_pauldrons" />
+				<equipment
+					slot="Body"
+					id="Item.ironborn_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.karstark_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.ironborn_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+        id="child_education_templates_stage_2_page_0_branch_0_battania"
+        name="stage_2_page_0_branch_0_battania"
+        age="45"
+        default_group="Infantry"
+        is_hero="false"
+        occupation="Lord"
+        culture="Culture.battania"
+        skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+        is_template="true">
+		<face>
+			<face_key_template
+                value="BodyProperty.fighter_battania" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+                    slot="Head"
+                    id="Item.stark_helmet" />
+				<equipment
+                    slot="Cape"
+                    id="Item.northern_pauldrons" />
+				<equipment
+                    slot="Body"
+                    id="Item.stark_armor_1" />
+				<equipment
+                    slot="Gloves"
+                    id="Item.karstark_gloves" />
+				<equipment
+                    slot="Leg"
+                    id="Item.stark_boots_1" />
+			</EquipmentRoster>
+			<EquipmentRoster
+                civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_qartheen"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qartheen"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.qarth_helmet2" />
+				<equipment
+					slot="Cape"
+					id="Item.qarth_shoulder2" />
+				<equipment
+					slot="Body"
+					id="Item.qarth_armor2" />
+
+				<equipment
+					slot="Leg"
+					id="Item.qarth_boots" />
+				<equipment
+					slot="Gloves"
+					id="Item.qarth_bracers" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_qartheen"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qartheen"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_qartheen"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qartheen"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_qartheen"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qartheen"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_qartheen"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qartheen"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_qartheen"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qartheen"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_0_ibbenese"
+		name="stage_2_page_0_branch_0_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.ibbenese"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Body" id="Item.ibb_armor3"/>
+				<equipment slot="Leg" id="Item.ibb_boots3"/>
+				<equipment slot="Head" id="Item.ibb_helmet2"/>
+				<equipment slot="Gloves" id="Item.ibb_gloves2"/>
+				<equipment slot="Cape" id="Item.ibb_shoulders"/>
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_ibbenese"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.ibbenese"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_ibbenese"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.ibbenese"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_ibbenese"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.ibbenese"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_ibbenese"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.ibbenese"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_ibbenese"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.ibbenese"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_freefolk"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.freefolk"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_freefolk"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.freefolk"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_freefolk"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.freefolk"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_freefolk"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.freefolk"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_freefolk"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.freefolk"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_nightswatch"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.nightswatch"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_nightswatch"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.nightswatch"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_nightswatch"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.nightswatch"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_nightswatch"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.nightswatch"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_nightswatch"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.nightswatch"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_skagosi"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.skagosi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_skagosi"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.skagosi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_skagosi"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.skagosi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_skagosi"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.skagosi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_skagosi"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.skagosi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_vale"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.vale"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_vale"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.vale"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_vale"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.vale"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_vale"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.vale"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_vale"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.vale"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_river"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.river"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_river"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.river"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_river"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.river"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_river"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.river"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_river"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.river"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_dragonstone"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.dragonstone"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_dragonstone"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.dragonstone"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_dragonstone"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.dragonstone"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_dragonstone"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.dragonstone"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_dragonstone"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.dragonstone"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_crownlands"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.crownlands"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_crownlands"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.crownlands"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_crownlands"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.crownlands"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_crownlands"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.crownlands"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_crownlands"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.crownlands"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_reach"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.reach"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_reach"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.reach"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_reach"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.reach"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_reach"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.reach"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_reach"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.reach"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_summer"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.summer"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_summer"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.summer"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_summer"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.summer"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_summer"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.summer"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_summer"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.summer"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_tyroshi"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.tyroshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_tyroshi"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.tyroshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_tyroshi"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.tyroshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_tyroshi"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.tyroshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_tyroshi"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.tyroshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_lyseni"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.lyseni"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_lyseni"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.lyseni"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_lyseni"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.lyseni"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_lyseni"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.lyseni"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_lyseni"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.lyseni"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_myrish"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.myrish"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_myrish"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.myrish"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_myrish"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.myrish"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_myrish"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.myrish"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_myrish"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.myrish"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_volantine"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.volantine"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_volantine"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.volantine"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_volantine"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.volantine"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_volantine"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.volantine"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_volantine"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.volantine"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_pentoshi"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.pentoshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_pentoshi"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.pentoshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_pentoshi"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.pentoshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_pentoshi"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.pentoshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_pentoshi"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.pentoshi"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_norvos"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.norvos"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_norvos"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.norvos"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_norvos"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.norvos"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_norvos"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.norvos"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_norvos"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.norvos"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_qohorik"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qohorik"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_qohorik"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qohorik"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_qohorik"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qohorik"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_qohorik"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qohorik"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_qohorik"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.qohorik"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_sarnor"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.sarnor"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_sarnor"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.sarnor"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_sarnor"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.sarnor"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_sarnor"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.sarnor"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_sarnor"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.sarnor"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_valyrian"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.valyrian"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_valyrian"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.valyrian"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_valyrian"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.valyrian"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_valyrian"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.valyrian"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_valyrian"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.valyrian"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_ghiscari"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.ghiscari"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_ghiscari"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.ghiscari"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_ghiscari"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.ghiscari"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_ghiscari"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.ghiscari"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_valyrian"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.valyrian"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_1_yiti"
+		name="{=!}stage_2_page_0_branch_1_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.yiti"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_2_yiti"
+		name="{=!}stage_2_page_0_branch_2_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.yiti"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_3_yiti"
+		name="{=!}stage_2_page_0_branch_3_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.yiti"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_4_yiti"
+		name="{=!}stage_2_page_0_branch_4_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.yiti"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.basic_imperial_leather_armor" />
+				<equipment
+					slot="Gloves"
+					id="Item.padded_mitten" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter
+		id="child_education_templates_stage_2_page_0_branch_5_yiti"
+		name="{=!}stage_2_page_0_branch_5_empire"
+		age="45"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Lord"
+		culture="Culture.yiti"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills"
+		is_template="true">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.imperial_robes" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	
+</NPCCharacters>

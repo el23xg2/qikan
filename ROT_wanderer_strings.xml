@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings>
+    
+
+	  
+
+	  <string id="prebackstory.spc_wanderer_sturgia_0" text="{=ROT67e488b2c}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_sturgia_0" text="{=ROT2e74053d1}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_sturgia_0" text="{=ROT18f897e47}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_sturgia_0" text="{=ROTb60daa9c5}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_sturgia_0" text="{=ROT57990905e}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_sturgia_0" text="{=ROT9e890e3a9}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_sturgia_0" text="{=ROT456aaa182}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_sturgia_1" text="{=ROT15ae5cb5a}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_sturgia_1" text="{=ROT2b49a8ff6}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_sturgia_1" text="{=ROT1ce22869b}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_sturgia_1" text="{=ROTc9761775f}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_sturgia_1" text="{=ROT1af545a24}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_sturgia_1" text="{=ROT081cfc492}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_sturgia_1" text="{=ROT010685300}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_sturgia_2" text="{=ROTe1635f144}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_sturgia_2" text="{=ROT724cfc753}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_sturgia_2" text="{=ROT79569158e}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_sturgia_2" text="{=ROTf3e5f84f0}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_sturgia_2" text="{=ROT6a544c61b}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_sturgia_2" text="{=ROT4fda98a5c}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_sturgia_2" text="{=ROT12b300843}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_battania_6" text="{=ROT31e9f1e8a}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_battania_6" text="{=ROT83a78d93f}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_battania_6" text="{=ROT2ba385c7c}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_battania_6" text="{=ROT2eecf0543}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_battania_6" text="{=ROTf4df0fd38}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_battania_6" text="{=ROTd5afb22f4}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_battania_6" text="{=ROT5b1fb6a35}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_vlandia_4" text="{=ROTda67a09ee}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_vlandia_4" text="{=ROT28b7d55a7}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_vlandia_4" text="{=ROT754d783c9}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_vlandia_4" text="{=ROTe7774e063}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_vlandia_4" text="{=ROT91ae7a3fe}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_vlandia_4" text="{=ROT508f98296}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_vlandia_4" text="{=ROTc7278cb61}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_vlandia_5" text="{=ROTdf36021c9}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_vlandia_5" text="{=ROT032961f13}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_vlandia_5" text="{=ROT17d3050ff}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_vlandia_5" text="{=ROT291cee750}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_vlandia_5" text="{=ROT2aa6a4332}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_vlandia_5" text="{=ROT0dc1ca9c5}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_vlandia_5" text="{=ROT98dfb9127}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_vlandia_6" text="{=ROTf34551c7c}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_vlandia_6" text="{=ROTc381bf33a}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_vlandia_6" text="{=ROT5f05dff2c}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_vlandia_6" text="{=ROTb3d5b5d14}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_vlandia_6" text="{=ROT994ca4b6e}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_vlandia_6" text="{=ROT21ae3ce36}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_vlandia_6" text="{=ROTc35125ea9}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_sturgia_9" text="{=ROT859350bac}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_sturgia_9" text="{=ROT690c9d77e}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_sturgia_9" text="{=ROT6dfd7a00a}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_sturgia_9" text="{=ROT510ba6f48}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_sturgia_9" text="{=ROTc477632a0}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_sturgia_9" text="{=ROT33cf964be}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_sturgia_9" text="{=ROTeba642714}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_sturgia_10" text="{=ROTd7b2abd35}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_sturgia_10" text="{=ROT8c880b875}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_sturgia_10" text="{=ROT564b02c7c}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_sturgia_10" text="{=ROT353d27b96}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_sturgia_10" text="{=ROT4cfb9e666}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_sturgia_10" text="{=ROT1209071a6}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_sturgia_10" text="{=ROTae0c87613}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_empire_7" text="{=ROTad1df9cb0}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_empire_7" text="{=ROTc9671aa9e}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_empire_7" text="{=ROTee243355d}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_empire_7" text="{=ROT89f869d64}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_empire_7" text="{=ROT9b8401abd}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_empire_7" text="{=ROTaacfd8f35}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_empire_7" text="{=ROT430f8efe9}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_empire_8" text="{=ROT847fafe5f}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_empire_8" text="{=ROTbe97f4632}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_empire_8" text="{=ROT97d9dfc95}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_empire_8" text="{=ROT8d22a3e6b}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_empire_8" text="{=ROT5e985f9e6}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_empire_8" text="{=ROT4db65c505}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_empire_8" text="{=ROT8fd8af3f8}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_sturgia_7" text="{=ROTeeaf5a5f7}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_sturgia_7" text="{=ROT55c2f96d8}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_sturgia_7" text="{=ROT4333f7aa2}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_sturgia_7" text="{=ROTd2fd9c737}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_sturgia_7" text="{=ROTcb9536713}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_sturgia_7" text="{=ROTdd36e1c8b}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_sturgia_7" text="{=ROT95975a0f7}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_vlandia_9" text="{=ROTd20caf31a}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_vlandia_9" text="{=ROT77261dfae}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_vlandia_9" text="{=ROT494765339}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_vlandia_9" text="{=ROT91840eec0}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_vlandia_9" text="{=ROT7c4357a6b}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_vlandia_9" text="{=ROT027790dc5}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_vlandia_9" text="{=ROT4b994a946}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_aserai_0" text="{=ROT96e474872}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_aserai_0" text="{=ROT2d9d0e70e}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_aserai_0" text="{=ROT9015859d9}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_aserai_0" text="{=ROTdaf259520}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_aserai_0" text="{=ROTfa09ec54b}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_aserai_0" text="{=ROT578c6df10}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_aserai_0" text="{=ROTd47295c9a}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_aserai_1" text="{=ROTc8be667e5}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_aserai_1" text="{=ROT01464a243}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_aserai_1" text="{=ROT922655fa6}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_aserai_1" text="{=ROT623e99d17}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_aserai_1" text="{=ROT649898638}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_aserai_1" text="{=ROT6de04cfbf}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_aserai_1" text="{=ROT5eba74096}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_sturgia_3" text="{=ROT02274040f}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_sturgia_3" text="{=ROTda8bc5ac1}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_sturgia_3" text="{=ROT3d13bc22a}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_sturgia_3" text="{=ROT09a9cc204}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_sturgia_3" text="{=ROT8d016ff2a}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_sturgia_3" text="{=ROTe0f23ceed}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_sturgia_3" text="{=ROTa49bdd6cb}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_sturgia_4" text="{=ROTf66807722}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_sturgia_4" text="{=ROT0f5cbc2d7}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_sturgia_4" text="{=ROT77449e936}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_sturgia_4" text="{=ROTc8dc101f4}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_sturgia_4" text="{=ROT200fc9b2d}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_sturgia_4" text="{=ROT2fb367b52}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_sturgia_4" text="{=ROT010f99167}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_battania_0" text="{=ROT7f8bfffba}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_battania_0" text="{=ROTa7f94a61c}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_battania_0" text="{=ROTeef5e1042}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_battania_0" text="{=ROTd140693f8}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_battania_0" text="{=ROTf6f10c2bd}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_battania_0" text="{=ROT2121ee0f5}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_battania_0" text="{=ROTd941bf666}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_battania_1" text="{=ROTb2dccdc20}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_battania_1" text="{=ROTa13543990}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_battania_1" text="{=ROT311c82158}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_battania_1" text="{=ROTf4632aaec}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_battania_1" text="{=ROTc3c61b150}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_battania_1" text="{=ROT569cf013b}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_battania_1" text="{=ROT5a68c7791}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_khuzait_0" text="{=ROTf8af2f856}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_khuzait_0" text="{=ROTb96dca990}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_khuzait_0" text="{=ROTf2fe4c8a6}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_khuzait_0" text="{=ROT300d7bbbe}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_khuzait_0" text="{=ROT400f1da8b}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_khuzait_0" text="{=ROTe90e59fe8}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_khuzait_0" text="{=ROTc9b93163f}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_khuzait_1" text="{=ROTc1e4f3065}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_khuzait_1" text="{=ROTc7bad60cb}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_khuzait_1" text="{=ROTc87f8b483}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_khuzait_1" text="{=ROT2e8c9fdb0}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_khuzait_1" text="{=ROT226c2c941}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_khuzait_1" text="{=ROT52a9a1187}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_khuzait_1" text="{=ROT1754c9ec7}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_empire_0" text="{=ROT3490494c3}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_empire_0" text="{=ROTd89f0aa4f}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_empire_0" text="{=ROTffbfbd8fb}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_empire_0" text="{=ROTd8b4dba5a}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_empire_0" text="{=ROT7124b4a84}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_empire_0" text="{=ROT69c1e4803}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_empire_0" text="{=ROTd3b34e567}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_empire_1" text="{=ROT82eb20f9f}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_empire_1" text="{=ROTadb6c5ad3}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_empire_1" text="{=ROTe4eccf6ce}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_empire_1" text="{=ROTf278182e6}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_empire_1" text="{=ROTa04791bd5}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_empire_1" text="{=ROTa50d805ea}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_empire_1" text="{=ROTdf9a48816}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_empire_2" text="{=ROTed6574e20}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_empire_2" text="{=ROT39443db7a}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_empire_2" text="{=ROTc0231d7ba}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_empire_2" text="{=ROTd5b1f571c}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_empire_2" text="{=ROT9753e6008}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_empire_2" text="{=ROT500a58662}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_empire_2" text="{=ROT2e6698f8d}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_khuzait_4" text="{=ROT34119c8c8}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_khuzait_4" text="{=ROTac8ced49a}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_khuzait_4" text="{=ROTef5e2638c}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_khuzait_4" text="{=ROTd20c2ee3b}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_khuzait_4" text="{=ROTf1bb665e4}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_khuzait_4" text="{=ROT99676e026}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_khuzait_4" text="{=ROT57343d978}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_khuzait_7" text="{=ROTdc0effa31}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_khuzait_7" text="{=ROT288cebd78}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_khuzait_7" text="{=ROT9335b8d43}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_khuzait_7" text="{=ROT7323e450a}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_khuzait_7" text="{=ROT7b8d29969}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_khuzait_7" text="{=ROT6b1d37395}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_khuzait_7" text="{=ROT807c396d9}Not trying to be the hero, that's your story. "/>
+
+	  <string id="prebackstory.spc_wanderer_khuzait_8" text="{=ROTaadb98388}My name don't matter"/>
+	  <string id="backstory_a.spc_wanderer_khuzait_8" text="{=ROT2d9b52c71}You got the money, I'll do the job"/>
+	  <string id="backstory_b.spc_wanderer_khuzait_8" text="{=ROT6e51fd05f}It's a grim world out there, I'll do what I have to do."/>
+	  <string id="backstory_c.spc_wanderer_khuzait_8" text="{=ROT50ed323b7}Patch your wounds, manage your house, even sell your wares."/>
+	  <string id="response_2.spc_wanderer_khuzait_8" text="{=ROT6c9d3be6e}Alright, I just need your sword"/>
+	  <string id="response_1.spc_wanderer_khuzait_8" text="{=ROT7393779af}Aren't you a pleasure to talk to."/>
+	  <string id="backstory_d.spc_wanderer_khuzait_8" text="{=ROTd454e13b4}Not trying to be the hero, that's your story. "/>
+
+	  
+	
+
+  </strings>

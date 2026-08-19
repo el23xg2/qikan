@@ -1,0 +1,835 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BodyProperties>
+	
+	<BodyProperty
+		id="default_character_creation_body_property_vlandia">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000D2C040070024B877159A93B9C669972739C8886376C26988998B6C538A45100798003078868AE0000037F0000000F00000037049140010000000014E070C2" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000D2C040070024B877159A93B9C669972739C8886376C26988998B6C538A45100798003078868AE0000037F0000000F00000037049140010000000014E070C2" />
+		<hair_tags>
+			<hair_tag
+				name="vlandia" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="vlandia" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+	<BodyProperty
+		id="default_character_creation_body_property_sturgia">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000D140C4070190497C596598848A72AC81799AB393746AB88323D83A344B84B008A900308728B830000037F0000000F0000003704914001000000005D086142" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000D140C4070190497C596598848A72AC81799AB393746AB88323D83A344B84B008A900308728B830000037F0000000F0000003704914001000000005D086142" />
+		<hair_tags>
+			<hair_tag
+				name="sturgia" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="sturgia" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+	<BodyProperty
+		id="default_character_creation_body_property_empire">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="001B8809808807CD1745284733BE8895687779C67C3568A59C72CDC77B6A78A600953003092747D90000037F0000000F00000037049140010000000045389042" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="001B8809808807CD1745284733BE8895687779C67C3568A59C72CDC77B6A78A600953003092747D90000037F0000000F00000037049140010000000045389042" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+	<BodyProperty
+		id="default_character_creation_body_property_aserai">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0026B40C40CC084136A98533783968A266B36B373955C928654758C3B63A5C78009A50030995A9790000037F0000000F00000037049140010000000025286042" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0026B40C40CC084136A98533783968A266B36B373955C928654758C3B63A5C78009A50030995A9790000037F0000000F00000037049140010000000025286042" />
+		<hair_tags>
+			<hair_tag
+				name="aserai" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="aserai" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+	<BodyProperty
+		id="default_character_creation_body_property_khuzait">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0039F00FC00014C7B8708BD6CDC85313A3A38B3ABDA3344C56B7A37A7A86A88A00BC76030B76853B00000000000000000000000000000000000000003F7C3002" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0039F00FC00014C7B8708BD6CDC85313A3A38B3ABDA3344C56B7A37A7A86A88A00BC76030B76853B00000000000000000000000000000000000000003F7C3002" />
+		<hair_tags>
+			<hair_tag
+				name="battania" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="battania" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+	<BodyProperty
+		id="default_character_creation_body_property_battania">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="00089C0C408839C2D7A9478C58B85B9C79BD78C5B779CA64455946ABD5B39D5B00B990030BBA885A0000037F0000000F0000003704914001000000003D681102" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="00089C0C408839C2D7A9478C58B85B9C79BD78C5B779CA64455946ABD5B39D5B00B990030BBA885A0000037F0000000F0000003704914001000000003D681102" />
+		<hair_tags>
+			<hair_tag
+				name="battania" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="battania" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_freefolk">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000A9005542C199496358487AA5848654A1656C432486378D75B947627B5557D00BA90030B9561C30000037F0000000F00000037049140010000000047702042" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000A9005542C199496358487AA5848654A1656C432486378D75B947627B5557D00BA90030B9561C30000037F0000000F00000037049140010000000047702042" />
+		<hair_tags>
+			<hair_tag
+				name="battania" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="battania" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_nightswatch">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0005C806C07032445976B7886898E499658644818895A6AAA9E8E37EA85C9B76008B700308BA9B530000037F0000000F00000037049140010000000059100042" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0005C806C07032445976B7886898E499658644818895A6AAA9E8E37EA85C9B76008B700308BA9B530000037F0000000F00000037049140010000000059100042" />
+		<hair_tags>
+			<hair_tag
+				name="vlandia" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="vlandia" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	
+	<BodyProperty
+		id="default_character_creation_body_property_vale">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="00134C0140002309C827A76847B9B789AE625EC4A67A7776C4D25AF6B863AB7800B620030B9597490000037F0000000F0000003704914001000000005F6080C2" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="00134C0140002309C827A76847B9B789AE625EC4A67A7776C4D25AF6B863AB7800B620030B9597490000037F0000000F0000003704914001000000005F6080C2" />
+		<hair_tags>
+			<hair_tag
+				name="vlandia" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="vlandia" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_river">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="00159405405822C6869B799C9B8A55ADA7B9C18B717A798189667A3A6BC4485A00967003096776010000037F0000000F00000037049140010000000025208102" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="00159405405822C6869B799C9B8A55ADA7B9C18B717A798189667A3A6BC4485A00967003096776010000037F0000000F00000037049140010000000025208102" />
+		<hair_tags>
+			<hair_tag
+				name="vlandia" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="vlandia" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_dragonstone">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0005800AC0B413858697C86A944266894AEB8868CB74856D91766D47C3B83A8800835003087A5F430000037F0000000F00000037049140010000000045181102" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0005800AC0B413858697C86A944266894AEB8868CB74856D91766D47C3B83A8800835003087A5F430000037F0000000F00000037049140010000000045181102" />
+		<hair_tags>
+			<hair_tag
+				name="vlandia" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="vlandia" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_stormlands">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000DB40540B416016A9356926C768AEA2A95CC6B7B72C5BDAA7589B87A65988A00A8B0030A66797E0000037F0000000F0000003704914001000000004F487102" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000DB40540B416016A9356926C768AEA2A95CC6B7B72C5BDAA7589B87A65988A00A8B0030A66797E0000037F0000000F0000003704914001000000004F487102" />
+		<hair_tags>
+			<hair_tag
+				name="vlandia" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="vlandia" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_reach">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="00056004008806C35A8588978A1CCC985789AA8BB4885772949C7858E65147690088A003088887E70000037F0000000F00000037049140010000000011083102" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="00056004008806C35A8588978A1CCC985789AA8BB4885772949C7858E65147690088A003088887E70000037F0000000F00000037049140010000000011083102" />
+		<hair_tags>
+			<hair_tag
+				name="vlandia" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="vlandia" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_crownlands">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="00153C0340142612A3B679C559775783AC92586AA5853288B781A679A8895C76008870030876B7AA0000037F0000000F000000370491400100000000610800C2" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="00153C0340142612A3B679C559775783AC92586AA5853288B781A679A8895C76008870030876B7AA0000037F0000000F000000370491400100000000610800C2" />
+		<hair_tags>
+			<hair_tag
+				name="vlandia" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="vlandia" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_ghiscari">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="002BBC0AC05817988578568CA24ECA76A58546998A8A6B288A67E8C8EEA667480052C003053A8A940000037F0000000F0000003704914001000000006E981002" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="002BBC0AC05817988578568CA24ECA76A58546998A8A6B288A67E8C8EEA667480052C003053A8A940000037F0000000F0000003704914001000000006E981002" />
+		<hair_tags>
+			<hair_tag
+				name="aserai" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="aserai" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_sarnor">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="003C900FC01408496458E48987F438B07A283789BBC83472B89682482996C95B00E940030E54DBC80000037F0000000F00000037049140010000000027C84082" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="003C900FC01408496458E48987F438B07A283789BBC83472B89682482996C95B00E940030E54DBC80000037F0000000F00000037049140010000000027C84082" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_skagosi">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0008740FC0582A074BA546AC46422B898F864B3663C67415B436AC253753B1A700BA90030BA9D4670000037F0000000F0000003704914001000000003F702082" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0008740FC0582A074BA546AC46422B898F864B3663C67415B436AC253753B1A700BA90030BA9D4670000037F0000000F0000003704914001000000003F702082" />
+		<hair_tags>
+			<hair_tag
+				name="battania" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="battania" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_norvos">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="001EB802000003D19B9A46ADA6685835B7A4AB83457C251A14D699E537EB41B500A270030A97B6690000037F0000000F0000003704914001000000001F5840C2" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="001EB802000003D19B9A46ADA6685835B7A4AB83457C251A14D699E537EB41B500A270030A97B6690000037F0000000F0000003704914001000000001F5840C2" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_valyrian">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000208000088368479947254B4835BA48DCBBA31EA778C5BA8D5996A4B76698500665003067C48A40000037F0000000F00000037049140010000000014B88142" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000208000088368479947254B4835BA48DCBBA31EA778C5BA8D5996A4B76698500665003067C48A40000037F0000000F00000037049140010000000014B88142" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_volantine">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="002E640FC05806D363488284C89589B37536787468BA4B86B6BD95AAB56735BD0086A0030897398A0000037F0000000F00000037049140010000000057188042" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="002E640FC05806D363488284C89589B37536787468BA4B86B6BD95AAB56735BD0086A0030897398A0000037F0000000F00000037049140010000000057188042" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_qohorik">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0023980980A02182653868A9675EA7778676495B347CB688986B7A87677872790078900307764C670000037F0000000F00000037049140010000000064D820C2" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0023980980A02182653868A9675EA7778676495B347CB688986B7A87677872790078900307764C670000037F0000000F00000037049140010000000064D820C2" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_lorathi">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000ACC0540883843A88C8AB84938ED7CB62D48958566D6A996A97948B94B46200065C003066CC8380000037F0000000F00000037049140010000000064C05042" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="000ACC0540883843A88C8AB84938ED7CB62D48958566D6A996A97948B94B46200065C003066CC8380000037F0000000F00000037049140010000000064C05042" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_pentoshi">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0026A40D802C0140559E986475912AA50A5BA5C6D4678C56E95878BAA9D1AB55006B500306229E390000037F0000000F0000003704914001000000006ED01042" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0026A40D802C0140559E986475912AA50A5BA5C6D4678C56E95878BAA9D1AB55006B500306229E390000037F0000000F0000003704914001000000006ED01042" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_myrish">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0023940F00700213827256719798B7BD722877AED4958678977BE4839CC7B7490064800306CA6C440000037F0000000F00000037049140010000000024C01042" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0023940F00700213827256719798B7BD722877AED4958678977BE4839CC7B7490064800306CA6C440000037F0000000F00000037049140010000000024C01042" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_tyroshi">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0023740E40FC38823939699A1BB72A3975674B34B3B6B96139A6B3B79A9A729B009730030918BB7E0000037F0000000F00000037049140010000000051305102" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0023740E40FC38823939699A1BB72A3975674B34B3B6B96139A6B3B79A9A729B009730030918BB7E0000037F0000000F00000037049140010000000051305102" />
+		<hair_tags>
+			<hair_tag
+				name="battania" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="battania" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_lyseni">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0018680080000584841985A7374796665A6754A482829766A3C678DAACDAB57C0029800302843D870000037F0000000F00000037049140010000000042404082" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0018680080000584841985A7374796665A6754A482829766A3C678DAACDAB57C0029800302843D870000037F0000000F00000037049140010000000042404082" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_yiti">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0018DC0F005820497EA9D66A5AA67B5CD95DB78898EE26BE99CA3E859B6E3774009A40030927CC790000037F0000000F000000370491400100000000192030C2" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0018DC0F005820497EA9D66A5AA67B5CD95DB78898EE26BE99CA3E859B6E3774009A40030927CC790000037F0000000F000000370491400100000000192030C2" />
+		<hair_tags>
+			<hair_tag
+				name="khuzait" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="khuzait" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_summer">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="003FE00FC9700915758A678B84D94C4AB36A4984956738EA9969B5A677A986C500988003098A75AA0000037F0000000F0000003704914001000000003D305102" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="003FE00FC9700915758A678B84D94C4AB36A4984956738EA9969B5A677A986C500988003098A75AA0000037F0000000F0000003704914001000000003D305102" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_whitewalker">
+		<BodyPropertiesMin
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0005E00149700593758A678B84D94C4AB36A4984956738EA9969B5A677A986C500977003098A75AA0000037F0000000F0000003704914001000000003D305100" />
+		<BodyPropertiesMax
+			version="4"
+			age="25.84"
+			weight="0.5000"
+			build="0.5000"
+			key="0005E00149700593758A678B84D94C4AB36A4984956738EA9969B5A677A986C500977003098A75AA0000037F0000000F0000003704914001000000003D305100" />
+		<hair_tags>
+			<hair_tag
+				name="empire" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="empire" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_ibbenese">
+		<BodyPropertiesMax version="4" age="22" weight="0.8518" build="0.8699"  key="0002A40FC07010142D61311ADDDDD1DDD31B777311122322D326A4DD722D8DD3002DD00302222CCC0000037F0000000F000000370491400100000000143870C5"  />
+		<BodyPropertiesMin version="4" age="22" weight="1" build="1"  key="0000140FC07019040F70500FFFFFF0FFF20F956240000100F009F0FF800FAFF0000FF00300000FFE0000037F0000000F000000370491400100000000140070C5"  />
+		
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<BodyProperty
+		id="default_character_creation_body_property_qartheen">
+		<BodyPropertiesMin version="4" age="22" weight="0.5" build="0.5"  key="00002C0080700003877159A93B9C669972739C8886376C26988998B6C538A45100777003078868AE0000037F0000000F00000037049140010000000014E070C2"  />
+		<BodyPropertiesMax version="4" age="22" weight="0.7027" build="0.7598"  key="0005A00AC070238F467448945A75A4A728A694847A316858544534888BA9578600BBB0030B5593470000037F0000000F000000370491400100000000338030C2"  />
+
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+		</tattoo_tags>
+	</BodyProperty>
+	
+	
+</BodyProperties>

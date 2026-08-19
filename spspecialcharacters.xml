@@ -1,0 +1,3968 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+	
+	<NPCCharacter
+		id="spc_notable_empire_0"
+		name="{=!}Cautious imperial merchant"
+		is_template="true"
+		voice="ironic"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_0"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_0" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_0b"
+		name="{=!}{FIRSTNAME} the Vintner"
+		is_template="true"
+		voice="ironic"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_0b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_0b" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_1"
+		name="{=!}Empire merchant 3, ruthless"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_1"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_1b"
+		name="{=!}Cold imperial merchant"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_1b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_2"
+		name="{=!}{FIRSTNAME} the Saltpanner"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_2"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_2b"
+		name="{=!}Empire merchant 6, cautious"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_2b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<!-- Can be acater -->
+	<NPCCharacter
+		id="spc_notable_empire_3"
+		name="{=!}Empire merchant 7, selfmade"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_3"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_3b"
+		name="{=!}Empire merchant 8, jocular"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_3b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_4"
+		name="{=!}Empire merchant 9, heiress"
+		voice="curt"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_4"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_4b"
+		name="{=!}Empire merchant 10, devious"
+		voice="ironic"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_4b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Manager"
+				value="10" />
+			<Trait
+				id="Honor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_5"
+		name="{=!}Messianic imperial preacher"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_5"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_5" faction="Kingdom.empire" />-->
+		<Traits>
+			<Trait
+				id="Honor"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_empire_5" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_6"
+		name="{=!}Puritan imperial preacher"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_6"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_6" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Honor"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_empire_6" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_7"
+		name="{=!}Female imperial mystic"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_7"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Mercy"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="0" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_empire_7" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_8"
+		name="{=!}Imperial gruff labor leader"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_female="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_8"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_empire_8" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_9"
+		name="{=!}Imperial outgoing labor leader"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_female="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_9"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_9" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_empire_9" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_gl1"
+		name="{=!}Protective imperial male gang leader"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_gl1"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_10" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_10"
+		name="{=!}Ironic imperial gang leader"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_10"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_10" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_11"
+		name="{=!}Intimidating male imperial gang leader"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_11"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_11" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_gl4"
+		name="{=!}Bestial male imperial gang leader"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_gl4"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_11" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Honor"
+				value="-1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_12"
+		name="{=!}Female imperial gang leader"
+		voice="ironic"
+		is_template="true"
+		is_female="true"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_12"
+		occupation="GangLeader"
+		default_group="Infantry">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_12" faction="Kingdom.empire" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_13"
+		name="{=!}Menacing female imperial gang leader"
+		voice="softspoken"
+		is_template="true"
+		is_female="true"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_13"
+		occupation="GangLeader"
+		default_group="Infantry">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_13" faction="Kingdom.empire" />-->
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_21"
+		name="{=!}Empire gruff rural notable"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_21"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_21" faction="Kingdom.empire" />-->
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_empire_22"
+		name="{=!}Empire rural notable agreeable"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_notable_empire_22"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.townsman_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_22" faction="Kingdom.empire" />-->
+		<Traits>
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_empire_headman_1"
+		name="{=!}empire rebellious headman"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_empire_headman_1"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_4" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_empire_headman_2"
+		name="{=!}empire conservative headman"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_empire_headman_2"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_4" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_empire_headman_3"
+		name="{=!}empire devious headman"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.empire"
+		skill_template="SkillSet.spc_empire_headman_3"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_4" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<!-- URBAN CHARACTERS OF ASERAI -->
+	<NPCCharacter
+		id="spc_notable_aserai_0"
+		name="{=!}{FIRSTNAME} the Dateseller"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_0"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_0" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_0b"
+		name="{=!}{FIRSTNAME} the Minter"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_0b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_0b" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_1"
+		name="{=!}{FIRSTNAME} the Coppermonger"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_1"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_1" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_1b"
+		name="{=!}{FIRSTNAME} the Incensemonger"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_1b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_1b" faction="Kingdom.aserai" />-->
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_2"
+		name="{=!}{FIRSTNAME} the Woolseller"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_2"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_2" faction="Kingdom.aserai" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_2b"
+		name="{=!}{FIRSTNAME} the Appraiser"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_2b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_2b" faction="Kingdom.aserai" />-->
+		<Traits>
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_3"
+		name="{=!}{FIRSTNAME} the Caravanser"
+		voice="ironic"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_3"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_3" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_female_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_female_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_3b"
+		name="{=!}{FIRSTNAME} the Benefactor"
+		voice="curt"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_3b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_3b" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Honor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_female_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_female_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_4"
+		name="{=!}Aserai rebellious preacher"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_4"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_4" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_5"
+		name="{=!}Aserai fire-and-brimstone preacher"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_5"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_5" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_6"
+		name="{=!}Aserai female preacher"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_6"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_6" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="0" />
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_female_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_female_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_7"
+		name="{=!}Aserai fitiwi"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_7"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_7" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Politician"
+				value="5" />
+			<Trait
+				id="Generosity"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_8"
+		name="{=!}Aserai fitiwi"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_8"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_8" faction="Kingdom.aserai" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_9"
+		name="{=!}Fearsome female Aserai gang leader"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_9"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_9" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_female_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_female_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_10"
+		name="{=!}Aserai artisan leader"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_10"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_11"
+		name="{=!}Aserai earnest umda rural notable"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_11"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_aserai_12"
+		name="{=!}Aserai quiet umda rural notable"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_notable_aserai_12"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_12" faction="Kingdom.aserai" />-->
+		<Traits>
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_aserai_headman_1"
+		name="{=!}Aserai rebellious headman"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_aserai_headman_1"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_4" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_aserai_headman_2"
+		name="{=!}Aserai conservative headman"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_aserai_headman_2"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_4" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_aserai_headman_3"
+		name="{=!}Aserai devious headman"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.aserai"
+		skill_template="SkillSet.spc_aserai_headman_3"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_aserai" />
+		</face>
+		<!--<Hero id="spc_notable_aserai_4" faction="Kingdom.aserai" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="rhoynar_equipment_set" />
+			<EquipmentSet
+				id="rhoynar_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<!-- URBAN CHARACTERS OF STURGIA -->
+	<NPCCharacter
+		id="spc_notable_sturgia_0"
+		name="{=!}Cautious Sturgian merchant"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_0"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_0" faction="Kingdom.sturgia" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_0" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_0b"
+		name="{=!}Caustic sturgian merchant"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_0b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_0b" faction="Kingdom.sturgia" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Honor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_0b" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_1"
+		name="{=!}curt sturgian merchant"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_1"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_1" faction="Kingdom.sturgia" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_1" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_2"
+		name="{=!}Adventurous sturgian merchant"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_2"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_2" faction="Kingdom.sturgia" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<!-- CHARACTER -->
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_2" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_2b"
+		name="{=!}Honest Sturgian merchant"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_2b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_2b" faction="Kingdom.sturgia" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="6" />
+			<Trait
+				id="Honor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_2b" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_3b"
+		name="{=!}Affable sturgian merchant"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_3b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_3b" faction="Kingdom.sturgia" />-->
+		<Traits>
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Generosity"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_3b" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_3"
+		name="{=!}Honorable female sturgian merchant"
+		voice="earnest"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_3"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_3" faction="Kingdom.sturgia" />-->
+		<Traits>
+			<Trait
+				id="Honor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_3" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_3c"
+		name="{=!}Devious female sturgian merchant"
+		voice="ironic"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_3c"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_3c" faction="Kingdom.sturgia" />-->
+		<Traits>
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Honor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_3c" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_4"
+		name="{=!}Sturgian seer"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_4"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_4" faction="Kingdom.sturgia" />-->
+		<Traits>
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_4" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_5"
+		name="{=!}Sturgian female mystic"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_5"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_5" faction="Kingdom.sturgia" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_5" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_6"
+		name="{=!}Sturgian gang leader"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_6"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_6" faction="Kingdom.sturgia" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_6" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_7"
+		name="{=!}Sturgian female gang leader"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_7"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_7" faction="Kingdom.sturgia" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_7" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_8"
+		name="{=!}Sturgian artisan"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_8"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_8" faction="Kingdom.sturgia" />-->
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_sturgia_8" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_9"
+		name="{=!}Sturgian land captain gruff notable"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_9"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_9" faction="Kingdom.sturgia" />-->
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_sturgia_10"
+		name="{=!}Sturgian land captain helpful notable"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_notable_sturgia_10"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_10" faction="Kingdom.sturgia" />-->
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_sturgia_headman_1"
+		name="{=!}sturgia rebellious headman"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_sturgia_headman_1"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_4" faction="Kingdom.sturgia" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="BalancedFightingSkills"
+				value="5" />
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_sturgia_headman_2"
+		name="{=!}sturgia conservative headman"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_sturgia_headman_2"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_4" faction="Kingdom.sturgia" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="BalancedFightingSkills"
+				value="4" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_sturgia_headman_3"
+		name="{=!}sturgia devious headman"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.sturgia"
+		skill_template="SkillSet.spc_sturgia_headman_3"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sturgia" />
+		</face>
+		<!--<Hero id="spc_notable_sturgia_4" faction="Kingdom.sturgia" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="BalancedFightingSkills"
+				value="3" />
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_sturgia" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_sturgia"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<!-- silent outlaw? -->
+	<!-- URBAN CHARACTERS OF VLANDIA -->
+	<NPCCharacter
+		id="spc_notable_vlandia_merch1"
+		name="{=!}Ironic vlandia merchant"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_merch1"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_merch2"
+		name="{=!}curt Vlandia merchant"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_merch2"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_merch3"
+		name="{=!}Daring Vlandia merchant"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_merch3"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="3" />
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_merch4"
+		name="{=!}Softspoken vlandia merchant"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_merch4"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_merch4" faction="Kingdom.vlandia" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="1" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_merch5"
+		name="{=!}{FIRSTNAME} the Manciple"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_merch5"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_merch5" faction="Kingdom.vlandia" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_1"
+		name="{=!}{FIRSTNAME} the Warehouser"
+		voice="ironic"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_1"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_1" faction="Kingdom.vlandia" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_female_equipment_set"/>
+			<EquipmentSet id="andal_female_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_1b"
+		name="{=!}{FIRSTNAME} the Heiress"
+		voice="ironic"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_1b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_1b" faction="Kingdom.vlandia" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_female_equipment_set"/>
+			<EquipmentSet id="andal_female_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_2"
+		name="{=!}Puritan male preacher"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_2"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_2" faction="Kingdom.vlandia" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_3"
+		name="{=!}Rebellious female preacher"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_3"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_3" faction="Kingdom.vlandia" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Generosity"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_female_equipment_set"/>
+			<EquipmentSet id="andal_female_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<!-- Vlandian gang leaders-->
+	<NPCCharacter
+		id="spc_vlandia_gangleader_1"
+		name="{=!}Standard male gang leader"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_vlandia_gangleader_1"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_4" faction="Kingdom.vlandia" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_vlandia_gangleader_2"
+		name="{=!}Female gang leader"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_vlandia_gangleader_2"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_gang_leader_2" faction="Kingdom.vlandia" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_female_equipment_set"/>
+			<EquipmentSet id="andal_female_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_vlandia_gangleader_3"
+		name="{=!}Male gang leader"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_vlandia_gangleader_3"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_gang_leader_2" faction="Kingdom.vlandia" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_female_equipment_set"/>
+			<EquipmentSet id="andal_female_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_artisan_1"
+		name="{=!}Vlandian artisan 1"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_artisan_1"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_artisan_1" faction="Kingdom.vlandia" />-->
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_artisan_2"
+		name="{=!}Vlandian artisan 2"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_artisan_2"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_artisan_2" faction="Kingdom.vlandia" />-->
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_rural_1"
+		name="{=!}Vlandian yeoman"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_rural_1"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_rural_2" faction="Kingdom.vlandia" />-->
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_vlandia_rural_2"
+		name="{=!}Vlandian yeoman"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_notable_vlandia_rural_2"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_rural_2" faction="Kingdom.vlandia" />-->
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_vlandia_headman_1"
+		name="{=!}vlandia rebellious headman"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_vlandia_headman_1"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_4" faction="Kingdom.vlandia" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_vlandia_headman_2"
+		name="{=!}vlandia conservative headman"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_vlandia_headman_2"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_4" faction="Kingdom.vlandia" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_vlandia_headman_3"
+		name="{=!}vlandia devious headman"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.vlandia"
+		skill_template="SkillSet.spc_vlandia_headman_3"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_vlandia" />
+		</face>
+		<!--<Hero id="spc_notable_vlandia_4" faction="Kingdom.vlandia" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="andal_equipment_set"/>
+			<EquipmentSet id="andal_civ_equipment_set" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+	<!-- URBAN CHARACTERS OF BATTANIA -->
+	<NPCCharacter
+		id="spc_notable_battania_merchant_1"
+		name="{=!}Cautious Batannia merchant"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_battania_merchant_1"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_merchant_1" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_battania_0b"
+		name="{=!}{FIRSTNAME} the Measurer"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_battania_0b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_0b" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_battania_0c"
+		name="{=!}{FIRSTNAME} the Swiftspeaker"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_battania_0c"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_0c" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Honor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_battania_0d"
+		name="{=!}{FIRSTNAME} the Woolseller"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_battania_0d"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_0d" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_battania_0e"
+		name="{=!}{FIRSTNAME} the Appraiser"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_battania_0e"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_0e" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="2" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_battania_1"
+		name="{=!}{FIRSTNAME} the Orphan"
+		voice="ironic"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_battania_1"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_1" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_female_equipment_set" />
+			<EquipmentSet
+				id="fm_female_civ_equipment_set"
+				civilian="true" />
+			
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_battania_1b"
+		name="{=!}{FIRSTNAME} the Freedwoman"
+		voice="softspoken"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_battania_1b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_1b" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="3" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_female_equipment_set" />
+			<EquipmentSet
+				id="fm_female_civ_equipment_set"
+				civilian="true" />
+
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_battania_2"
+		name="{=!}Battanian mystic"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_battania_2"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_2" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_battania_3"
+		name="{=!}Female preacher"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_battania_3"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_3" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_female_equipment_set" />
+			<EquipmentSet
+				id="fm_female_civ_equipment_set"
+				civilian="true" />
+
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_battania_4"
+		name="{=!}Standard male gang leader"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_battania_4"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_4" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_battania_5"
+		name="{=!}Female gang leader"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_battania_5"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_5" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_rural_notable_1"
+		name="{=!}Battania rural notable Fergus"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_notable_rural_notable_1"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_rural_notable_1" faction="Kingdom.battania" />-->
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_battania_rural_notable_2"
+		name="{=!}Battania proud rural notable"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_battania_rural_notable_2"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_battania_rural_notable_2" faction="Kingdom.battania" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_battania_artisan_1"
+		name="{=!}battania rebellious artisan"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_battania_artisan_1"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_4" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_battania_artisan_2"
+		name="{=!}battania conservative artisan"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_battania_artisan_2"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_4" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_battania_artisan_3"
+		name="{=!}battania devious artisan"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_battania_artisan_3"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_4" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_battania_headman_1"
+		name="{=!}battania rebellious headman"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_battania_headman_1"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_4" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_battania_headman_2"
+		name="{=!}battania conservative headman"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_battania_headman_2"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_4" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_battania_headman_3"
+		name="{=!}battania devious headman"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.battania"
+		skill_template="SkillSet.spc_battania_headman_3"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_battania" />
+		</face>
+		<!--<Hero id="spc_notable_battania_4" faction="Kingdom.battania" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="fm_equipment_set" />
+			<EquipmentSet
+				id="fm_civ_equipment_set"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<!-- URBAN CHARACTERS OF KHUZAIT -->
+	<NPCCharacter
+		id="spc_notable_khuzait_merchant_1"
+		name="{=!}Cautious Khuzait merchant"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_notable_khuzait_merchant_1"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_merchant_1" faction="Kingdom.khuzait" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_khuzait_0b"
+		name="{=!}{FIRSTNAME} the Broker"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		occupation="Merchant"
+		skill_template="SkillSet.spc_notable_khuzait_0b">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_0b" faction="Kingdom.khuzait" />-->
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_khuzait_0b" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_khuzait_1"
+		name="{=!}{FIRSTNAME} the Dyer"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_notable_khuzait_1"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_1" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_khuzait_1" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_khuzait_1b"
+		name="{=!}{FIRSTNAME} the Horsetrader"
+		is_template="true"
+		voice="ironic"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_notable_khuzait_1b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_1b" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_khuzait_1b" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_khuzait_1c"
+		name="{=!}{FIRSTNAME} the Wineseller"
+		is_template="true"
+		voice="ironic"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_notable_khuzait_1c"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_1c" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_khuzait_1c" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_khuzait_2"
+		name="{=!}{FIRSTNAME} the Freedwoman"
+		is_template="true"
+		voice="ironic"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_notable_khuzait_2"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_woman_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_2" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_khuzait_2" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_khuzait_2b"
+		name="{=!}{FIRSTNAME} the Silkseller"
+		voice="ironic"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_notable_khuzait_2b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_woman_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_2b" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_khuzait_2b" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_khuzait_3"
+		name="{=!}Khuzait shaman"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_notable_khuzait_3"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_3" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_khuzait_3" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_notable_khuzait_4"
+		name="{=!}Female preacher"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_notable_khuzait_4"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_woman_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_4" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<!-- Add skill groups -->
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_notable_khuzait_4" />
+		</Equipments>
+	</NPCCharacter>
+	<!-- khuzait gang leaders - keep at least 3-4 for variety in persona-->
+	<NPCCharacter
+		id="spc_khuzait_gangleader_1"
+		name="{=!}Female gang leader"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_khuzait_gangleader_1"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_woman_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_5" faction="Kingdom.khuzait" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_khuzait_gangleader_2"
+		name="{=!}Standard male gang leader"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_khuzait_gangleader_2"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_6" faction="Kingdom.khuzait" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_khuzait_gangleader_3"
+		name="{=!}Standard male gang leader"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_khuzait_gangleader_3"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_6" faction="Kingdom.khuzait" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+			<EquipmentSet
+				id="spc_khuzait_gangleader_3" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_khuzait_rural_notable_1"
+		name="{=!}Khuzait craft rural notable"
+		is_template="true"
+		voice="ironic"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_khuzait_rural_notable_1"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_khuzait_rural_notable_1" faction="Kingdom.khuzait" />-->
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_khuzait_rural_notable_2"
+		name="{=!}Khuzait proud rural notable"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_khuzait_rural_notable_2"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_khuzait_rural_notable_2" faction="Kingdom.khuzait" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_khuzait_artisan_1"
+		name="{=!}khuzait rebellious artisan"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_khuzait_artisan_1"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_4" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_khuzait_artisan_2"
+		name="{=!}khuzait conservative artisan"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_khuzait_artisan_2"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_4" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_khuzait_artisan_3"
+		name="{=!}khuzait devious artisan"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_khuzait_artisan_3"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_4" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_khuzait_headman_1"
+		name="{=!}khuzait rebellious headman"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_khuzait_headman_1"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_4" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_khuzait_headman_2"
+		name="{=!}khuzait conservative headman"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_khuzait_headman_2"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_4" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter
+		id="spc_khuzait_headman_3"
+		name="{=!}khuzait devious headman"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.khuzait"
+		skill_template="SkillSet.spc_khuzait_headman_3"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_sarnor" />
+		</face>
+		<!--<Hero id="spc_notable_khuzait_4" faction="Kingdom.khuzait" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_khuzait" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_khuzait"
+				civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	
+</NPCCharacters>

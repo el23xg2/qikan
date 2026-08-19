@@ -1,0 +1,455 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<strings>
+  <!-- COMMENTS ARE REMOVED FROM HERE AND PLACED IN COMMENT_ON_ACTION STRINGS -->
+	
+
+	<string id="str_liege_title.empire" text="{=sealord}Sealord of Braavos">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.empire" text="{=sealord2}Sealord of Braavos">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title.sturgia" text="{=kingsr}King of Salt and Rock">
+		<tags>
+			<tag tag_name="SturgianTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.sturgia" text="{=queensr}Queen of Salt and Rock">
+		<tags>
+			<tag tag_name="SturgianTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title.aserai" text="{=princed}Prince of Dorne">
+		<tags>
+			<tag tag_name="AseraiTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.aserai" text="{=princessd}Princess of Dorne">
+		<tags>
+			<tag tag_name="AseraiTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title.battania" text="{=kingn}King in the North">
+		<tags>
+			<tag tag_name="BattanianTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.battania" text="{=queenn}Queen in the North">
+		<tags>
+			<tag tag_name="BattanianTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title.vlandia" text="{=wardenw}Warden of the West">
+		<tags>
+			<tag tag_name="VlandianTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.vlandia" text="{=wardenw2}Warden of the West">
+		<tags>
+			<tag tag_name="VlandianTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title.khuzait" text="{=khaldh}Khal of the Dothraki Horde">
+		<tags>
+			<tag tag_name="KhuzaitTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.khuzait" text="{=khaldh2}Khalesi of the Dothraki Horde">
+		<tags>
+			<tag tag_name="KhuzaitTag" />
+		</tags>
+	</string>
+
+	
+	<string id="str_comment_noble_introduces_self_and_clan.empire" text="{=braavintro}I am {CONVERSATION_CHARACTER.LINK}, of the house of {CLAN_NAME}. Our family has served Braavos for generations.">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.empire_honor" text="{=braavintro2}I am {CONVERSATION_CHARACTER.LINK}, of the house of {CLAN_NAME}. Our family has stood since the founding of the great city of Braavos.">
+		<tags>
+			<tag tag_name="EmpireTag" />
+			<tag tag_name="HonorTag" weight="1" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.empire_mercy" text="{=braavintro3}I am {CONVERSATION_CHARACTER.LINK}, of the house of {CLAN_NAME}. Though one should not be too proud of one's lineage, I am glad to say that we have always taken seriously our duty to protect the common folk of Braavos.">
+		<tags>
+			<tag tag_name="EmpireTag" />
+			<tag tag_name="MercyTag" weight="1" />
+		</tags>
+	</string>
+	<!-- Maybe not curt or ironic. Add separate ironic? -->
+	<string id="str_comment_noble_introduces_self_and_clan.empire_boasting" text="{=braavintro4}I am {CONVERSATION_CHARACTER.LINK}, of the house of {CLAN_NAME}, one of the most illustrious families in the annals of the Braavos.">
+		<tags>
+			<tag tag_name="EmpireTag" />
+			<tag tag_name="UncharitableTag" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.empire_boasting_cruel" text="{=braavintro5}I am {CONVERSATION_CHARACTER.LINK}, of the house of {CLAN_NAME}, one of the most illustrious families in the annals of Braavos. The barbarians we have slain, and the glory we have won, is second to none.">
+		<tags>
+			<tag tag_name="EmpireTag" />
+			<tag tag_name="UncharitableTag" />
+			<tag tag_name="CruelTag" weight="1" />
+		</tags>
+	</string>
+	
+	<string id="str_comment_noble_introduces_self_and_clan.sturgia" text="{=ironintro}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}, we hail from the Iron Islands since ancient times.">
+		<tags>
+			<tag tag_name="SturgianTag" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.sturgia_boasting" text="{=ironintro2}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}, a name you will have heard many times in the sagas of the Ironborn.">
+		<tags>
+			<tag tag_name="SturgianTag" />
+			<tag tag_name="UncharitableTag" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.sturgia_boasting_2" text="{=ironintro3}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}. We are of salt and rock, none like you on the mainland.">
+		<tags>
+			<tag tag_name="SturgianTag" />
+			<tag tag_name="HonorTag" weight="1" />
+		</tags>
+	</string>
+	
+	<string id="str_comment_noble_introduces_self_and_clan.battania" text="{=northintro}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}, one of the ancient lineages of the North.">
+		<tags>
+			<tag tag_name="BattanianTag" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.battania_boasting" text="{=northintro2}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}. The fame of our family is second to none in the songs of the North.">
+		<tags>
+			<tag tag_name="BattanianTag" />
+			<tag tag_name="UncharitableTag" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.battania_boasting_harsh" text="{=northintro3}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}. No harder family in all of the North.">
+		<tags>
+			<tag tag_name="BattanianTag" />
+			<tag tag_name="CruelTag" weight="1" />
+			<tag tag_name="UncharitableTag" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.battania_boasting_ironic" text="{=northintro4}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}. The blood of the First Men run through our veins, of course thats what they say in the Iron Islands and north of the Wall also.">
+		<tags>
+			<tag tag_name="BattanianTag" />
+			<tag tag_name="PersonaIronicTag" weight="1" />
+			<tag tag_name="UncharitableTag" />
+		</tags>
+	</string>
+	
+	<string id="str_comment_noble_introduces_self_and_clan.vlandia" text="{=westintro}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}. Our family has served the Warden of the West for generations.">
+		<tags>
+			<tag tag_name="VlandianTag" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.vlandia" text="{=westintro2}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}. We hold our lands in fief to {LIEGE_TITLE}, and we honor our oaths of fealty.">
+		<tags>
+			<tag tag_name="VlandianTag" />
+			<tag tag_name="HonorTag" weight="1" />
+			<tag tag_name="PersonaEarnestTag" weight="+1" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.vlandia_boasting" text="{=westintro3}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}, one of the most illustrious families in the annals of the Westerlands.">
+		<tags>
+			<tag tag_name="VlandianTag" />
+			<tag tag_name="UncharitableTag" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.vlandia_boasting_ironic" text="{=westintro4}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}. We serve the lord of Casterly Rock. I pass by the ruins of Castamere often as a reminder of my place.">
+		<tags>
+			<tag tag_name="VlandianTag" />
+			<tag tag_name="PersonaIronicTag" weight="+1" />
+			<tag tag_name="CruelTag" weight="1" />
+		</tags>
+	</string>
+	
+	<!--string id="str_comment_noble_introduces_self_obscure_ironic.aserai" text="{=OV2ogdoW}I am {CONVERSATION_CHARACTER.LINK}, an emir of {LIEGE_TITLE}. My lineage is not so famous - but when my deeds are done it will be my name, not that of some ancient forefather who died centuries ago, that my descendants will remember.">
+    <tags>
+  	<tag tag_name="AseraiTag" />
+  	<tag tag_name="PersonaIronicTag" weight="+1" />
+  	<tag tag_name="AmoralTag" weight="+1" />
+    </tags>
+  </string-->
+	<string id="str_comment_noble_introduces_self_and_clan.aserai" text="{=dorneintro}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}, a noble house of Dorne.">
+		<tags>
+			<tag tag_name="AseraiTag" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.aserai_boasting" text="{=dorneintro2}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}, the most ancient and noble of the Dornish.">
+		<tags>
+			<tag tag_name="AseraiTag" />
+			<tag tag_name="UncharitableTag" />
+		</tags>
+	</string>
+	
+	<string id="str_comment_noble_introduces_self_and_clan.khuzait_boasting" text="{=dothintro}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}. We follow the great Khal for glory and plunder.">
+		<tags>
+			<tag tag_name="UncharitableTag" />
+			<tag tag_name="KhuzaitTag" />
+		</tags>
+	</string>
+	<string id="str_comment_noble_introduces_self_and_clan.khuzait" text="{=dothintro2}I am {CONVERSATION_CHARACTER.LINK}, of the {CLAN_NAME}. We will fight with the Khal until we reach the Nightlands.">
+		<tags>
+			<tag tag_name="KhuzaitTag" />
+		</tags>
+	</string>
+
+
+	<string
+		id="str_lord_intrigue_accept.default"
+		text="{=8WLSZRZc}Very well. What do you propose?">
+		<tags>
+			<tag
+				
+				 />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.freefolk" text="{=freeliege}King Beyond the Wall">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.freefolk" text="{=freeliege2}Queen Beyond the Wall">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.nightswatch" text="{=nwliege}Lord Commander of the Night's Watch">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.nightswatch" text="{=nwliege2}Lord Commander of the Night's Watch">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.skagosi" text="{=skagliege}King of Skagos">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.skagosi" text="{=skagliege2}Queen of Skagos">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.vale" text="{=valeliege}Warden of the East">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.vale" text="{=valeliege2}Warden of the East">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.river" text="{=rivliege}Lord Paramount of the Trident">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.river" text="{=rivliege2}Lord Paramount of the Trident">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.dragonstone" text="{=dragliege}King of the Narrow Sea">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.dragonstone" text="{=dragliege2}Queen of the Narrow Sea">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.stormlands" text="{=stormliege}Stormking">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.stormlands" text="{=stormliege2}Stormqueen">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.crownlands" text="{=crownliege}King of the Seven Kingdoms">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.crownlands" text="{=crownliege2}Queen of the Seven Kingdoms">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.reach" text="{=reachliege}King of the Reach">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.reach" text="{=reachliege2}Queen of the Reach">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.summer" text="{=sumliege}Chieftain of the Summer Isles">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.summer" text="{=sumliege2}Chieftainess of the Summer Isles">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.tyroshi" text="{=tyrliege}Archon of Tyrosh">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.tyroshi" text="{=tyrliege2}Archon of Tyrosh">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.myrish" text="{=myrliege}Magister of Myr">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.myrish" text="{=myrliege2}Magister of Myr">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.lyseni" text="{=lysliege}Magister of Lys">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.lyseni" text="{=lysliege2}Magister of Lys">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.volantine" text="{=volliege}Triarch of Volantis">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.volantine" text="{=volliege2}Triarch of Volantis">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.pentoshi" text="{=pentliege}Magister of Pentos">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.pentoshi" text="{=pentliege2}Magister of Pentos">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.lorathi" text="{=lorliege}Prince of Lorath">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.lorathi" text="{=lorliege2}Princess of Lorath">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.norvos" text="{=norliege}High Priest of Norvos">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.norvos" text="{=norliege2}High Priestess of Norvos">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.qohorik" text="{=qohliege}High Sorcerer of Qohor">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.qohorik" text="{=qohliege2}High Sorceress of Qohor">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.sarnor" text="{=sarliege}King of Sarnor">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.sarnor" text="{=sarliege2}Queen of Sarnor">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.yiti" text="{=yitliege}Khan">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.yiti" text="{=yitliege2}Khan">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.valyrian" text="{=lyrliege}King">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.valyrian" text="{=lyrliege2}Queen">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+
+	<string id="str_liege_title.ghiscari" text="{=ghisliege}Emperor">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	<string id="str_liege_title_female.ghiscari" text="{=ghisliege2}Emperess">
+		<tags>
+			<tag tag_name="EmpireTag" />
+		</tags>
+	</string>
+	
+	
+</strings>

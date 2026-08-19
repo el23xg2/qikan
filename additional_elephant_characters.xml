@@ -1,0 +1,5 @@
+<ElephantCharacters>
+  <Mapping armor="volantene_elephant_armor_tier_4" character="brotherhood_of_woods_tier_3" count="4"/>
+  <Mapping armor="volantene_elephant_armor_tier_3" character="brotherhood_of_woods_tier_2" count="2"/>
+  <Mapping armor="volantene_elephant_armor_tier_2" character="brotherhood_of_woods_tier_1" count="1"/>
+</ElephantCharacters>

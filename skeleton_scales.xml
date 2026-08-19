@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Scales>
+    <Scale id="dragon_green" skeleton="dragon_skeleton" mount_sit_bone_scale="1,1,1" mount_radius_adder="0.3">
+        <BoneScales>
+		<BoneScale bone_name="hips" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="spine02" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="spine03" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="neck01" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="bicep_r" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="bicep_l" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="foot_l" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="hand_r" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="shoulder_l" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="shoulder_r" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="thigh_l" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="thigh_r" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="head" scale="1.000, 1.000, 1.000"/>
+			<BoneScale bone_name="neck04" scale="1.000, 1.000, 1.000"/>
+			
+	</BoneScales>
+    </Scale>
+
+	
+</Scales>
+

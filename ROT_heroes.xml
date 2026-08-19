@@ -1,0 +1,1267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Heroes>
+  <!--lords.xml-->
+  <Hero id="main_hero"  faction="Faction.player_faction"/>
+  
+  <Hero id="dead_lord_2_1" alive="false" faction="Faction.clan_sturgia_2"/>
+  <Hero id="dead_lord_2_2" alive="false" faction="Faction.clan_sturgia_2"/>
+  <Hero id="dead_lord_3_1" alive="false" faction="Faction.clan_aserai_2"/>
+  <Hero id="dead_lord_6_1" alive="false" faction="Faction.clan_khuzait_1"/>
+  <Hero id="dead_lord_6_2" alive="false" faction="Faction.clan_khuzait_2"/>
+  <Hero id="dead_lord_6_3" alive="false" faction="Faction.clan_khuzait_3"/>
+  <Hero id="dead_lord_6_4" father="Hero.dead_lord_6_3" alive="false" faction="Faction.clan_khuzait_3"/>
+  <!-- Empire north 1 -->
+  <Hero id="lord_1_1" spouse="Hero.lord_1_2" faction="Faction.clan_empire_north_1" text="{=yohndes}Yohn Royce, known as 'Bronze' Yohn, is the Lord of Runestone and the head of the senior branch of House Royce. Lord Royce is a famous tourney knight who dons a set of bronze armor while competing. The armor is said to be thousands of years old and its inscribed runes can allegedly ward its owner from harm."/>
+  <Hero id="lord_1_2" spouse="Hero.lord_1_1" faction="Faction.clan_empire_north_1" text="{=ROT8ced0714d}Lady Royce of Runestone, wife of Lord Yohn Royce."/>
+  <Hero id="lord_1_41" faction="Faction.clan_empire_north_1" text="{=ROT868b5cbcd}Lord Nestor Royce is the senior member of a cadet branch of House Royce and Keeper of the Gates of the Moon. He is the cousin of Lord Yohn Royce, and is a widower. He has served as High Steward of the Vale for the fourteen years."/>
+  <Hero id="lord_1_411" father="Hero.lord_1_1" faction="Faction.clan_empire_north_1" text="{=ROT1925edabd}Ser Robar Royce also known as Robar the Red is a knight from House Royce and is the second eldest son of the Lord of Runestone. He has aspirations to serve as a Kingsguard."/>
+  <Hero id="lord_1_31" father="Hero.lord_1_1" mother="Hero.lord_1_2" faction="Faction.clan_empire_north_1" text="{=ROT1243f6498}Rhea Royce is a noblewoman of House Royce and is the daughter of Lord Yohn Royce of Runestone."/>
+  <Hero id="lord_1_1_1" faction="Faction.clan_empire_north_1"/>
+  <Hero id="lord_1_1_2" father="Hero.lord_1_1" mother="Hero.lord_1_2" faction="Faction.clan_empire_north_1" text="{=ROT28ed3b69f}Ysilla Royce is a noblewoman of House Royce and is the daughter of Lord Yohn Royce of Runestone."/>
+  <Hero id="lord_1_21" father="Hero.lord_1_1" mother="Hero.lord_1_2" faction="Faction.clan_empire_north_1" text="{=ROT5fc4d1962}Ser Andar Royce is a knight from House Royce and is the eldest son and heir of Yohn Royce, Lord of Runestone."/>
+  <!-- Empire north 2 -->
+  <Hero id="lord_1_3" faction="Faction.clan_empire_north_2" text="{=edmuredes}The current Lord Paramout of the Riverlands. He is the son and heir of the late Lord Hoster Tully and is also a knight of the realm. Edmure was a squire to Brandon Stark before his death. He is hot headed, but has his heart in the right place. He is also the third and youngest child."/>
+  <Hero id="lord_1_4" faction="Faction.clan_empire_north_2"/>
+  <Hero id="lord_1_22" faction="Faction.clan_empire_north_2" text="{=ROT7376ca6bc}Norbert Vance is the Lord of Atranta and the head of House Vance of Atranta. Norbert squired for Lord Darry in his youth, alongside a young Brynden Tully."/>
+  <Hero id="lord_1_42" faction="Faction.clan_empire_north_2" text="{=ROT211bca9e6}Clement Piper is the Lord of Pinkmaiden and head of House Piper. He has at least two sons, Ser Marq and Lewys Piper."/>
+  <Hero id="lord_1_32" faction="Faction.clan_empire_north_2"/>
+  <Hero id="lord_1_422" father="Hero.lord_1_42" mother="Hero.lord_1_1_4" faction="Faction.clan_empire_north_2" text="{=ROT1efae5b60}Ser Marq Piper is a knight from House Piper. He is the heir of Clement Piper, Lord of Pinkmaiden Castle."/>
+  <Hero id="lord_1_1_3" spouse="Hero.lord_1_22" faction="Faction.clan_empire_north_2"/>
+  <Hero id="lord_1_1_4" spouse="Hero.lord_1_42" faction="Faction.clan_empire_north_2"/>
+  <Hero id="lord_1_1_5" faction="Faction.clan_empire_north_2"/>
+  <Hero id="lord_1_1_6" faction="Faction.clan_empire_north_2"/>
+  <!-- Empire north 3 -->
+  <Hero id="lord_1_5" spouse="Hero.lord_1_1_7" faction="Faction.clan_empire_north_3" text="{=ROT0098642b3}Walder Frey is the Lord of the Crossing and head of House Frey. Though Walder is very, very old and infirm, he still maintains an active hand in the running of his house at the Twins. Walder has become famous for siring many children and surviving many wives. He is to marry his eighth wife and has over a hundred descendants, base and trueborn. Walder has had twenty-two trueborn sons and seven trueborn daughters from his marriages, with an unknown number of bastard sons and daughters. He places a great emphasis on family loyalty, though his descendants jockey ruthlessly for his favor. Many Freys name their sons Walder and daughters Walda hoping that the lord will favor them."/>
+  <Hero id="lord_1_1_7" spouse="Hero.lord_1_5" faction="Faction.clan_empire_north_3" text="{=ROT4a0305809}Lady Joyeuse Erenford is a member of House Erenford and the eighth wife of Lord Walder Frey."/>
+  <Hero id="lord_1_1_8" father="Hero.lord_1_5" faction="Faction.clan_empire_north_3" text="{=ROT8c40ac596}Ser Stevron Frey is a knight from House Frey, Lord Walder Frey's firstborn son, and heir to the Twins. His mother was Lady Perra Royce."/>
+  <!-- son of neretzes and his wife-->
+  <Hero id="lord_1_6" father="Hero.lord_1_5" faction="Faction.clan_empire_north_3" text="{=ROT2cf58cad4}Lothar Frey, often called Lame Lothar, is a member of House Frey, the twelfth son of Lord Walder Frey, and his eldest son by his fourth wife Lady Alyssa Blackwood."/>
+  <Hero id="lord_1_33" father="Hero.lord_1_5" faction="Faction.clan_empire_north_3" text="{=ROT2ea14a543}Ser Aenys Frey is a knight from House Frey and is the third son of Walder Frey, Lord of the Crossing, and his first spouse, Lady Perra Royce. Aenys is married to Tyana Wylde, and has two sons with her, Aegon and Ser Rhaegar."/>
+  <Hero id="lord_1_43" father="Hero.lord_1_5" faction="Faction.clan_empire_north_3" text="{=ROT241853e19}Walder Frey, called Black Walder to differentiate him from others with the same name, is a member of House Frey. He is the second son of Ser Ryman Frey, grandson to Ser Stevron Frey, and great-grandson of Lord Walder Frey. It is rumored that Black Walder has fathered many of Lord Walder's alleged children."/>
+  <!-- lieutenant and family -->
+  <Hero id="lord_1_1_9" father="Hero.lord_1_5" faction="Faction.clan_empire_north_3" text="{=ROT2b815d799}Ser Emmon Frey is a knight from House Frey and is the second son of Lord Walder Frey and Lady Perra Royce. He is married to Lady Genna Lannister."/>
+  <Hero id="lord_1_1_10" father="Hero.lord_1_5" faction="Faction.clan_empire_north_3" text="{=ROT930969eba}Roslin Frey is a noblewoman of House Frey, the only daughter of Lord Walder Frey by his sixth wife, Lady Bethany Rosby, but his fifth overall. Roslin has four older brothers –Ser Perwyn, Ser Benfrey, Maester Willamen, and Olyvar– and many half-siblings."/>
+  <Hero id="lord_1_1_11" faction="Faction.clan_empire_north_3" text="{=ROTbbbfda1c6}Ser Walder Rivers is the eldest of Walder Frey's bastards. Though not a trueborn Frey, he is often put in positions of responsibility due to his strong reputation as a warrior."/>
+  <!-- Empire north 4 -->
+  <Hero id="lord_1_1_12" spouse="Hero.lord_1_20" faction="Faction.clan_empire_north_4" text="{=niI9dpuu}Lady Corbray is a merchant's daughter and the second wife of Lyonel Corbray, the Lord of Heart's Home and the head of House Corbray. Petyr Baelish, a former customs officer at the port of Gulltown, brokered a marriage between the merchant's daughter and Lord Lyonel Corbray of Heart's Home after his first wife's passing."/>
+  <Hero id="lord_1_1_13" faction="Faction.clan_empire_north_4" text="{=ROT9ca4ac9f6}Lucas Corbray is a knight of House Corbray. He is the younger brother of Lord Lyonel and Ser Lyn Corbray."/>
+  <Hero id="lord_1_20" spouse="Hero.lord_1_1_12" faction="Faction.clan_empire_north_4" text="{=ROT77270787c}Lyonel Corbray is Lord of Heart's Home and head of House Corbray. He has two brothers, Ser Lyn and Ser Lucas."/>
+  <Hero id="lord_1_64" faction="Faction.clan_empire_north_4" text="{=ROT8810eb642}Ser Lyn Corbray is a knight from House Corbray who wields Lady Forlorn, a sword of Valyrian steel. He is the heir of his elder brother, Lord Lyonel Corbray of Heart's Home."/>
+  <!-- Empire north 5 -->
+  <Hero id="lord_1_1_14" spouse="Hero.lord_1_50" faction="Faction.clan_empire_north_5"/>
+  <Hero id="lord_1_1_17" faction="Faction.clan_empire_north_5" text="{=ROT674a3f4ad}Utherydes Wayn is the steward of Riverrun under Edmure Tully. He is the only known member of House Wayn."/>
+  <Hero id="lord_1_50" faction="Faction.clan_empire_north_5" text="{=ROTf8c7b765c}Ser Brynden Tully, also known as Brynden Blackfish, Brynden the Blackfish, or simply the Blackfish, is a knight from House Tully. He is the younger brother of Hoster Tully, Lord Paramount of the Trident, and the uncle of Lady Catelyn Stark, Lady Lysa Arryn, and Ser Edmure Tully. The Blackfish has served as the Knight of the Gate for House Arryn since Robert's Rebellion. He has since resigned from his position in the Vale and returned to his Tully roots to defend the Riverlands against the Lannisters."/>
+  <Hero id="lord_1_66" faction="Faction.clan_empire_north_5" text="{=ROT4998b95a1}Ser Tristan Ryger is a knight of House Ryger who serves the Tullys in Riverrun. He is a childhood friend of Edmure Tully."/>
+  <!-- Empire north 6 -->
+  <Hero id="lord_1_1_15" spouse="Hero.lord_1_51" faction="Faction.clan_empire_north_6"/>
+  <Hero id="lord_1_1_16" father="Hero.lord_1_67" faction="Faction.clan_empire_north_6" text="{=ROTc2c6a704f}Ser Eustace Hunter is a knight from House Hunter. He is the second son of Lord Eon Hunter."/>
+  <Hero id="lord_1_51" father="Hero.lord_1_67" spouse="Hero.lord_1_1_15" faction="Faction.clan_empire_north_6" text="{=ROT5feba454b}Ser Gilwood Hunter is a knight from House Hunter of Longbow Hall. He is the eldest son and heir of Lord Eon Hunter."/>
+  <Hero id="lord_1_67" faction="Faction.clan_empire_north_6" text="{=ROTfd99e4d6a}Eon Hunter is the Lord of Longbow Hall and the head of House Hunter. He has three quarrelsome sons: Gilwood, Eustace and Harlan Hunter."/>
+  <!-- Phalentes, clan North 7 -->
+  <Hero id="lord_1_58" spouse="Hero.lord_1_70" faction="Faction.clan_empire_north_7" text="{=ROT2fdfa3c21}The lord of Seagard and a tourney knight. During Robert’s rebellion it is said that he slew three of Rhaegar Targaryen’s bannermen himself to avenge the death of his brother."/>
+  <Hero id="lord_1_70" spouse="Hero.lord_1_58" faction="Faction.clan_empire_north_7"/>
+  <Hero id="lord_NE7_u" father="Hero.lord_1_58" mother="Hero.lord_1_70" faction="Faction.clan_empire_north_7" text="{=ROT85068a27e}The son and heir of Jason Mallister. It is said that he enjoys drink, the company of women and hawking. He is also good friends with Ser Edmure Tully."/>
+  <!-- Empire north 8 - Vatatzes-->
+  <Hero id="lord_NE8_l" spouse="Hero.lord_NE8_s" faction="Faction.clan_empire_north_8" text="{=ROTc76c9c590}Tytos Blackwood is the Lord of Raventree Hall and the head of House Blackwood in the riverlands. Lord Blackwood appreciates honor and chivalry. He is noted to be a skilled warrior and friend of the Starks of Winterfell. Tytos has a feud with Lord Jonos Bracken."/>
+  <Hero id="lord_NE8_s" spouse="Hero.lord_NE8_l" faction="Faction.clan_empire_north_8"/>
+  <Hero id="lord_NE8_c1" father="Hero.lord_NE8_l" mother="Hero.lord_NE8_s" faction="Faction.clan_empire_north_8" text="{=ROT920a00f51}Eldest son and heir of Lord Tytos Blackwood."/>
+  <Hero id="lord_NE8_c2" father="Hero.lord_NE8_l" mother="Hero.lord_NE8_s" faction="Faction.clan_empire_north_8" text="{=ROT8173c7c11}The only daughter of Lord Tytos Blackwood and is a gentle and sheltered girl."/>
+  <Hero id="lord_1_56" father="Hero.lord_NE8_l" spouse="Hero.lord_1_56_1" faction="Faction.clan_empire_north_8" text="{=ROT5d66bb961}Hoster Blackwood, called Hos by family and friends, is the third son of Lord Tytos Blackwood of Raventree Hall."/>
+  <Hero id="lord_1_56_1" spouse="Hero.lord_1_56" faction="Faction.clan_empire_north_8"/>
+  <!-- Empire north 9 - Serapides-->
+  <Hero id="lord_NE9_l" faction="Faction.clan_empire_north_9" text="{=ROT2da3fda11}William Mooton is Lord of Maidenpool and head of House Mooton."/>
+  <Hero id="lord_NE9_s" father="Hero.lord_NE9_l" faction="Faction.clan_empire_north_9"/>
+  <Hero id="lord_NE9_d" father="Hero.lord_NE9_l" faction="Faction.clan_empire_north_9"/>
+  <!-- Empire west 1 -->
+  <Hero id="lord_1_7" faction="Faction.clan_empire_west_1" text="{=ROTc44a71f26}Mace Tyrell is the Lord of Highgarden, Lord Paramount of the Mander, Defender of the Marches, High Marshal of the Reach, Warden of the South, and head of House Tyrell. Mace became Lord of Highgarden once his father, Lord Luthor Tyrell, rode off a cliff while hawking."/>
+  <Hero id="lord_1_75" father="Hero.lord_1_7" faction="Faction.clan_empire_west_1" text="{=ROT48c22c5e5}Ser Garlan Tyrell, known as Garlan the Gallant, is a knight of House Tyrell and the second son of Lord Mace Tyrell and Lady Alerie Hightower. He is an exceptionally skilled swordsman, preferring to train against three or four swordsmen, so as to better prepare himself for actual battle, but his lack of interest in gaining glory makes him less famous than Loras."/>
+  <Hero id="lord_1_8" father="Hero.lord_1_7" faction="Faction.clan_empire_west_1" text="{=ROT1a79f884c}Margaery Tyrell is the only daughter of Lord Mace Tyrell and his wife, Lady Alerie Hightower. She has three older brothers, Willas, Ser Garlan, and Ser Loras."/>
+  <Hero id="lord_1_34" faction="Faction.clan_empire_west_1" text="{=ROTd74f734e3}Megga Tyrell is a member of House Tyrell, being the granddaughter of Ser Quentin Tyrell, a cousin of Mace Tyrell, the Lord of Highgarden. The only daughter of Ser Olymer Tyrell and his wife, Lysa Meadows, Megga has two older brothers: Raymund and Rickard Tyrell."/>
+  <Hero id="lord_1_24" father="Hero.lord_1_7" faction="Faction.clan_empire_west_1" text="{=ROTf837956ee}Willas Tyrell is a member of House Tyrell and the eldest son of Lord Mace Tyrell and Lady Alerie Hightower. He is the heir to Highgarden."/>
+  <Hero id="lord_1_44" father="Hero.lord_1_7" faction="Faction.clan_empire_west_1" text="{=ROTe7aa998c6}Ser Loras Tyrell, also known as the Knight of Flowers, is a knight from House Tyrell and the third son of Lord Mace Tyrell of Highgarden and his wife, Lady Alerie Hightower. He is a highly skilled knight and jouster. His tournament successes, dazzling good looks, and ostentatious showmanship has made him a celebrated figure in the courts of the Seven Kingdoms. He is currenlty serving as Renly Baratheon's Lord Commander of the Rainbow Guard."/>
+  <!-- Empire west 2 -->
+  <Hero id="lord_1_9" faction="Faction.clan_empire_west_2" text="{=xL95EfpQ}Lord of Storm's End and brother to the late king Robert Baratheon."/>
+  <Hero id="lord_1_10" faction="Faction.clan_empire_west_2"/>
+  <Hero id="lord_1_35" faction="Faction.clan_empire_west_2"/>
+  <Hero id="lord_1_25" faction="Faction.clan_empire_west_2" text="{=ROT4c7c835ea}Ser Cortnay Penrose is a knight of House Penrose. The son of Lord Penrose, he is named by Renly Baratheon as castellan of Storm's End."/>
+  <Hero id="lord_1_23" faction="Faction.clan_empire_west_2" text="{=pl86rbh9}Also known as Bryce the Orange, Bryce became the head of his House after his father, mother, brother, and all his sisters succumbed to a terrible chill in 289 AC. Bryce's only known living relative is his bastard half-brother, Ser Rolland Storm. He has joined King Renly's Rainbow Kingsguard."/>
+  <!-- Empire west 3 -->
+  <Hero id="lord_1_11" spouse="Hero.ROTlord_505" faction="Faction.clan_empire_west_3" text="{=ROTb49d22875}Stannis Baratheon is the head of House Baratheon of Dragonstone and the Lord of Dragonstone. He is the secondborn son of Steffon Baratheon, Lord of Storm's End, and Lady Cassana Estermont. He has an older brother, King Robert I Baratheon, and a younger brother, Lord Renly Baratheon. Stannis serves on Robert's small council as the master of ships. Influenced by Melisandre, Stannis adopts a new sigil which depicts the Baratheon stag enclosed within a red heart surrounded by orange flame."/>
+  <Hero id="lord_1_111" faction="Faction.clan_empire_west_3" text="{=ROTe9684f0d2}Ser Andrew Estermont is a knight from House Estermont and son of Ser Lomas Estermont. Ser Andrew served as Stannis Baratheon's former squire."/>
+  <Hero id="lord_1_12" faction="Faction.clan_empire_west_3" text="{=ROT133da569e}Melisandre is a red priestess of R'hllor and a shadowbinder, hailing from the city of Asshai in the Further East of Essos. She has joined the court of Stannis Baratheon, Lord of Dragonstone, believing him to be Azor Ahai reborn, a hero destined to defeat the Great Other. She has become an influential advisor to him and his family."/>
+  <Hero id="lord_1_36" father="Hero.lord_1_11" mother="Hero.ROTlord_505" faction="Faction.clan_empire_west_3" text="{=s2Wbx6bg}Only child of Stannis Baratheon. She was inflicted with grayscale as baby, but was cured. Her face is permanently disfigured because of it."/>
+  <Hero id="lord_1_26" faction="Faction.clan_empire_west_3" text="{=ROT0371399d8}Ser Axell Florent is a knight of House Florent who serves as the castellan of Dragonstone for his nephew-in-law, Lord Stannis Baratheon. He is the younger brother of Lord Alester Florent of Brightwater Keep."/>
+	<Hero id="ROTlord_505" spouse="Hero.lord_1_11" faction="Faction.clan_empire_west_3"/>
+  <!-- empire west 4 -->
+  <Hero id="lord_1_40" spouse="Hero.lord_1_40_1" faction="Faction.clan_empire_west_4" text="{=ROT3f45467eb}Ralph Buckler is Lord of Bronzegate and head of House Buckler. He is a Bannerman of House Baratheon."/>
+  <Hero id="lord_1_40_1" spouse="Hero.lord_1_40" faction="Faction.clan_empire_west_4"/>
+  <Hero id="lord_1_46" faction="Faction.clan_empire_west_4" />
+  <Hero id="lord_1_46_1" faction="Faction.clan_empire_west_4" text="{=ROTce902a9c5}Ser Brus Buckler is a knight from House Buckler. He is the cousin of Ralph Buckler, Lord of Bronzegate."/>
+  <!-- empire west 5 -->
+  <Hero id="lord_1_45" spouse="Hero.lord_1_45_1" faction="Faction.clan_empire_west_5" text="{=ROT88f05f84a}Selwyn Tarth, or Selywn of Tarth, is the Lord of Tarth, Lord of Evenfall, and the head of House Tarth. Known as the Evenstar, Selwyn has one remaining child, his daughter and heir, Brienne who has joined Renly's Rainbow Guard."/>
+  <Hero id="lord_1_45_1" spouse="Hero.lord_1_45" faction="Faction.clan_empire_west_5"/>
+  <Hero id="lord_1_45_2" faction="Faction.clan_empire_west_5"/>
+  <Hero id="lord_1_45_3" faction="Faction.clan_empire_west_5"/>
+  <Hero id="lord_1_57" spouse="Hero.lord_1_57_1" faction="Faction.clan_empire_west_5"/>
+  <Hero id="lord_1_57_1" spouse="Hero.lord_1_57" faction="Faction.clan_empire_west_5"/>
+  <Hero id="lord_1_57_2" father="Hero.lord_1_57" mother="Hero.lord_1_57_1" faction="Faction.clan_empire_west_5"/>
+  <!-- empire west 6 -->
+  <Hero id="lord_1_52" spouse="Hero.lord_1_52_1" faction="Faction.clan_empire_west_6" text="{=ROTc787da4cc}Monford Velaryon is the Lord of the Tides, the Master of Driftmark, and the head of House Velaryon. Aurane Waters, the Bastard of Driftmark, is his bastard half-brother. He has a young son and heir, Monterys Velaryon."/>
+  <Hero id="lord_1_52_1" spouse="Hero.lord_1_52" faction="Faction.clan_empire_west_6"/>
+  <Hero id="lord_1_52_2" father="Hero.lord_1_52" mother="Hero.lord_1_52_1" faction="Faction.clan_empire_west_6"/>
+  <Hero id="lord_1_62" spouse="Hero.lord_1_62_1" father="Hero.lord_1_52" mother="Hero.lord_1_52_1" faction="Faction.clan_empire_west_6" text="{=ROT0810d4790}Monterys Velaryon is a member of House Velaryon and is the young heir of Monford Velaryon, Lord of the Tides."/>
+  <Hero id="lord_1_62_1" spouse="Hero.lord_1_62" faction="Faction.clan_empire_west_6"/>
+  <!-- empire west 7 -->
+  <Hero id="lord_1_53" faction="Faction.clan_empire_west_7"/>
+  <Hero id="lord_1_73" spouse="Hero.lord_1_73_1" faction="Faction.clan_empire_west_7"/>
+  <Hero id="lord_1_73_1" spouse="Hero.lord_1_73" faction="Faction.clan_empire_west_7"/>
+  <!-- Maneolis, clan West 8 -->
+  <Hero id="lord_1_71" faction="Faction.clan_empire_west_8"/>
+  <Hero id="lord_WE8_c" faction="Faction.clan_empire_west_8"/>
+  <Hero id="lord_WE8_u" faction="Faction.clan_empire_west_8"/>
+  <!-- Palladios, somewhat dull clan leader, his politically astute sister and her husband-->
+  <Hero id="lord_WE9_l" faction="Faction.clan_empire_west_9" text="{=ROTfad573df9}Ser Davos Seaworth, commonly called the Onion Knight, and sometimes Davos Shorthand, is the head of House Seaworth. He was once a smuggler, but after Robert's Rebellion he became a landed knight and Stannis Baratheon's most honest and loyal supporter. Davos created his own house sigil, a black ship with an onion on the sails upon a grey field. Davos captains Black Betha. He has seven sons, many of them serving on ships in Stannis's fleet. His wife Marya tends his lands on Cape Wrath."/>
+  <Hero id="lord_WE9_u" spouse="Hero.lord_WE9_u2" faction="Faction.clan_empire_west_9" text="{=ROT0e0a47f20}Marya Seaworth is the wife of Ser Davos Seaworth, and mother of his seven sons."/>
+  <Hero id="lord_WE9_u2" spouse="Hero.lord_WE9_u" faction="Faction.clan_empire_west_9"/>
+  <!-- EMPIRE SOUTH 1 -->
+  <Hero id="lord_1_14" faction="Faction.clan_empire_south_1" text="{=danytext}Mother of Dragons whose main desire is to reclaim her father's throne in King's Landing. "/>
+  <Hero id="lord_1_27" faction="Faction.clan_empire_south_1"/>
+  <Hero id="lord_1_27_1" faction="Faction.clan_empire_south_1"/>
+  <Hero id="lord_1_27_2" faction="Faction.clan_empire_south_1"/>
+  <Hero id="lord_1_27_3" faction="Faction.clan_empire_south_1"/>
+  <Hero id="lord_1_37" faction="Faction.clan_empire_south_1" text="{=ZwavTRcF}A dothraki bloodrider that remained loyal to Danaerys after Khal Drogo died."/>
+  <Hero id="lord_1_47" faction="Faction.clan_empire_south_1"/>
+  <Hero id="lord_1_47_1" faction="Faction.clan_empire_south_1"/>
+  <Hero id="lord_1_47_2" faction="Faction.clan_empire_south_1"/>
+  <Hero id="lord_1_47_3" faction="Faction.clan_empire_south_1"/>
+  <!-- empire south 2 -->
+  <Hero id="lord_1_15" spouse="Hero.lord_1_16" faction="Faction.clan_empire_south_2"/>
+  <Hero id="lord_1_155" father="Hero.lord_1_15" mother="Hero.lord_1_16" faction="Faction.clan_empire_south_2"/>
+  <Hero id="lord_1_16" spouse="Hero.lord_1_15" faction="Faction.clan_empire_south_2"/>
+  <Hero id="lord_1_28" father="Hero.lord_1_15" mother="Hero.lord_1_16" faction="Faction.clan_empire_south_2"/>
+  <Hero id="lord_1_38" father="Hero.lord_1_15" mother="Hero.lord_1_16" faction="Faction.clan_empire_south_2"/>
+  <Hero id="lord_1_48" spouse="Hero.lord_1_48_1" faction="Faction.clan_empire_south_2"/>
+  <Hero id="lord_1_48_1" spouse="Hero.lord_1_48" faction="Faction.clan_empire_south_2"/>
+  <Hero id="lord_1_48_2" father="Hero.lord_1_48" mother="Hero.lord_1_48_1" faction="Faction.clan_empire_south_2"/>
+  <Hero id="lord_1_48_3" father="Hero.lord_1_48" mother="Hero.lord_1_48_1" faction="Faction.clan_empire_south_2"/>
+  <!-- empire south 3 -->
+  
+  <Hero id="lord_1_29" father="Hero.lord_1_17" faction="Faction.clan_empire_south_3" text="{=ROTe5d303571}The Bastard of the Deadfort, known to be cruel and sick, Ramsay is the product of Roose raping his mother and killing her husband. It is also whispered that Ramsay killed his legitimate brother so he’d be his father’s only son."/>
+  <Hero id="lord_1_17" spouse="Hero.lord_1_18" faction="Faction.clan_empire_south_3" text="{=ROT0654e953e}Known as the 'Leech Lord' as he sees leeching as a means to stay healthy. He is known to practice the 'the first night' which is outlawed in the Seven Kingdoms, but was a First Man tradition."/>
+  <Hero id="lord_1_18" spouse="Hero.lord_1_17" faction="Faction.clan_empire_south_3" text="{=ROTe8033ca24}Walda Frey, known as Fat Walda, is the second daughter of Merrett Frey and Mariya Darry, and a granddaughter of Lord Walder Frey, the head of House Frey. had offered Roose his prospective bride's weight in silver for her dowry. Lord Bolton chose the fattest available female member of House Frey."/>
+  <Hero id="lord_1_39" faction="Faction.clan_empire_south_3" text="{=ROTa3eaf6e80}Myranda is a servant of House Bolton of the Dreadfort and one of Ramsay Snow's bedwarmers. She is the daughter of the Kennel Master Ben Bones."/>
+  <!-- South 4: Hongeros -->
+  <Hero id="lord_1_30" spouse="Hero.lord_1_30_1" faction="Faction.clan_empire_south_4"/>
+  <Hero id="lord_1_30_1" spouse="Hero.lord_1_30" faction="Faction.clan_empire_south_4"/>
+  <Hero id="lord_1_49" spouse="Hero.lord_1_49_1" faction="Faction.clan_empire_south_4"/>
+  <Hero id="lord_1_49_1" spouse="Hero.lord_1_49" faction="Faction.clan_empire_south_4"/>
+  <Hero id="lord_1_49_2" father="Hero.lord_1_49" mother="Hero.lord_1_49_1" faction="Faction.clan_empire_south_4"/>
+  <Hero id="lord_1_30_2" father="Hero.lord_1_30" mother="Hero.lord_1_30_1" faction="Faction.clan_empire_south_4"/>
+  <Hero id="lord_1_30_3" father="Hero.lord_1_30" mother="Hero.lord_1_30_1" faction="Faction.clan_empire_south_4"/>
+  <Hero id="lord_1_56_2" faction="Faction.clan_empire_south_4"/>
+  <!-- South 5:  -->
+  <Hero id="lord_1_63_2" father="Hero.lord_1_63" mother="Hero.lord_1_63_1" faction="Faction.clan_empire_south_5"/>
+  <Hero id="lord_1_63_3" father="Hero.lord_1_63" mother="Hero.lord_1_63_1" faction="Faction.clan_empire_south_5"/>
+  <Hero id="lord_1_63" spouse="Hero.lord_1_63_1" faction="Faction.clan_empire_south_5"/>
+  <Hero id="lord_1_63_1" spouse="Hero.lord_1_63" faction="Faction.clan_empire_south_5"/>
+  <Hero id="lord_1_74" spouse="Hero.lord_1_74_1" faction="Faction.clan_empire_south_5"/>
+  <Hero id="lord_1_74_1" spouse="Hero.lord_1_74" faction="Faction.clan_empire_south_5"/>
+  <!-- South 6:  -->
+  <Hero id="lord_1_54" spouse="Hero.lord_1_54_1" faction="Faction.clan_empire_south_6"/>
+  <Hero id="lord_1_54_1" spouse="Hero.lord_1_54" faction="Faction.clan_empire_south_6"/>
+  <Hero id="lord_1_68" spouse="Hero.lord_1_68_1" faction="Faction.clan_empire_south_6"/>
+  <Hero id="lord_1_68_1" spouse="Hero.lord_1_68" faction="Faction.clan_empire_south_6"/>
+  <!-- South 7: Avlonos -->
+  <Hero id="lord_1_69_2" father="Hero.lord_1_69" mother="Hero.lord_1_69_1" faction="Faction.clan_empire_south_7"/>
+  <Hero id="lord_1_69" spouse="Hero.lord_1_69_1" faction="Faction.clan_empire_south_7"/>
+  <Hero id="lord_1_69_1" spouse="Hero.lord_1_69" faction="Faction.clan_empire_south_7"/>
+  <Hero id="lord_1_55" spouse="Hero.lord_1_55_1" faction="Faction.clan_empire_south_7" text="{=ROTc3660a7f7}Arstan Selmy is the Lord of Harvest Hall and the head of House Selmy. He is the nephew of the famous Barristan Selmy."/>
+  <Hero id="lord_1_55_1" spouse="Hero.lord_1_55" faction="Faction.clan_empire_south_7"/>
+  <!-- South 8: Prienicos -->
+  <Hero id="lord_1_72" spouse="Hero.lord_1_72_1" faction="Faction.clan_empire_south_8"/>
+  <Hero id="lord_1_72_1" spouse="Hero.lord_1_72" faction="Faction.clan_empire_south_8"/>
+  <Hero id="lord_SE8_c" faction="Faction.clan_empire_south_8"/>
+  <!-- Vetranis, older patriarch was a child of a traitor, was rehabilitated by Arenicos-->
+  <Hero id="lord_SE9_l" spouse="Hero.lord_SE9_s" faction="Faction.clan_empire_south_9"/>
+  <Hero id="lord_SE9_s" spouse="Hero.lord_SE9_l" faction="Faction.clan_empire_south_9"/>
+  <Hero id="lord_SE9_c1" father="Hero.lord_SE9_l" mother="Hero.lord_SE9_s" faction="Faction.clan_empire_south_9"/>
+  <Hero id="lord_SE9_c2" father="Hero.lord_SE9_l" mother="Hero.lord_SE9_s" faction="Faction.clan_empire_south_9"/>
+  <!-- STURGIA - Gundaroving -->
+  <Hero id="lord_2_1" spouse="Hero.lord_2_2" faction="Faction.clan_sturgia_1" text="{=ROT7ef187fd3}Balon Greyjoy is the Lord of the Iron Islands and the head of House Greyjoy of Pyke. The captain of the Great Kraken, he is a follower of the Old Way of the ironborn and desires to bring them back to prominence. In 289 AC he proclaimed their independence from the Iron Throne, but Greyjoy's Rebellion was defeated by King Robert I Baratheon's forces. Since the death of Ned Stark, Balon has proclaimed himself King of both the Iron Islands and the North and has declared war on Robb Stark in subsequence."/>
+  <Hero id="lord_2_2" spouse="Hero.lord_2_1" faction="Faction.clan_sturgia_1" text="{=ROT1ee473fc0}Alannys Harlaw is the wife of Lord Balon Greyjoy and sister to Lord Rodrik Harlaw. She had four children with Balon; Rodrik, Maron, Asha and Theon. She is nicknamed 'Lanny' by her brother, Lord Rodrik."/>
+  <Hero id="lord_2_13_1" father="Hero.lord_2_13" faction="Faction.clan_sturgia_1"/>
+  <Hero id="lord_2_13_2" father="Hero.lord_2_13" faction="Faction.clan_sturgia_1"/>
+  <Hero id="lord_2_13_3" father="Hero.lord_2_13" faction="Faction.clan_sturgia_1"/>
+  <Hero id="lord_2_13_4" father="Hero.lord_2_13" faction="Faction.clan_sturgia_1"/>
+  <Hero id="lord_2_7" faction="Faction.clan_sturgia_1" text="{=ROT1f2343eb9}Victarion Greyjoy is a member of House Greyjoy and is a younger brother of Balon Greyjoy, Lord of the Iron Islands. He is the Lord Captain of the Iron Fleet, and his flagship is the Iron Victory."/>
+  <Hero id="lord_2_7_1" father="Hero.lord_2_1" mother="Hero.lord_2_2" faction="Faction.clan_sturgia_1" text="{=ROTef9f2b7d6}Yara Greyjoy is a member of House Greyjoy and is the eldest daughter of Lord Balon Greyjoy by his wife, Alannys Harlaw."/>
+  <Hero id="lord_2_10" father="Hero.lord_2_1" mother="Hero.lord_2_2" faction="Faction.clan_sturgia_1"/>
+  <Hero id="lord_2_13" faction="Faction.clan_sturgia_1" text="{=ROTb2a6bff1b}Euron Greyjoy, known as Crow's Eye and Euron Crow's Eye, is a member of House Greyjoy and is the eldest of Lord Balon Greyjoy's younger brothers. Euron is captain of the Silence, a ship crewed entirely by mutes whose tongues he ripped out. Euron's personal coat-of-arms is a red eye with a black pupil beneath a black iron crown supported by two crows."/>
+  <!-- Sturgia clan 2 -->
+  <Hero id="lord_2_3" faction="Faction.clan_sturgia_2" text="{=ROT4a413d0a8}Mance Rayder was once a man of the Night's Watch before breaking his vows and abandoning his post. He has since become extremely influential among the free folk, and is called the King-Beyond-the-Wall."/>
+  <Hero id="lord_2_4" faction="Faction.clan_sturgia_2"/>
+  <Hero id="lord_2_4_1" father="Hero.dead_lord_2_1" faction="Faction.clan_sturgia_2" text="{=ROT7863be7ff}Val is a member of the free folk. She is the sister of Dalla, the wife of Mance Rayder."/>
+  <Hero id="lord_2_8" faction="Faction.clan_sturgia_2" text="{=ROTd7dc735ad}The Weeper, also known as the Weeping Man, is a notorious free folk raider and leader of a war band."/>
+  <Hero id="lord_2_11" spouse="Hero.lord_2_3" father="Hero.dead_lord_2_1" faction="Faction.clan_sturgia_2" text="{=ROTf141035e9}Dalla is a wildling and the wife of Mance Rayder. She has a sister, Val."/>
+  <Hero id="lord_2_111" faction="Faction.clan_sturgia_2" text="{=ROTa485950c8}Ryk, known as Longspear Ryk, is a free folk raider and a member of Rayder's war band. Ryk is called Longspear because he is well endowed."/>
+  <!-- Sturgia clan 3 -->
+  <Hero id="lord_2_5" faction="Faction.clan_sturgia_3" text="{=ROT55426f177}Rodrik Harlaw is the Lord of Harlaw, Lord of the Ten Towers, and head of House Harlaw. He is nicknamed Rodrik the Reader because he is always reading, which is uncommon amongst the ironborn. He is the captain of Sea Song."/>
+  <Hero id="lord_2_6" father="Hero.lord_2_121" faction="Faction.clan_sturgia_3" text="{=ROT08868cf0f}Harriet Pyke is the daughter of Hotho Harlaw. She has flowered and Hotho is looking for suitable matches."/>
+  <Hero id="lord_2_9" faction="Faction.clan_sturgia_3" text="{=ROT2ab883fcd}Ser Harras Harlaw, known as the Knight, is the head of House Harlaw of Grey Garden and the knight of Grey Garden. A knight, Harras is the heir of House Harlaw of Ten Towers, as its current lord, Rodrik Harlaw, has no surviving children."/>
+  <Hero id="lord_2_12" faction="Faction.clan_sturgia_3" text="{=ROT0d6b28d07}Lady Gwynesse Harlaw is a noblewoman of House Harlaw. She is a sister of Lord Rodrik Harlaw. Gwynesse is a widow and mourns her husband as deeply as she did when he died. She has grown forgetful, however, and cannot always recall his name."/>
+  <Hero id="lord_2_121" faction="Faction.clan_sturgia_3" text="{=ROTf73941924}Hotho Harlaw, known as Hotho Humpback, is a member of House Harlaw and the master of the Tower of Glimmering. He has a daughter."/>
+  <!-- Sturgia clan 4 -->
+  <Hero id="lord_2_14" spouse="Hero.lord_2_14_1" faction="Faction.clan_sturgia_4"/>
+  <Hero id="lord_2_14_1" spouse="Hero.lord_2_14" faction="Faction.clan_sturgia_4"/>
+  <Hero id="lord_2_14_2" faction="Faction.clan_sturgia_4" text="{=ROT14b7c7210}Allyria Dayne is a member of House Dayne, and is the younger sibling of Ser Arthur Dayne and Lady Ashara Dayne. She is the aunt of the young Edric Dayne, Lord of Starfall."/>
+  <Hero id="lord_2_14_3" father="Hero.lord_2_14" mother="Hero.lord_2_14_1" faction="Faction.clan_sturgia_4"/>
+  <Hero id="lord_2_16" spouse="Hero.lord_2_16_1" faction="Faction.clan_sturgia_4" text="{=ROT5050cdb3a}Edric Dayne, also known as Ned, is the young Lord of Starfall and head of House Dayne. His father, whose name is unknown, was the elder brother of Ser Arthur, Lady Ashara, and Lady Allyria Dayne. As Lord Beric Dondarrion's squire, Edric is part of the force sent by Eddard to the riverlands to apprehend Ser Gregor Clegane."/>
+  <Hero id="lord_2_16_1" spouse="Hero.lord_2_16" faction="Faction.clan_sturgia_4"/>
+  <Hero id="lord_2_21" spouse="Hero.lord_2_21_1" faction="Faction.clan_sturgia_4" text="{=ROT7ec0f2b05}Ser Gerold Dayne, known as Darkstar, is the Knight of High Hermitage. His house is a cadet branch of the Daynes of Starfall."/>
+  <Hero id="lord_2_21_1" spouse="Hero.lord_2_21" faction="Faction.clan_sturgia_4"/>
+  <!-- Sturgia clan 5 -->
+  <Hero id="lord_2_17" spouse="Hero.lord_2_17_1" faction="Faction.clan_sturgia_5"/>
+  <Hero id="lord_2_17_1" spouse="Hero.lord_2_17" faction="Faction.clan_sturgia_5"/>
+  <Hero id="lord_2_22" spouse="Hero.lord_2_22_1" faction="Faction.clan_sturgia_5" text="{=ROT34798fb8a}The Lord of Bones, also mocked as Rattleshirt, is a free folk leader of renown. His given name is unknown. The raider is considered sly, cruel and treacherous. The Lord of Bones distrusts wargs and the Night's Watch. Before Mance Rayder made peace between them while becoming King-Beyond-the-Wall, Rattleshirt warred with Harma Dogshead."/>
+  <Hero id="lord_2_22_1" spouse="Hero.lord_2_22" faction="Faction.clan_sturgia_5" text="{=ROTb34af2af4}Ragwyle is a member of the wildling scouting party commanded by Rattleshirt. She is a Spearwife, an elite Wildling warrior. She is also very big."/>
+  <Hero id="lord_2_24" faction="Faction.clan_sturgia_5"/>
+  <Hero id="lord_2_24_1" faction="Faction.clan_sturgia_5"/>
+  <!-- Sturgia clan 6 -->
+  <Hero id="lord_2_18" faction="Faction.clan_sturgia_6" text="{=6lZGNChB}Rickard Karstark is the Lord of Karhold and head of House Karstark. He has three sons, Harrion, Eddard, and Torrhen, and one daughter, Alys. He is a fierce warrior, stern and vengeful man."/>
+  <Hero id="lord_2_18_1" father="Hero.lord_2_18" faction="Faction.clan_sturgia_6" text="{=ROT772132ea4}Alys Karstark is a noblewoman of House Karstark and is the only daughter of Rickard Karstark, Lord of Karhold."/>
+  <Hero id="lord_2_23" father="Hero.lord_2_18" faction="Faction.clan_sturgia_6" text="{=ROTd92cc6cde}Youngest son of Lord Rickard Karstark."/>
+  <Hero id="lord_2_23_1" faction="Faction.clan_sturgia_6" text="{=ROTdf11a7195}Daughter of Arnolf Karstark."/>
+  <!-- Sturgia clan 7 -->
+  <Hero id="lord_2_15" faction="Faction.clan_sturgia_7" text="{=ROTb60dd4692}Ygritte a Wildling woman with strong skill with a spear and a bow. Ygritte came from the same village as Longspear Ryk, whom she regards as a brother."/>
+  <Hero id="lord_2_15_1" faction="Faction.clan_sturgia_7"/>
+  <Hero id="lord_2_15_2" faction="Faction.clan_sturgia_7"/>
+  <Hero id="lord_2_15_3" faction="Faction.clan_sturgia_7"/>
+  <Hero id="lord_2_15_4" father="Hero.lord_2_19" mother="Hero.lord_2_19_1" faction="Faction.clan_sturgia_7"/>
+  <Hero id="lord_2_19" spouse="Hero.lord_2_19_1" faction="Faction.clan_sturgia_7" text="{=ROTd6ae8da47}Tormund is a trusted leader in his own right of a large warband of wildlings. He has joined his forces to those of King-Beyond-the-Wall Mance Rayder, and now functions as one of Mance's most trusted lieutenants. Tormund is not just a capable leader, but also a very dangerous fighter. Tormund, often called Tormund Giantsbane or Tormund Thunderfist, is a famous free folk raider from Ruddy Hall. He has four sons, Toregg, Torwynd, Dryn, and Dormund, and one daughter, Munda. He is styled Tall-talker, Horn-blower and Breaker of Ice, Husband to Bears, the Mead-king of Ruddy Hall, Speaker to Gods and Father of Hosts."/>
+  <Hero id="lord_2_19_1" spouse="Hero.lord_2_19" faction="Faction.clan_sturgia_7"/>
+  <!-- Sturgia clan 8 -->
+  <Hero id="lord_2_20" faction="Faction.clan_sturgia_8" text="{=ROTabb91bdb5}Gorold Goodbrother is the Lord of Hammerhorn and the head of House Goodbrother."/>
+  <Hero id="lord_2_20_1" father="Hero.lord_2_20" faction="Faction.clan_sturgia_8" text="{=ROT1bd1205dc}Gysella Goodbrother is one of the twelve daughters of Lord Gorold Goodbrother."/>
+  <Hero id="lord_S8_u" father="Hero.lord_2_20" faction="Faction.clan_sturgia_8" text="{=ROTde7be6a89}Greydon Goodbrother is the eldest son and heir of Gorold Goodbrother, Lord of Hammerhorn."/>
+  <!-- ASERAI clan 1 -->
+  <Hero id="lord_3_1" faction="Faction.clan_aserai_1" text="{=dorandes}Prince Doran Nymeros Martell, also known simply as Doran Martell, is the head of House Martell, the Prince of Dorne, and the Lord of Sunspear. Married to Lady Mellario, of the Free City of Norvos, he has three children: Arianne, Quentyn, and Trystane. He's also the elder brother of Elia and Oberyn Martell."/>
+  <Hero id="lord_3_2" father="Hero.lord_3_13" faction="Faction.clan_aserai_1" text="{=tyenetext}Tyene Sand is the bastard daughter of Prince Oberyn Martell and a septa. She is one of the infamous Sand Snakes."/>
+  <Hero id="lord_3_7" faction="Faction.clan_aserai_1" text="{=ROT19880f5a7}Areo Hotah is originally from Norvos, one of the northern Free Cities. He joined the Martell household at Sunspear along with Prince Doran's wife, a Norvoshi noblewoman. He has been a trusted servant of the Martells for many years, and is renowned for his skill with his halberd. Hotah's motto is 'Serve, Protect, Obey'."/>
+  <Hero id="lord_3_10" father="Hero.lord_3_13" faction="Faction.clan_aserai_1" text="{=obaratext}Obara Sand is the bastard daughter of Oberyn Martell and an Oldtown whore. She is the eldest of the infamous Sand Snakes and a formidable warrior."/>
+  <Hero id="lord_3_13" faction="Faction.clan_aserai_1" text="{=oberyntext}Prince Oberyn Nymeros Martell, also known as the Red Viper, is a member of House Martell and is the younger brother of Doran Martell, Prince of Dorne. Oberyn has eight bastard daughters called the Sand Snakes, the four youngest of whom are by his current paramour, Ellaria Sand. Prince Oberyn trained at the Citadel in his youth, in order to become a maester. Although he ultimately grew bored and abandoned his studies, he managed to forge several links in a maester's chain, and became well versed in the use of poisons in the process. When he was sixteen, an older nobleman caught Oberyn in bed with his mistress and wife, and challenged Oberyn to a duel to first blood. Oberyn won the duel, and several days later the man died from festering wounds, likely because Oberyn had poisoned his blade. Oberyn also traveled to Essos in his youth. For a time, he served in the mercenary company known as the Second Sons. It is implied that Oberyn fought duels in the infamous fighting pits of Meereen."/>
+  <Hero id="lord_3_13_1" father="Hero.lord_3_13" faction="Faction.clan_aserai_1" text="{=nymtext}Nymeria Sand, nicknamed Lady Nym, is a bastard daughter of Oberyn Martell and a noblewoman from Volantis. She is the second oldest of the infamous Sand Snakes."/>
+  <Hero id="lord_3_13_2" father="Hero.lord_3_1" faction="Faction.clan_aserai_1" text="{=tristtext}Born in 287 AC, Trystane is the youngest child of his father, Prince Doran Martell, and mother, Lady Mellario of Norvos."/>
+  <!-- ASERAI clan 2, Banu Sarran-->
+  <Hero id="lord_3_8" father="Hero.lord_3_3" mother="Hero.lord_3_4" faction="Faction.clan_aserai_2"/>
+  <Hero id="lord_3_11" father="Hero.lord_3_3" mother="Hero.lord_3_4" faction="Faction.clan_aserai_2"/>
+  <Hero id="lord_3_3" spouse="Hero.lord_3_4" faction="Faction.clan_aserai_2"/>
+  <Hero id="lord_3_3_1" father="Hero.lord_3_3" mother="Hero.lord_3_4" faction="Faction.clan_aserai_2"/>
+  <Hero id="lord_3_4" spouse="Hero.lord_3_3" faction="Faction.clan_aserai_2"/>
+  <!-- ASERAI clan 3, Banu Qild-->
+  <Hero id="lord_3_5" spouse="Hero.lord_3_6" faction="Faction.clan_aserai_3"/>
+  <Hero id="lord_3_51" father="Hero.lord_3_5" mother="Hero.lord_3_6" faction="Faction.clan_aserai_3"/>
+  <Hero id="lord_3_12" father="Hero.lord_3_5" mother="Hero.lord_3_6" faction="Faction.clan_aserai_3"/>
+  <Hero id="lord_3_20" spouse="Hero.lord_3_20_1" faction="Faction.clan_aserai_3"/>
+  <Hero id="lord_3_20_1" spouse="Hero.lord_3_20" faction="Faction.clan_aserai_3"/>
+  <Hero id="lord_3_20_2" father="Hero.lord_3_20" mother="Hero.lord_3_20_1" faction="Faction.clan_aserai_3"/>
+  <Hero id="lord_3_6" spouse="Hero.lord_3_5" faction="Faction.clan_aserai_3"/>
+  <Hero id="lord_3_9" father="Hero.lord_3_5" mother="Hero.lord_3_6" faction="Faction.clan_aserai_3"/>
+  <!-- Aserai 4 -->
+  <Hero id="lord_3_14" spouse="Hero.lord_3_14_1" faction="Faction.clan_aserai_4"/>
+  <Hero id="lord_3_14_1" spouse="Hero.lord_3_14" faction="Faction.clan_aserai_4"/>
+  <Hero id="lord_3_15" spouse="Hero.lord_3_15_1" faction="Faction.clan_aserai_4" text="{=ROTab600f875}Franklyn Fowler, called the Old Hawk, is the Lord of Skyreach and the head of House Fowler. He also holds the title Warden of the Prince's Pass. He is the father of the Fowler twins."/>
+  <Hero id="lord_3_15_1" spouse="Hero.lord_3_15" faction="Faction.clan_aserai_4"/>
+  <Hero id="lord_3_15_2" father="Hero.lord_3_15" mother="Hero.lord_3_15_1" faction="Faction.clan_aserai_4"/>
+  <Hero id="lord_3_16" spouse="Hero.lord_3_16_1" faction="Faction.clan_aserai_4" text="{=ROTa7b4469f3}Daeron Vaith is Lord of the Red Dunes and head of House Vaith."/>
+  <Hero id="lord_3_16_1" spouse="Hero.lord_3_16" faction="Faction.clan_aserai_4"/>
+  <!-- Aserai 5 -->
+  <Hero id="lord_3_17" faction="Faction.clan_aserai_5" text="{=ROT6cd7c7a3f}Anders Yronwood is the Lord of Yronwood and head of House Yronwood. He also holds the titles the Bloodroyal and Warden of the Stone Way. He has a son, Cletus and two daughters, Ynys, and Gwyneth. Prince Quentyn Martell had previously been his ward."/>
+  <Hero id="lord_3_17_1" faction="Faction.clan_aserai_5" text="{=ROTc24a56823}Gwyneth Yronwood is the youngest daughter of Lord Anders Yronwood."/>
+  <Hero id="lord_3_17_2" father="Hero.lord_3_17" mother="Hero.lord_3_17_1" faction="Faction.clan_aserai_5"/>
+  <Hero id="lord_3_21" faction="Faction.clan_aserai_5"/>
+  <Hero id="lord_3_21_1" faction="Faction.clan_aserai_5"/>
+  <!-- Aserai 6, Banu Atij-->
+  <Hero id="lord_3_18" faction="Faction.clan_aserai_6"/>
+  <Hero id="lord_3_18_1" father="Hero.lord_3_18" faction="Faction.clan_aserai_6"/>
+  <Hero id="lord_3_18_2" father="Hero.lord_3_18" faction="Faction.clan_aserai_6"/>
+  <Hero id="lord_3_18_3" father="Hero.lord_3_18" faction="Faction.clan_aserai_6"/>
+  <Hero id="lord_3_18_4" father="Hero.lord_3_18" faction="Faction.clan_aserai_6"/>
+  <!-- Aserai 7, Banu Atij-->
+  <Hero id="lord_3_19" spouse="Hero.lord_3_19_1" faction="Faction.clan_aserai_7" text="{=ROTec82cec37}Dagos Manwoody is the Lord of Kingsgrave and head of House Manwoody."/>
+  <Hero id="lord_3_19_1" spouse="Hero.lord_3_19" faction="Faction.clan_aserai_7"/>
+  <Hero id="lord_3_19_2" father="Hero.lord_3_19" mother="Hero.lord_3_19_1" faction="Faction.clan_aserai_7"/>
+  <Hero id="lord_3_19_3" father="Hero.lord_3_19" mother="Hero.lord_3_19_1" faction="Faction.clan_aserai_7"/>
+  <Hero id="lord_3_23" spouse="Hero.lord_3_23_1" father="Hero.lord_3_19" mother="Hero.lord_3_19_1" faction="Faction.clan_aserai_7" text="{=ROTf1e11d9a7}Mors Manwoody is the eldest son and heir of Dagos Manwoody, Lord of Kingsgrave."/>
+  <Hero id="lord_3_23_1" spouse="Hero.lord_3_23" faction="Faction.clan_aserai_7"/>
+  <!-- Aserai 8 -->
+  <Hero id="lord_3_22" spouse="Hero.lord_3_22_1" faction="Faction.clan_aserai_8"/>
+  <Hero id="lord_3_22_1" spouse="Hero.lord_3_22" faction="Faction.clan_aserai_8"/>
+  <Hero id="lord_3_22_2" father="Hero.lord_3_22" mother="Hero.lord_3_22_1" faction="Faction.clan_aserai_8"/>
+  <Hero id="lord_3_22_3" father="Hero.lord_3_22" mother="Hero.lord_3_22_1" faction="Faction.clan_aserai_8"/>
+  <Hero id="lord_3_22_4" father="Hero.lord_3_22" mother="Hero.lord_3_22_1" faction="Faction.clan_aserai_8"/>
+  <!-- Vlandia clan 1 -->
+  <Hero id="lord_4_1" faction="Faction.clan_vlandia_1" text="{=ROTba7301695}The Warden of the West and Lord of Casterly Rock. Tywin served as Hand of the King of Aerys II Targaryen, his friend for many years until he went mad. Tywin is one of the most powerful men in the Seven Kingdoms and some say even more powerful than the King himself. Brutal, efficient, and callus Tywin is a man that achieves his goals no matter the cost. He has recently taken command of the army of the Crownlands and Westerlands to do battle against the Starks and their bannermen, although he has been suffering unexpected defeats as of late, Tywin's cunning is not to be trifled with."/>
+  <Hero id="lord_4_2" spouse="Hero.ROTlord_506" faction="Faction.clan_nord_1" text="{=ROT8fc40f499}Eldest of Tywin’s children and Queen of the Seven Kingdoms of Westeros. She is cunning, manipulative, beautiful, and ruthless. She may be a woman but she is a fighter. She is the twin sister of Jamie Lannister, the Kingslayer."/>
+  <Hero id="lord_4_7" mother="Hero.lord_4_2" father="Hero.ROTlord_506" faction="Faction.clan_nord_1" text="{=ROT34a8d6abd}Prince Tommen Baratheon is known to the Seven Kingdoms as the youngest child of King Robert I Baratheon and Queen Cersei Lannister. A member of House Baratheon of King's Landing, his siblings are Prince Joffrey and Princess Myrcella.Tommen, unlike Joffrey, is regarded as a good-hearted lad who always tries his best. Tommen is tenderhearted and not as strong-willed as his brother. Many believe that he would be a much better king than Joffrey."/>
+  <Hero id="lord_4_10" mother="Hero.lord_4_2" father="Hero.ROTlord_506" faction="Faction.clan_nord_1" text="{=ROT786566ade}Princess Myrcella Baratheon is known to the Seven Kingdoms as the middle child of King Robert Baratheon and Queen Cersei Lannister. A member of House Baratheon of King's Landing, her siblings are Princes Joffrey and Tommen. Myrcella has golden curls, emerald eyes, and full lips. She is described by her uncle, Tyrion Lannister, as having all of her mother Cersei's beauty, but none of her mother's nature. Myrcella is delicate, beautiful, and courteous. For her age, she displays courage, a strong will, and high intelligence."/>
+  <Hero id="lord_4_13" faction="Faction.clan_vlandia_1" text="{=ROT78920dea6}The younger brother of Tywin Lannister and husband of Lady Dorna Swyft. Kevan was a confidant and companion for his elder brother, Tywin since childhood. Recognizing the competency of Tywin at an early age, Kevan did his best to realize his brother's wishes, though this meant perpetually living in his shadow. In contrast, Tywin had stormy relations with his other brothers, Tygett and Gerion."/>
+  <Hero id="lord_4_14" father="Hero.lord_4_13" faction="Faction.clan_vlandia_1" text="{=ROT8607c84e5}Lancel Lannister is a member of House Lannister of Casterly Rock and is the eldest son of Ser Kevan Lannister. Lancel and his cousin, Tyrek Lannister, are squires to King Robert I Baratheon."/>
+  <Hero id="lord_4_141" father="Hero.lord_4_13" faction="Faction.clan_vlandia_1" text="{=ROT45a9a5424}Willem is the second son Ser Kevan Lannister and Lady Dorna Swyft and is a young squire in service of House Lannister"/>
+  <Hero id="lord_4_15" faction="Faction.clan_vlandia_1" text="{=ROTcec86f407}Ser Stafford Lannister is a knight of House Lannister. He is the good-brother to the Warden of the West as his sister, Lady Joanna, married their cousin, Lord Tywin Lannister. hen he was a young squire, Stafford and two Lannisters of Lannisport were captured by Lady Ellyn Tarbeck in retaliation for the imprisonment of her husband, Lord Walderan Tarbeck, by Ser Tywin Lannister. Lord Tytos Lannister forced the prisoners to be exchanged, however. Hostilities later erupted with the Reyne-Tarbeck rebellion, which Tywin suppressed. He is considered to be a blundering fool by his superiors."/>
+  <!-- Vlandia clan 2 -->
+  <Hero id="lord_4_3" spouse="Hero.lord_4_4" faction="Faction.clan_vlandia_2" text="{=ROTcaf0cea38}Randyll Tarly is Lord of Horn Hill and head of House Tarly. He is married to Lady Melessa Florent, and is the father of Samwell, Dickon, Talla and two other daughters. Randyll wields the Tarly ancestral blade Heartsbane, a Valyrian steel greatsword, in battle."/>
+  <Hero id="lord_4_3_1" father="Hero.lord_4_3" mother="Hero.lord_4_4" faction="Faction.clan_vlandia_2" text="{=ROT17f4947de}Talla Tarly is the daughter of Lord Randyll Tarly and his wife Lady Melessa Florent."/>
+  <Hero id="lord_4_4" spouse="Hero.lord_4_3" faction="Faction.clan_vlandia_2" text="{=ROT003e184b8}Lady Melessa Florent is a noblewoman of House Florent, the middle child and eldest daughter of Lord Alester Florent of Brightwater. She is married to Lord Randyll Tarly and the mother of Samwell, Talla, and Dickon Tarly, as well as two other daughters."/>
+  <Hero id="lord_4_8" faction="Faction.clan_vlandia_2" text="{=ROTfc7f28175}Ser Hyle Hunt is a knight of House Hunt and a captain in service to House Tarly. Ser Hyle served House Tarly at Horn Hill. When Lord Randyll Tarly tried to teach his son Samwell to swim by throwing him in a pond, Hyle had to rescue Sam."/>
+  <Hero id="lord_4_11" father="Hero.lord_4_3" mother="Hero.lord_4_4" faction="Faction.clan_vlandia_2" text="{=ROTeb71d43db}Dickon Tarly is the second son and fifth child of Lord Randyll Tarly and Lady Melessa Florent. Since his less martial older brother Samwell has joined the Night's Watch, he is the heir to Horn Hill."/>
+  <!-- Vlandia clan 3 -->
+  <Hero id="lord_4_6" faction="Faction.clan_vlandia_3" text="{=ROT7bbe59554}Lysa is the youngest daughter of Lord Hoster Tully of Riverrun and his wife, Lady Minisa Whent, and widow of Jon Arryn, the late Lord of the Eyrie and Hand of the King to King Robert I Baratheon. Since Jon Arryn's death she has assumed control of the Vale via her son."/>
+  <Hero id="lord_4_6_1" spouse="Hero.lord_4_5" faction="Faction.clan_vlandia_3"/>
+  <Hero id="lord_4_5" spouse="Hero.lord_4_6_1" faction="Faction.clan_vlandia_3" text="{=ROT1652fe656}Harrold Hardyng, often called Harry the Heir and sometimes the Young Falcon, is a gallant, handsome squire, and a ward of Lady Anya Waynwood. He is the cousin and heir presumptive of Lord Robert Arryn and would ascend to rule of the Vale as 'Harrold Arryn' should Lord Robert die without issue. He has recently had a few scandals at court involving serving girls and merchant's daughters."/>
+  <Hero id="lord_4_9" faction="Faction.clan_vlandia_3" text="{=ROT1d51b168f}Ser Vardis Egen is Captain of the Guard of the Eyrie. He also has a young son."/>
+  <Hero id="lord_4_12" father="Hero.lord_4_5" faction="Faction.clan_vlandia_3" text="{=ROT5ba738148}Alys is the bastard daughter of Harrold Hardyng and a serving girl named Cissy from House Waynwood."/>
+  <Hero id="lord_4_121" mother="Hero.lord_4_6" faction="Faction.clan_vlandia_3" text="{=ROT28ca30276}Robin Arryn, also called 'Sweetrobin' by his mother, is the only son of Lord Jon Arryn and Lady Lysa Tully. Robert is named after King Robert I Baratheon. Robert is small, painfully thin for his age and has been sickly all his days. Some suspect that Petyr Baelish is his real father, but he has been raised by Lord Arryn with love due to his inability to father more children."/>
+  <!-- Vlandia clan 4 -->
+  <Hero id="lord_4_16" spouse="Hero.lord_4_17" faction="Faction.clan_vlandia_4" text="{=ROT3afbcdda7}Ser Baelor Hightower, also known as Baelor Brightsmile, is a knight from House Hightower. He is the eldest son and heir of Lord Leyton Hightower of Oldtown. Baelor is wed to Rhonda Rowan."/>
+  <Hero id="lord_4_16_1" spouse="Hero.lord_4_181" faction="Faction.clan_vlandia_4"/>
+  <Hero id="lord_4_17" spouse="Hero.lord_4_16" faction="Faction.clan_vlandia_4" text="{=ROT422dd6384}Rhonda Rowan is a member of House Rowan. She is married to Ser Baelor Hightower, the heir of House Hightower."/>
+  <Hero id="lord_4_18" faction="Faction.clan_vlandia_4" text="{=ROTe6bd199e5}Ser Garth Hightower, called Greysteel, is a knight of House Hightower and the second son of Lord Leyton Hightower. Garth is a knight of some repute and is given the task of training new troops at Oldtown."/>
+  <Hero id="lord_4_181" spouse="Hero.lord_4_16_1" faction="Faction.clan_vlandia_4" text="{=ROTd65451c63}Ser Gunthor Hightower is a knight of House Hightower. He is the third son of Lord Leyton Hightower and is married to Jeyne Fossoway."/>
+  <Hero id="lord_4_19" faction="Faction.clan_vlandia_4"/>
+  <!-- Vlandia clan 5 -->
+  <Hero id="lord_4_25" faction="Faction.clan_vlandia_5" text="{=ROT4e16dc0a9}Ser Amory Lorch is a knight of House Lorch and bannerman of House Lannister"/>
+  <Hero id="lord_4_25_1" faction="Faction.clan_vlandia_5" text="{=ROT1f2c050bf}Polliver is a man-at-arms among the Mountain's men in service to Ser Gregor Clegane. Polliver is a grim and methodical fighter, but not as evil as his more violent comrades in the Mountain's men."/>
+  <Hero id="lord_4_21" faction="Faction.clan_vlandia_5" text="{=ROT8c405cb9c}Ser Gregor Clegane is the Knight of Clegane's Keep and the head of House Clegane, a landed knight and bannerman to House Lannister of Casterly Rock. Gregor is a freakishly large man and for this he is often called the Mountain That Rides or simply the Mountain. His soldiers are known as the Mountain's men."/>
+  <!-- Vlandia clan 6 -->
+  <Hero id="lord_4_20" spouse="Hero.lord_4_20_1" faction="Faction.clan_vlandia_6" text="{=ROT1ab2f16e2}Ser Addam Marbrand is a knight of House Marbrand and the son and heir of Lord Damon Marbrand of Ashemark. He is one of the chief knights in the service of Tywin Lannister, Lord of Casterly Rock. Gallant and charming, Addam is an excellent horseman and swordfighter. He is described as a daring commander whom others would willingly follow into battle. Addam is a trusted friend of Ser Jaime Lannister of House Lannister."/>
+  <Hero id="lord_4_20_1" spouse="Hero.lord_4_20" faction="Faction.clan_vlandia_6"/>
+  <Hero id="lord_4_22" spouse="Hero.lord_4_22_1" faction="Faction.clan_vlandia_6" text="{=ROTbecf1d323}Leo Lefford is the Lord of the Golden Tooth and the head of House Lefford. Leo is a sour man."/>
+  <Hero id="lord_4_22_1" spouse="Hero.lord_4_22" faction="Faction.clan_vlandia_6" text="{=ROT7d4d16ec5}Alysanne Lefford is the Lady of the Golden Tooth and heir of Lord Leo Lefford."/>
+  <!-- Vlandia clan 7, der fortis-->
+  <Hero id="lord_4_23" spouse="Hero.lord_4_23_1" faction="Faction.clan_vlandia_7" text="{=ROTd36f6aa1b}Lord Terrence Kenning is Lord of Kayce and head of House Kenning of Kayce."/>
+  <Hero id="lord_4_23_1" spouse="Hero.lord_4_23" faction="Faction.clan_vlandia_7"/>
+  <Hero id="lord_4_23_2" father="Hero.lord_4_23" faction="Faction.clan_vlandia_7"/>
+  <Hero id="lord_4_23_3" father="Hero.lord_4_23" faction="Faction.clan_vlandia_7"/>
+  <!-- dey Molarn -->
+  <Hero id="lord_4_24" spouse="Hero.lord_4_24_1" faction="Faction.clan_vlandia_8" text="{=ROT16c0389e2}Ser Harys Swyft is the Knight of Cornfield and the head of House Swyft. He is the good-father to Ser Kevan Lannister. When Tytos Lannister was Lord of Casterly Rock, Ser Harys borrowed large sums of money from House Lannister. Upon Ser Tywin Lannister's return from the War of the Ninepenny Kings, the young heir of Casterly Rock was determined to return his House's status and began by demanding repayment of gold lent by his father, Tytos. Those who could not repay immediately had to send a hostage to the Rock until their debt was settled. Harys hastened to obey, stating, 'The lion has awoken'. Unable to pay immediately, Harys surrendered his daughter, Dorna, into the custody of Tywin's younger brother Ser Kevan Lannister until the debt was settled. Kevan eventually married Dorna."/>
+  <Hero id="lord_4_24_1" spouse="Hero.lord_4_24" faction="Faction.clan_vlandia_8"/>
+  <Hero id="lord_4_24_2" father="Hero.lord_4_24" mother="Hero.lord_4_24_1" faction="Faction.clan_vlandia_8" text="{=ROTbdcb1bc8c}The daughter of Ser Steffon Swyft."/>
+  <Hero id="lord_4_24_3" father="Hero.lord_4_24" mother="Hero.lord_4_24_1" faction="Faction.clan_vlandia_8" text="{=ROT012e0081c}The daughter of Ser Steffon Swyft."/>
+  <Hero id="lord_4_24_4" father="Hero.lord_4_24" mother="Hero.lord_4_24_1" faction="Faction.clan_vlandia_8" text="{=ROT5a6928df4}The daughter of Ser Steffon Swyft."/>
+  <Hero id="lord_4_26" father="Hero.lord_4_24" mother="Hero.lord_4_24_1" faction="Faction.clan_vlandia_8" text="{=ROTa0c3d8d31}A knight of House Swyft as well as the son and heir of Ser Harys Swyft."/>
+  <Hero id="lord_4_26_1" faction="Faction.clan_vlandia_8"/>
+  <!-- Dey Jelind -->
+  <Hero id="lord_4_27" spouse="Hero.lord_4_27_1" faction="Faction.clan_vlandia_9" text="{=ROTe015fe9f4}Roland Crakehall is the Lord of Crakehall and the head of House Crakehall."/>
+  <Hero id="lord_4_27_1" spouse="Hero.lord_4_27" faction="Faction.clan_vlandia_9" text="{=ROT0d6c6fea8}Lady Crakehall is the wife of Lord Roland Crakehall. They have several children together."/>
+  <Hero id="lord_V9_u" father="Hero.lord_4_27" faction="Faction.clan_vlandia_9" text="{=ROTea726ff08}Ser Tybolt Crakehall is a knight of House Crakehall. He is the eldest son and heir of Lord Roland Crakehall."/>
+  <!-- Vlandia clan 10 -->
+  <Hero id="lord_4_28" faction="Faction.clan_vlandia_10" text="{=ROT8f81865a1}Renfred Rykker is Lord of Duskendale and head of House Rykker, a noble house of the crownlands."/>
+  <Hero id="lord_4_28_1" father="Hero.lord_4_28" faction="Faction.clan_vlandia_10"/>
+  <Hero id="lord_4_28_2" father="Hero.lord_4_28" faction="Faction.clan_vlandia_10"/>
+  <!-- Battanian clans begin -->
+  <Hero id="lord_5_1" father="Hero.ROTlord_512" mother="Hero.ROTlord_513" faction="Faction.clan_battania_1" text="{=ROTcda2a2eea}Proclaimed himself King in the North once his father was executed in King's Landing."/>
+  <Hero id="lord_5_1_1" father="Hero.ROTlord_512" mother="Hero.ROTlord_513" faction="Faction.clan_battania_1"/>
+  <Hero id="lord_5_3" faction="Faction.clan_battania_2" text="{=HjGYftkH}Lord Commander of the Nights Watch."/>
+  <Hero id="lord_5_3_1" faction="Faction.clan_battania_2"/>
+  <Hero id="lord_5_3_2" faction="Faction.clan_battania_2"/>
+  <Hero id="lord_5_4" faction="Faction.clan_battania_2"/>
+  <Hero id="lord_5_5" faction="Faction.clan_battania_3" spouse="Hero.lord_5_6" text="{=howlanddes}Howland Reed is the Lord of Greywater Watch and head of House Reed, holding dominion over the crannogmen of the Neck. Howland's children with his wife Jyana are Meera and Jojen, and he was a close friend of the late Lord Eddard Stark of Winterfell."/>
+  <Hero id="lord_5_5_1" faction="Faction.clan_battania_3"/>
+  <Hero id="lord_5_6" faction="Faction.clan_battania_3" spouse="Hero.lord_5_5" text="{=ROT1c92e52a5}Jyana is a crannogwoman and the wife of Lord Howland Reed. Together they have two children: Meera and Jojen Reed."/>
+  <Hero id="lord_5_7" father="Hero.ROTlord_512" mother="Hero.ROTlord_513" faction="Faction.clan_battania_1"/>
+  <Hero id="lord_5_8" faction="Faction.clan_battania_2"/>
+  <Hero id="lord_5_9" father="Hero.lord_5_5" mother="Hero.lord_5_6" faction="Faction.clan_battania_3" text="{=ROTb7def2171}Meera Reed is a member of House Reed. She is Lord Howland Reed's daughter and oldest child; her younger brother is Jojen Reed."/>
+  <Hero id="lord_5_91" father="Hero.lord_5_5" mother="Hero.lord_5_6" faction="Faction.clan_battania_3" text="{=ROT6640d1a32}Jojen Reed is a member of House Reed. He is Lord Howland Reed's only son and Meera Reed's younger brother. Jojen has greensight, the power of prophetic green dreams."/>
+  
+  <Hero id="lord_5_11" faction="Faction.clan_battania_2"/>
+  <Hero id="lord_5_12" faction="Faction.clan_battania_3"/>
+  <Hero id="lord_5_13" faction="Faction.clan_battania_1"/>
+  <Hero id="lord_5_13_1" father="Hero.ROTlord_512" mother="Hero.ROTlord_513" faction="Faction.clan_battania_1"/>
+	<Hero id="ROTlord_512" spouse="Hero.ROTlord_513" alive="false" faction="Faction.clan_battania_1"/>
+	<Hero id="ROTlord_513" spouse="Hero.ROTlord_512" faction="Faction.clan_battania_1"/>
+	<Hero id="ROTlord_514" father="Hero.ROTlord_512" mother="Hero.ROTlord_513" faction="Faction.clan_battania_1"/>
+
+	<Hero id="lord_5_15" faction="Faction.clan_battania_7" text="{=ROTcc68df311}Galbart Glover is the head of House Glover and Master of Deepwood Motte. The tactful Galbart is considered a good, loyal, and steady man, if unexceptional. He is also unwed."/>
+  <Hero id="lord_5_15_1" father="Hero.lord_5_15" faction="Faction.clan_battania_7"/>
+  <Hero id="lord_5_15_2" father="Hero.lord_5_18" mother="Hero.lord_5_18_1" faction="Faction.clan_battania_7" text="{=ROT9b25e1a26}Gawen Glover is a member of House Glover, the eldest son of Robett and Sybelle Glover."/>
+  <Hero id="lord_5_15_3" father="Hero.lord_5_18" mother="Hero.lord_5_18_1" faction="Faction.clan_battania_7" text="{=ROT1c400c621}Erena Glover is the daughter of Robett and Sybelle Glover."/>
+  <Hero id="lord_5_14" faction="Faction.clan_battania_4" text="{=ROT4892ce36a}Wyman Manderly is the Lord of White Harbor and the head of House Manderly. He also holds several honorary titles: Warden of the White Knife, Shield of the Faith, Defender of the Dispossessed, Lord Marshal of the Mander, and Knight of the Order of the Green Hand. A widower for the past eight years, Wyman has two adult sons, Ser Wylis and Ser Wendel Manderly. Wyman is amiable and has a loud, booming laugh. By his own admission, and because of his physical appearance, Wyman is seen by many as craven and foolish. This is a clever front, however, as Wyman is shrewd, calculating, and intelligent. Lord Manderly is also staunchly loyal to House Stark."/>
+  <Hero id="lord_5_14_1"  faction="Faction.clan_battania_4" text="{=marlonmand}Cousin of Lord Wyman."/>
+  <Hero id="lord_5_16" spouse="Hero.lord_5_16_1" faction="Faction.clan_battania_5" text="{=ROT78e2761c4}Jon Umber, known as Greatjon Umber and the Greatjon, is Lord of the Last Hearth and head of House Umber, a vassal family to the Starks of Winterfell. His eldest son, also named Jon, is called the Smalljon. Jon is a large man, nearly seven feet tall and twice as wide as Hodor. He is heavily muscled and is a formidable warrior with fists as large as hams. Jaime Lannister regards him as one of the strongest living men in Westeros when thinking of who could match him in a fight."/>
+  <Hero id="lord_5_16_1" spouse="Hero.lord_5_16" faction="Faction.clan_battania_5"/>
+  <Hero id="lord_5_16_2" father="Hero.lord_5_16" mother="Hero.lord_5_16_1" faction="Faction.clan_battania_5"/>
+  <Hero id="lord_5_17" faction="Faction.clan_battania_6"/>
+  <Hero id="lord_5_17_1" faction="Faction.clan_nord_3"/>
+  <Hero id="lord_5_18" spouse="Hero.lord_5_18_1" faction="Faction.clan_battania_7" text="{=ROT363e8c447}Robett Glover is a member of House Glover. He is the brother of Galbart Glover, the husband of Sybelle Glover, and the father of two children, Gawen and Erena."/>
+  <Hero id="lord_5_18_1" spouse="Hero.lord_5_18" faction="Faction.clan_battania_7" text="{=ROT4cd34718c}Lady Sybelle Glover, originally from House Locke, is the wife of Robett Glover and the mother of Gawen and Erena Glover. In the absence of the brothers Galbart and Robett, Sybelle is the Lady of Deepwood Motte, although it is the steward who truly rules at Deepwood Motte."/>
+  <Hero id="lord_5_19" father="Hero.lord_5_14" faction="Faction.clan_battania_4" text="{=ROT9c380eb04}Ser Wylis Manderly, known as 'The Fat Bugger' is a knight of House Manderly. He is the eldest son and heir of Wyman Manderly, Lord of White Harbor."/>
+  <Hero id="lord_5_20" father="Hero.lord_5_16" mother="Hero.lord_5_16_1" faction="Faction.clan_battania_5" text="{=ROT2ef16ed1d}Small compared to his father, he is a fierce fighter, but known for his lack of morals."/>
+  <Hero id="lord_5_21" faction="Faction.clan_nord_3"/>
+  <Hero id="lord_5_21_1" faction="Faction.clan_nord_3"/>
+  <Hero id="lord_5_21_2" faction="Faction.clan_battania_6"/>
+  <Hero id="lord_5_22" father="Hero.lord_5_14" faction="Faction.clan_battania_4" text="{=ROT9bc0a7cd9}The youngest son of Wyman Manderly. Not as large as his father and brother he is still a large man. He specializes with the bow."/>
+  <Hero id="lord_6_1" spouse="Hero.lord_6_2" faction="Faction.clan_khuzait_1"/>
+  <Hero id="lord_6_2" spouse="Hero.lord_6_1" faction="Faction.clan_khuzait_1"/>
+  <Hero id="lord_6_3" faction="Faction.clan_khuzait_2"/>
+  <Hero id="lord_6_4" father="Hero.dead_lord_6_2" faction="Faction.clan_khuzait_2" text="{=daar1}Daario Naharis is a leader of the Second Sons, a mercenary band around Slavers Bay."/>
+  <Hero id="lord_6_5" father="Hero.dead_lord_6_3" faction="Faction.clan_khuzait_3"/>
+  <Hero id="lord_6_51" father="Hero.lord_6_5" faction="Faction.clan_khuzait_3"/>
+  <Hero id="lord_6_6" faction="Faction.clan_khuzait_4"/>
+  <Hero id="lord_6_7" father="Hero.lord_6_1" mother="Hero.lord_6_2" faction="Faction.clan_khuzait_1"/>
+  <Hero id="lord_6_8" father="Hero.lord_6_3" mother="Hero.lord_6_4" faction="Faction.clan_khuzait_2"/>
+  <Hero id="lord_6_81" father="Hero.lord_6_3" mother="Hero.lord_6_4" faction="Faction.clan_khuzait_2"/>
+  <Hero id="lord_6_9" father="Hero.lord_6_5" faction="Faction.clan_khuzait_3"/>
+  <Hero id="lord_6_10" father="Hero.lord_6_1" mother="Hero.lord_6_2" faction="Faction.clan_khuzait_1"/>
+  <Hero id="lord_6_101" father="Hero.lord_6_1" mother="Hero.lord_6_2" faction="Faction.clan_khuzait_1"/>
+  <Hero id="lord_6_11" father="Hero.lord_6_3" mother="Hero.lord_6_4" faction="Faction.clan_khuzait_2"/>
+  <Hero id="lord_6_12" father="Hero.lord_6_5" faction="Faction.clan_khuzait_3"/>
+  <Hero id="lord_6_13" father="Hero.lord_6_1" faction="Faction.clan_khuzait_1"/>
+  <Hero id="lord_6_15" spouse="Hero.lord_6_15_1" father="Hero.dead_lord_6_3" faction="Faction.clan_khuzait_3"/>
+  <Hero id="lord_6_15_1" spouse="Hero.lord_6_15" faction="Faction.clan_khuzait_3"/>
+  <Hero id="lord_6_15_2" father="Hero.lord_6_15" mother="Hero.lord_6_15_1" faction="Faction.clan_khuzait_3"/>
+  <Hero id="lord_6_16" spouse="Hero.lord_6_16_1" faction="Faction.clan_khuzait_4"/>
+  <Hero id="lord_6_16_1" spouse="Hero.lord_6_16" faction="Faction.clan_khuzait_4"/>
+  <Hero id="lord_6_16_2" father="Hero.lord_6_16" mother="Hero.lord_6_16_1" faction="Faction.clan_khuzait_4"/>
+  <Hero id="lord_6_17" spouse="Hero.lord_6_17_1" faction="Faction.clan_khuzait_5"/>
+  <Hero id="lord_6_17_1" spouse="Hero.lord_6_17" faction="Faction.clan_khuzait_5"/>
+  <Hero id="lord_6_17_2" father="Hero.lord_6_17" mother="Hero.lord_6_17_1" faction="Faction.clan_khuzait_5"/>
+  <Hero id="lord_6_18" spouse="Hero.lord_6_18_1" faction="Faction.clan_khuzait_6"/>
+  <Hero id="lord_6_18_1" spouse="Hero.lord_6_18" faction="Faction.clan_khuzait_6"/>
+  <Hero id="lord_6_18_2" father="Hero.lord_6_18" mother="Hero.lord_6_18_1" faction="Faction.clan_khuzait_6"/>
+  <Hero id="lord_6_19" spouse="Hero.lord_6_19_1" faction="Faction.clan_khuzait_7"/>
+  <Hero id="lord_6_19_1" spouse="Hero.lord_6_19" faction="Faction.clan_khuzait_7"/>
+  <Hero id="lord_6_19_2" father="Hero.lord_6_19" mother="Hero.lord_6_19_1" faction="Faction.clan_khuzait_7"/>
+  <!-- Yanserit, Khuzait 8 -->
+  <Hero id="lord_6_20" spouse="Hero.lord_6_20_1" faction="Faction.clan_khuzait_8"/>
+  <Hero id="lord_6_20_1" spouse="Hero.lord_6_20" faction="Faction.clan_khuzait_8"/>
+  <Hero id="lord_K8_u" faction="Faction.clan_khuzait_8"/>
+  <Hero id="lord_6_21" spouse="Hero.lord_6_21_1" faction="Faction.clan_khuzait_5"/>
+  <Hero id="lord_6_21_1" spouse="Hero.lord_6_21" faction="Faction.clan_khuzait_5"/>
+  <Hero id="lord_6_22" spouse="Hero.lord_6_22_1" faction="Faction.clan_khuzait_6"/>
+  <Hero id="lord_6_22_1" spouse="Hero.lord_6_22" faction="Faction.clan_khuzait_6"/>
+  <Hero id="lord_6_23" faction="Faction.clan_khuzait_7"/>
+  <Hero id="lord_6_24" faction="Faction.clan_khuzait_4"/>
+  <!-- Banu Ruwaid, dominates  -->
+  <Hero id="lord_A9_l" spouse="Hero.lord_A9_s" faction="Faction.clan_aserai_9"/>
+  <Hero id="lord_A9_s" spouse="Hero.lord_A9_l" faction="Faction.clan_aserai_9"/>
+  <Hero id="lord_A9_c" father="Hero.lord_A9_l" mother="Hero.lord_A9_s" faction="Faction.clan_aserai_9"/>
+  <Hero id="lord_A9_u" faction="Faction.clan_aserai_9"/>
+  <!-- Dey Rothad -->
+  <Hero id="lord_V11_l" faction="Faction.clan_vlandia_11" text="{=ROT2ad2b7534}Paxter Redwyne is the Lord of the Arbor and head of House Redwyne. He is married to his cousin, Mina Tyrell, the sister of his liege lord, Mace Tyrell; he is thus twice a nephew of the Queen of Thorns, Olenna Redwyne. Paxter and Mina have two sons, Ser Horas and Ser Hobber, and a daughter, Desmera."/>
+  <Hero id="lord_V11_u" father="Hero.lord_V11_l" faction="Faction.clan_vlandia_11" text="{=ROTc60e4596a}Ser Horas Redwyne, mocked as Ser Horror, is a knight of House Redwyne and heir to the Arbor. He is the son of Paxter Redwyne, Lord of the Arbor, and Lady Mina Tyrell, and he is the older twin to Ser Hobber"/>
+  <Hero id="lord_V11_c1" father="Hero.lord_V11_l" faction="Faction.clan_vlandia_11" text="{=FbmWZdbg}Desmera Redwyne is a member of House Redwyne and is the daughter and youngest child of Lord Paxter Redwyne and Mina Tyrell. Desmera is known for her freckles. Lord Randyll Tarly hoped for his son and heir, Samwell, to be taken as Lord Paxter's page at the Arbor and in due time be betrothed to Desmera."/>
+  <Hero id="lord_V11_c2" father="Hero.lord_V11_l" faction="Faction.clan_vlandia_11" text="{=ROT59fc9555a}Ser Hobber Redwyne, mocked as Ser Slobber, is a knight from House Redwyne. He is the son of Paxter Redwyne, Lord of the Arbor, and Lady Mina Tyrell, and he is the younger twin to Ser Horas."/>
+  <!-- Kostaroving -->
+  <Hero id="lord_S9_l" mother="Hero.lord_S9_m" faction="Faction.clan_sturgia_9"/>
+  <Hero id="lord_S9_m" faction="Faction.clan_sturgia_9"/>
+  <Hero id="lord_S9_c" father="Hero.lord_S9_l" faction="Faction.clan_sturgia_9"/>
+  <Hero id="lord_S9_u" faction="Faction.clan_sturgia_9"/>
+  <!-- Oburit -->
+  <Hero id="lord_K9_l" spouse="Hero.lord_K9_s" faction="Faction.clan_khuzait_9"/>
+  <Hero id="lord_K9_s" spouse="Hero.lord_K9_l" faction="Faction.clan_khuzait_9"/>
+  <Hero id="lord_K9_c1" father="Hero.lord_K9_l" mother="Hero.lord_K9_s" faction="Faction.clan_khuzait_9"/>
+  <Hero id="lord_K9_c2" father="Hero.lord_K9_l" mother="Hero.lord_K9_s" faction="Faction.clan_khuzait_9"/>
+  <!-- fen Caernacht -->
+  <Hero id="lord_B8_l" spouse="Hero.lord_B8_s" faction="Faction.clan_battania_8" text="{=ROTcb4dabae8}Maege Mormont, known as the She-Bear, is the head of House Mormont and the Lady of Bear Island. She inherited her title from her nephew, Ser Jorah Mormont, after he fled into exile. She is the younger sister of the Lord Commander of the Night's Watch, Jeor Mormont."/>
+  <Hero id="lord_B8_s" spouse="Hero.lord_B8_l" faction="Faction.clan_battania_8"/>
+  <Hero id="lord_B8_c" father="Hero.lord_B8_s" mother="Hero.lord_B8_l" faction="Faction.clan_battania_8" text="{=ROT6894e8730}Lyanna Mormont is the youngest daughter of Lady Maege Mormont. She was named after Lyanna Stark."/>
+
+	<Hero id="lord_7_1" mother="Hero.lord_4_2" father="Hero.ROTlord_506" faction="Faction.clan_nord_1" text="{=ROT871f1a81f}King Joffrey Baratheon is known to the Seven Kingdoms as the eldest son and heir of King Robert I Baratheon and Queen Cersei Lannister. A member of House Baratheon of King's Landing, his siblings are Princess Myrcella and Prince Tommen. After taking the Iron Throne as Robert's heir, Joffrey started his first court session by naming his grandfather, Lord Tywin Lannister, as the new Hand of the King, appointing his mother to the small council and Jaime Lannister as Lord Commander of the Kingsguard, and dismissing the legendary knight Barristan Selmy from his service, against all traditions. He was also responsible for ordering the execution of Lord Eddard Stark."/>
+	<Hero id="lord_7_2" faction="Faction.clan_nord_1" text="{=ROTf19a71aad}Ser Meryn Trant is a knight from House Trant. He is a member of King Robert I Baratheon's Kingsguard. Jaime Lannister considers Meryn to be sly and cruel. House Trant is from the Stormlands."/>
+	<Hero id="lord_7_1_1" faction="Faction.clan_nord_1" text="{=ROT5b5142941}Ser Osmund Kettleblack is a member of House Kettleblack who claims to be a hedge knight. He is the son of Oswell Kettleblack and he has two brothers, Osfryd and Osney. He and his brothers came to work for Queen Cersei."/>
+	<Hero id="lord_7_1_2" faction="Faction.clan_nord_1" text="{=ROTcb849f440}Ser Boros Blount is a knight from House Blount who serves in the Kingsguard of Robert I Baratheon. House Blount is from the Crownlands."/>
+	<Hero id="ROTlord_506" spouse="Hero.lord_4_2" alive="false" faction="Faction.clan_nord_1"/>
+
+	<Hero id="lord_7_1_3" father="Hero.lord_5_3" faction="Faction.clan_nord_2"/>
+	<Hero id="lord_7_13" faction="Faction.clan_nord_2"/>
+	<Hero id="lord_7_13_1" faction="Faction.clan_nord_2"/>
+
+	<Hero id="lord_7_13_2" faction="Faction.clan_nord_3"/>
+	<Hero id="lord_7_13_3" faction="Faction.clan_nord_3"/>
+	<Hero id="lord_7_13_4" faction="Faction.ROTclan_33"/>
+
+	<Hero id="lord_7_3" faction="Faction.clan_nord_4"/>
+	<Hero id="lord_7_3_1" father="Hero.lord_7_3" faction="Faction.clan_nord_4"/>
+	<Hero id="lord_7_3_2" faction="Faction.clan_nord_4"/>
+	<Hero id="lord_7_3_3" father="Hero.lord_7_3" faction="Faction.clan_nord_4"/>
+
+	<Hero id="lord_7_4" faction="Faction.clan_nord_5" text="{=ROT535913a9c}Medger Cerwyn is the Lord of Cerwyn and head of House Cerwyn. He has two children: a daughter, Jonelle and a son, Cley. He is a soft spoken man and the head of House Cerwyn."/>
+	<Hero id="lord_7_4_1" father="Hero.lord_7_4" faction="Faction.clan_nord_5" text="{=ROT5bf9825d8}Jonelle Cerwyn is a member of House Cerwyn and is the daughter of Lord Medger Cerwyn. Jonelle accompanies her father to Winterfell when Robb Stark calls his banners. Robb tells his brother Bran that Lord Medger plans to take her south with Robb's host. Although Medger claims this is so she can cook for him, Theon Greyjoy believes that Robb will one night find her in his bed."/>
+	<Hero id="lord_7_5" father="Hero.lord_7_4" faction="Faction.clan_nord_5" text="{=ROT5c959d3c7}Cley Cerwyn is a member of House Cerwyn. He is the son of Lord Medger Cerwyn and the heir to Castle Cerwyn."/>
+
+	<Hero id="lord_7_6" spouse="Hero.lord_7_5_2" faction="Faction.clan_nord_6" text="{=ROT54f3783e2}Lord of Hornwood and father of Daryn Hornwood and Larence Snow."/>
+	<Hero id="lord_7_5_1" father="Hero.lord_7_6" faction="Faction.clan_nord_6" text="{=ROTe737c3c52}Daryn Hornwood is the heir to the Hornwood. He is the son of Lord Halys Hornwood and Lady Donella Manderly."/>
+	<Hero id="lord_7_5_2" spouse="Hero.lord_7_6" faction="Faction.clan_nord_6" text="{=ROT10f25f634}Donella Hornwood is the Lady of Hornwood, wife of Lord Halys Hornwood, and mother of Daryn Hornwood. Originally from House Manderly, she is a cousin of Wyman Manderly, Lord of White Harbor."/>
+
+	<Hero id="lord_7_5_3" faction="Faction.clan_nord_7" text="{=ROT8bffefa37}Barbrey Dustin, from House Ryswell, is the Lady of Barrowton as the widow of Willam Dustin, Lord of Barrowton. She was born into House Ryswell as the younger daughter of Rodrik Ryswell, Lord of the Rills. It is said that she She bears a grudge against Eddard Stark, who brought the bones of his sister, Lyanna, to Winterfell for burial in its crypt, but not the bones of her husband, Lord Dustin, to Barrowton."/>
+	<Hero id="lord_7_14" faction="Faction.clan_nord_7"/>
+	<Hero id="lord_7_14_1" faction="Faction.clan_nord_7"/>
+	<Hero id="lord_7_14_2" faction="Faction.clan_nord_7"/>
+
+	<Hero id="lord_7_14_3" faction="Faction.clan_nord_8"/>
+	<Hero id="lord_7_16" faction="Faction.clan_nord_8"/>
+	<Hero id="lord_7_16_1" mother="Hero.lord_7_14_3" father="Hero.lord_7_16" faction="Faction.clan_nord_8"/>
+	<Hero id="lord_7_21" mother="Hero.lord_7_14_3" father="Hero.lord_7_16" faction="Faction.clan_nord_8"/>
+
+	<Hero id="lord_7_21_1" faction="Faction.clan_nord_9"/>
+	<Hero id="lord_7_17" faction="Faction.clan_nord_9"/>
+	<Hero id="lord_7_17_1" mother="Hero.lord_7_17" faction="Faction.clan_nord_9"/>
+
+	<Hero id="lord_7_22" faction="Faction.ROTclan_10" text="{=ROT143518be2}Sawane Botley is Lord of Lordsport and head of House Botley. He is the captain of the Swiftfin. During Greyjoy's Rebellion, Sawane's castle at Lordsport was burned to the ground by King Robert I Baratheon. After the rebellion Sawane rebuilt in stone."/>
+	<Hero id="lord_7_22_1" faction="Faction.ROTclan_10" text="{=ROTf28db9f1b}Germund Botley is a member of House Botley and the younger brother of Lord Sawane Botley. Germund wears a gilded breastplate that he took off a Lannister captain during Greyjoy's Rebellion."/>
+	<Hero id="lord_7_24" father="Hero.lord_7_22" faction="Faction.ROTclan_10" text="{=ROT3fb287d8b}Harren Botley is the eldest son of Lord Sawane Botley and is the heir of House Botley. He has a younger brother, Tristifer."/>
+	<Hero id="lord_7_24_1" father="Hero.lord_7_22" faction="Faction.ROTclan_10" text="{=ROT40f61a5f3}Tristifer Botley, known as Tris, is the second son of Lord Sawane Botley. Tris has messy brown hair and large eyes. He was pimpled as a boy. Although now handsome, Tris has an unrequited love for Asha Greyjoy."/>
+
+	<Hero id="lord_7_18_1" faction="Faction.ROTclan_11" text="{=godricdes}Godric Borrell is the Lord of Sweetsister, Shield of Sisterton, Master of Breakwater Castle, Keeper of the Night Lamp, and the head of House Borrell and serves their liege Lord Sunderland. Though Godric has a black repute of being a Robber Lord, he still respects the ancient laws of hospitality."/>
+	<Hero id="lord_7_23" father="Hero.lord_7_18_1" faction="Faction.ROTclan_11"/>
+	<Hero id="lord_7_23_1" father="Hero.lord_7_18_1" faction="Faction.ROTclan_11"/>
+	<Hero id="lord_7_23_2" mother="Hero.lord_7_23" faction="Faction.ROTclan_11"/>
+	<Hero id="lord_7_18" father="Hero.lord_7_18_1" faction="Faction.ROTclan_11"/>
+
+	<Hero id="lord_7_15" faction="Faction.ROTclan_12" text="{=ROT425567498}Gerold Grafton is the Lord of Gulltown and head of House Grafton. Gerold is a wide man with thick arms and shoulders, but he is not tall. His hair is a dirty blond mop and he has a booming voice. Gerold is a courteous man."/>
+	<Hero id="lord_7_15_1" father="Hero.lord_7_15" faction="Faction.ROTclan_12" text="{=ROT3252acc16}Gyles Grafton is a squire of House Grafton and is the youngest son of Lord Gerold Grafton."/>
+	<Hero id="lord_7_15_2" father="Hero.lord_7_15" faction="Faction.ROTclan_12"/>
+	<Hero id="lord_7_15_3" father="Hero.lord_7_15" faction="Faction.ROTclan_12"/>
+
+	<Hero id="lord_7_15_4" faction="Faction.ROTclan_13"/>
+	<Hero id="lord_7_15_5" faction="Faction.ROTclan_13"/>
+	<Hero id="lord_7_19" father="Hero.lord_7_15_4" faction="Faction.ROTclan_13"/>
+	<Hero id="lord_7_20" father="Hero.lord_7_15_4" faction="Faction.ROTclan_13"/>
+	<Hero id="lord_7_20_1" father="Hero.lord_7_15_4" faction="Faction.ROTclan_13"/>
+
+	<Hero id="lord_7_25" faction="Faction.ROTclan_14"/>
+	<Hero id="lord_7_25_1" father="Hero.lord_7_25" faction="Faction.ROTclan_14"/>
+	<Hero id="lord_7_26" father="Hero.lord_7_25" faction="Faction.ROTclan_14"/>
+	<Hero id="lord_7_27" father="Hero.lord_7_25" faction="Faction.ROTclan_14"/>
+
+	<Hero id="lord_7_28" faction="Faction.ROTclan_15" text="{=ROT1eb2961f4}Denis Bar Emmon is the Lord of Sharp Point and head of House Bar Emmon."/>
+	<Hero id="ROTlord_1" father="Hero.lord_7_28" faction="Faction.ROTclan_15"/>
+	<Hero id="ROTlord_2" faction="Faction.ROTclan_15"/>
+	<Hero id="ROTlord_3" father="Hero.lord_7_28" faction="Faction.ROTclan_15"/>
+
+	<Hero id="ROTlord_4" faction="Faction.ROTclan_16" text="{=ROT4eab4ce63}Ardrian Celtigar, known as the Red Crab, is the Lord of Claw Isle and head of House Celtigar. Ardrian is known for his avarice and his wealth. He is considered a sour man."/>
+	<Hero id="ROTlord_5" father="Hero.ROTlord_4" faction="Faction.ROTclan_16"/>
+	<Hero id="dead_lord_7_1" father="Hero.ROTlord_4" faction="Faction.ROTclan_16"/>
+
+	<Hero id="dead_lord_7_2" faction="Faction.ROTclan_17" text="{=ROTbbaef569f}Harwood Fell is the son of Silveraxe, the Lord of Felwood and is the heir of House Fell."/>
+	<Hero id="ROTlord_61" father="Hero.dead_lord_7_2" faction="Faction.ROTclan_17"/>
+	<Hero id="ROTlord_62" father="Hero.dead_lord_7_2" faction="Faction.ROTclan_17"/>
+
+	<Hero id="ROTlord_63" faction="Faction.ROTclan_18" text="{=ROT87be957b5}Ser Ronnet Connington, also known as Red Ronnet, is the Knight of Griffin's Roost. He is a landed knight and the head of House Connington. Ronnet has a bastard son, Ronald Storm."/>
+	<Hero id="ROTlord_64" faction="Faction.ROTclan_18" text="{=ROT10fd3fd90}Ser Raymund Connington is the younger brother and heir of Ser Ronnet Connington, the Knight of Griffin's Roost. He resides in Griffin's Roost."/>
+	<Hero id="ROTlord_65" spouse="Hero.ROTlord_63" faction="Faction.ROTclan_18"/>
+
+	<Hero id="ROTlord_66" faction="Faction.ROTclan_19"/>
+	<Hero id="ROTlord_67" father="Hero.ROTlord_66" faction="Faction.ROTclan_19"/>
+	<Hero id="ROTlord_68" father="Hero.ROTlord_66" faction="Faction.ROTclan_19"/>
+	<Hero id="ROTlord_69" father="Hero.ROTlord_66" faction="Faction.ROTclan_19"/>
+
+	<Hero id="ROTlord_70" spouse="Hero.ROTlord_71" faction="Faction.ROTclan_20" text="{=vzR5CfuX}Mathis Rowan is the Lord of Goldengrove and the head of House Rowan. He is married to Lady Bethany Redwyne and has three daughters by her."/>
+	<Hero id="ROTlord_71" spouse="Hero.ROTlord_70" faction="Faction.ROTclan_20" text="{=ROT6772a046a}Lady Bethany Redwyne is the wife of Lord Mathis Rowan. Lord Hoster Tully intended to ask for Bethany's hand for his brother Ser Brynden, but Brynden stubbornly refused to marry."/>
+	<Hero id="ROTlord_72" father="Hero.ROTlord_70" faction="Faction.ROTclan_20" text="{=ROT89f5edcca}Helen is the daughter of Lord Mathis Rowan and Lady Bethany Redwyne."/>
+	<Hero id="ROTlord_73" father="Hero.ROTlord_70" faction="Faction.ROTclan_20" text="{=ROTc6e8b46a5}Dorna is the daughter of Lord Mathis Rowan and Lady Bethany Redwyne."/>
+
+	<Hero id="ROTlord_74" faction="Faction.ROTclan_21" text="{=ROT2da1de91c}Harmen Uller is the Lord of Hellholt and head of House Uller. Harmen is the older brother of Ser Ulwyck Uller. He is the father of Ellaria Sand, the paramour of Prince Oberyn Martell. This makes him the grandfather of the four youngest Sand Snakes: Elia, Obella, Dorea and Loreza."/>
+	<Hero id="ROTlord_75" faction="Faction.ROTclan_21" text="{=ROTe019082c8}Ser Ulwyck Uller is a knight from House Uller and the younger brother of Lord Harmen Uller. He is the uncle of Ellaria Sand, the paramour of Prince Oberyn Martell. This makes him the granduncle of the four youngest Sand Snakes: Elia, Obella, Dorea and Loreza."/>
+	<Hero id="ROTlord_76" father="Hero.ROTlord_74" faction="Faction.ROTclan_21"/>
+
+	<Hero id="ROTlord_77" faction="Faction.ROTclan_22"/>
+	<Hero id="ROTlord_78" faction="Faction.ROTclan_22"/>
+	<Hero id="ROTlord_79" faction="Faction.ROTclan_22"/>
+
+	<Hero id="ROTlord_80" faction="Faction.ROTclan_23"/>
+	<Hero id="ROTlord_81" faction="Faction.ROTclan_23"/>
+	<Hero id="ROTlord_82" faction="Faction.ROTclan_23"/>
+
+	<Hero id="ROTlord_83" faction="Faction.ROTclan_24"/>
+	<Hero id="ROTlord_84" faction="Faction.ROTclan_24"/>
+	<Hero id="ROTlord_85" faction="Faction.ROTclan_24"/>
+
+	<Hero id="ROTlord_86" faction="Faction.ROTclan_25"/>
+	<Hero id="ROTlord_87" faction="Faction.ROTclan_25"/>
+	<Hero id="ROTlord_88" faction="Faction.ROTclan_25"/>
+
+	<Hero id="ROTlord_89" faction="Faction.ROTclan_26"/>
+	<Hero id="ROTlord_90" faction="Faction.ROTclan_26"/>
+	<Hero id="ROTlord_91" faction="Faction.ROTclan_26"/>
+
+	<Hero id="ROTlord_92" faction="Faction.ROTclan_27"/>
+	<Hero id="ROTlord_93" faction="Faction.ROTclan_27"/>
+	<Hero id="ROTlord_94" faction="Faction.ROTclan_27"/>
+
+	<Hero id="ROTlord_95" faction="Faction.ROTclan_28"/>
+	<Hero id="ROTlord_96" faction="Faction.ROTclan_28"/>
+
+    <Hero id="ROTlord_97" spouse="Hero.ROTlord_99" faction="Faction.ROTclan_29"/>
+	<Hero id="ROTlord_98" faction="Faction.ROTclan_29"/>
+	<Hero id="ROTlord_99" spouse="Hero.ROTlord_97" faction="Faction.ROTclan_29"/>
+    <Hero id="ROTlord_100" faction="Faction.ROTclan_29"/>
+
+	<Hero id="ROTlord_101" faction="Faction.ROTclan_30" text="{=ROT80334baa3}Lord Flint of Flint's Finger is a Bannerman of house Stark. His House is a cadet branch of the Mountain Clan, 'the First Flints'."/>
+	<Hero id="ROTlord_102" father="Hero.ROTlord_101" faction="Faction.ROTclan_30"/>
+	<Hero id="ROTlord_103" father="Hero.ROTlord_101" faction="Faction.ROTclan_30"/>
+
+	<Hero id="ROTlord_104" spouse="Hero.ROTlord_507" faction="Faction.ROTclan_31" text="{=ROT2ee75a177}Lord Gregor Forrester known as Lord Gregor the good. He is fair and wise and courageous in battle. Lord Forrester is the Lord of Ironrath and a bannerman of House Stark."/>
+	<Hero id="ROTlord_105" father="Hero.ROTlord_104" mother="Hero.ROTlord_507" faction="Faction.ROTclan_31" text="{=ROT0b8dcf1f0}Rodrik Forrester also known as Rodrik the Ruin, is the first-born son and heir of Lord Gregor. He has a prominent military background."/>
+	<Hero id="ROTlord_106" father="Hero.ROTlord_104" mother="Hero.ROTlord_507" faction="Faction.ROTclan_31" text="{=ROT3f74d1a51}Asher Forrester is the second-born son of Lord Gregor. A very rebellious youth, Asher committed actions such as drinking and whoring which made him acquire his father's disapproval."/>
+	<Hero id="ROTlord_107" father="Hero.ROTlord_104" mother="Hero.ROTlord_507" faction="Faction.ROTclan_31" text="{=ROTb5bc5930a}Mira Forrester is the eldest daughter and third child of Lord Gregor Forrester and Lady Elissa Branfield."/>
+	<Hero id="ROTlord_108" father="Hero.ROTlord_104" mother="Hero.ROTlord_507" faction="Faction.ROTclan_31" text="{=ROT673c673f3}Ethan Forrester is the third son of Lord Gregor Forrester and Lady Elissa Branfield. Ethan is the twin brother of Talia Forrester."/>
+	<Hero id="ROTlord_109" father="Hero.ROTlord_104" mother="Hero.ROTlord_507" faction="Faction.ROTclan_31" text="{=ROT69bf459d8}Talia Forrester is the second-eldest daughter of the House, and the twin-sister of Ethan Forrester. Talia, like her twin Ethan, enjoys music and often sings, while her brother plays."/>
+	<Hero id="ROTlord_110" father="Hero.ROTlord_104" mother="Hero.ROTlord_507" faction="Faction.ROTclan_31" text="{=ROT771873a76}Ryon is the youngest son of Lord Gregor Forrester."/>
+	<Hero id="ROTlord_507" spouse="Hero.ROTlord_104" faction="Faction.ROTclan_31"/>
+
+	<Hero id="ROTlord_111" faction="Faction.ROTclan_32" text="{=ROT39706f048}Lord of Whitehill and known to be a very greedy and stubborn man. He has a long standing feud with House Forrester, who he sees as stealing their rightful Ironwood grove."/>
+	<Hero id="ROTlord_112" father="Hero.ROTlord_111" faction="Faction.ROTclan_32" text="{=ROT577ff8e37}Youngest son of Ludd Whitehill and he was bullied by his brothers growing up. He is a childish, aggressive, sadistic, sociopathic, and brutal man."/>
+	<Hero id="ROTlord_113" father="Hero.ROTlord_111" faction="Faction.ROTclan_32" text="{=ROT7503f028d}Gwyn is the only daughter of Ludd Whitehill and ex-lover of Asher Forrester."/>
+	<Hero id="ROTlord_114" father="Hero.ROTlord_111" faction="Faction.ROTclan_32"/>
+	<Hero id="ROTlord_115" father="Hero.ROTlord_111" faction="Faction.ROTclan_32"/>
+
+	<Hero id="ROTlord_116" faction="Faction.ROTclan_33"/>
+	<Hero id="ROTlord_117" faction="Faction.ROTclan_33"/>
+	<Hero id="ROTlord_118" faction="Faction.ROTclan_33"/>
+	<Hero id="ROTlord_119" faction="Faction.clan_battania_6"/>
+	<Hero id="ROTlord_120" faction="Faction.ROTclan_33"/>
+
+	<Hero id="ROTlord_121" spouse="Hero.ROTlord_122" faction="Faction.ROTclan_34"/>
+	<Hero id="ROTlord_122" spouse="Hero.ROTlord_121" faction="Faction.ROTclan_34"/>
+	<Hero id="ROTlord_123" father="Hero.ROTlord_121" faction="Faction.ROTclan_34"/>
+	<Hero id="ROTlord_124" father="Hero.ROTlord_121" faction="Faction.ROTclan_34"/>
+
+	<Hero id="ROTlord_125" faction="Faction.ROTclan_35" text="{=ROT56d03673c}House Ryswell of the Rills is a noble family of the north, one of the prominent houses sworn to House Stark of Winterfell. The Ryswells rule the Rills, the extensive area between the barrowlands and the Stony Shore in the north."/>
+	<Hero id="ROTlord_126" spouse="Hero.ROTlord_127" faction="Faction.ROTclan_35" text="{=ROT58cc52601}Roger Ryswell is a son of Lord Rodrik Ryswell and a member of House Ryswell."/>
+	<Hero id="ROTlord_127" spouse="Hero.ROTlord_126" faction="Faction.ROTclan_35"/>
+	<Hero id="ROTlord_128" father="Hero.ROTlord_125" faction="Faction.ROTclan_35" text="{=ROTf783e76a3}Rickard Ryswell is a son of Lord Rodrik Ryswell and a member of House Ryswell."/>
+	<Hero id="ROTlord_129" father="Hero.ROTlord_126" faction="Faction.ROTclan_35"/>
+
+	<Hero id="ROTlord_130" faction="Faction.ROTclan_36"/>
+	<Hero id="ROTlord_131" mother="Hero.ROTlord_130" faction="Faction.ROTclan_36"/>
+	<Hero id="ROTlord_132" mother="Hero.ROTlord_130" faction="Faction.ROTclan_36"/>
+	<Hero id="ROTlord_133" mother="Hero.ROTlord_130" faction="Faction.ROTclan_36"/>
+
+	<Hero id="ROTlord_134" faction="Faction.ROTclan_37" text="{=ROTf5b99afa0}Harwood Stout is the Lord of Goldgrass and head of House Stout. He is a vassal of Lady Barbrey Dustin of Barrowton."/>
+	<Hero id="ROTlord_135" father="Hero.ROTlord_134" faction="Faction.ROTclan_37" text="{=ROT3929544bb}Ronnel Stout is a member of House Stout. Lord Roose Bolton leaves a strong force of Stout and Cerwyn men under the command of Ser Kyle Condon and Ronnel to strengthen the defense of the Trident against the Lannisters."/>
+	<Hero id="ROTlord_136" father="Hero.ROTlord_134" faction="Faction.ROTclan_37"/>
+	<Hero id="ROTlord_137" father="Hero.ROTlord_134" faction="Faction.ROTclan_37"/>
+
+	<Hero id="ROTlord_138" spouse="Hero.ROTlord_139" faction="Faction.ROTclan_38" text="{=ROT4c5450267}Alyn Orkwood, called Orkwood of Orkmont, is the head of House Orkwood and is the Lord of Orkmont."/>
+	<Hero id="ROTlord_139" spouse="Hero.ROTlord_138" faction="Faction.ROTclan_38"/>
+	<Hero id="ROTlord_140" father="Hero.ROTlord_138" faction="Faction.ROTclan_38"/>
+	<Hero id="ROTlord_141" father="Hero.ROTlord_138" faction="Faction.ROTclan_38"/>
+	<Hero id="ROTlord_142" father="Hero.ROTlord_138" faction="Faction.ROTclan_38"/>
+
+	<Hero id="ROTlord_143" spouse="Hero.ROTlord_144" faction="Faction.ROTclan_39" text="{=ROT4640e2a7a}Baelor Blacktyde is the Lord of Blacktyde and the head of House Blacktyde. Baelor captains the Nightflyer. Baelor's father, Lord Blacktyde, died during the rebellion launched by Balon Greyjoy, Lord of the Iron Islands. After the war, Baelor spent eight years as a hostage in Oldtown. By the time he came back to the Iron Islands, he had converted to the Faith of the Seven."/>
+	<Hero id="ROTlord_144" spouse="Hero.ROTlord_144" faction="Faction.ROTclan_39"/>
+	<Hero id="ROTlord_145" father="Hero.ROTlord_143" faction="Faction.ROTclan_39"/>
+	<Hero id="ROTlord_146" father="Hero.ROTlord_143" faction="Faction.ROTclan_39"/>
+	<Hero id="ROTlord_147" father="Hero.ROTlord_143" faction="Faction.ROTclan_39"/>
+	<Hero id="ROTlord_148" father="Hero.ROTlord_143" faction="Faction.ROTclan_39"/>
+
+	<Hero id="ROTlord_149" spouse="Hero.ROTlord_150" faction="Faction.ROTclan_40" text="{=04xAg0yN}Horton Redfort is Lord of Redfort and head of House Redfort. He has been married three times and has four sons: Ser Jasper, Ser Creighton, Ser Jon, and Mychel."/>
+	<Hero id="ROTlord_150" spouse="Hero.ROTlord_149" faction="Faction.ROTclan_40"/>
+	<Hero id="ROTlord_151" father="Hero.ROTlord_149" faction="Faction.ROTclan_40" text="{=ROT398bdf590}Ser Jasper Redfort is a knight of House Redfort and is the son of Lord Horton Redfort."/>
+	<Hero id="ROTlord_152" father="Hero.ROTlord_149" faction="Faction.ROTclan_40"/>
+	<Hero id="ROTlord_153" father="Hero.ROTlord_149" faction="Faction.ROTclan_40"/>
+	<Hero id="ROTlord_154" father="Hero.ROTlord_149" faction="Faction.ROTclan_40"/>
+
+	<Hero id="ROTlord_155" spouse="Hero.ROTlord_156" faction="Faction.ROTclan_41" text="{=ROTa1b95746b}Benedar Belmore is the Lord of Strongsong and the head of House Belmore. Benedar is very fat and has an unkempt reddish-grey beard. Littlefinger believes Benedar to be corrupt."/>
+	<Hero id="ROTlord_156" spouse="Hero.ROTlord_155" faction="Faction.ROTclan_41"/>
+	<Hero id="ROTlord_157" father="Hero.ROTlord_155" faction="Faction.ROTclan_41" text="{=ROT70e9718e0}Ser Marwyn Belmore is a knight of repute from House Belmore. Some say he is next in line to become Captain of the Guards for House Arryn."/>
+	<Hero id="ROTlord_158" father="Hero.ROTlord_155" faction="Faction.ROTclan_41"/>
+	<Hero id="ROTlord_159" father="Hero.ROTlord_155" faction="Faction.ROTclan_41"/>
+
+	<Hero id="ROTlord_160" spouse="Hero.ROTlord_161" faction="Faction.ROTclan_42" text="{=ROTb4c884b85}Royce Coldwater is Lord of Coldwater Burn and head of House Coldwater."/>
+	<Hero id="ROTlord_161" spouse="Hero.ROTlord_160" faction="Faction.ROTclan_42"/>
+	<Hero id="ROTlord_162" faction="Faction.ROTclan_42" text="{=ROT563c04a5b}Ser Ben Coldwater is a knight from House Coldwater."/>
+	<Hero id="ROTlord_163" father="Hero.ROTlord_160" faction="Faction.ROTclan_42"/>
+	<Hero id="ROTlord_164" father="Hero.ROTlord_160" faction="Faction.ROTclan_42"/>
+
+	<Hero id="ROTlord_165" spouse="Hero.ROTlord_166" faction="Faction.ROTclan_43"/>
+	<Hero id="ROTlord_166" spouse="Hero.ROTlord_165" faction="Faction.ROTclan_43"/>
+	<Hero id="ROTlord_167" father="Hero.ROTlord_165" faction="Faction.ROTclan_43"/>
+	<Hero id="ROTlord_168" father="Hero.ROTlord_165" faction="Faction.ROTclan_43"/>
+	<Hero id="ROTlord_169" father="Hero.ROTlord_165" faction="Faction.ROTclan_43"/>
+
+	<Hero id="ROTlord_170" spouse="Hero.ROTlord_171" faction="Faction.ROTclan_44" text="{=ROTd8dd2615b}Ser Tytos Brax is a knight of House Brax. He is the eldest son of Lord Andros Brax and the heir to Hornvale."/>
+	<Hero id="ROTlord_171" spouse="Hero.ROTlord_170" faction="Faction.ROTclan_44"/>
+	<Hero id="ROTlord_172" faction="Faction.ROTclan_44" text="{=ROTc22fbd926}Ser Flement Brax is a knight from House Brax and the third son of Lord Andros Brax. He is married to Morya Frey and they have three sons together: Robert, Walder and Jon."/>
+	<Hero id="ROTlord_173" father="Hero.ROTlord_170" faction="Faction.ROTclan_44"/>
+	<Hero id="ROTlord_174" father="Hero.ROTlord_170" faction="Faction.ROTclan_44"/>
+
+	<Hero id="ROTlord_175" spouse="Hero.ROTlord_176" faction="Faction.ROTclan_45" text="{=ROTbe2cb4c07}Gawen Westerling is the Lord of the Crag and the head of House Westerling. As the Lord of the Crag, Gawen headed an old and proud, though impoverished, family. Gawen wed Sybell of House Spicer, a wealthy House of lowborn origins. This marriage is said to have somewhat sordid origins, and Gawen is rumored to have been entrapped into the marriage"/>
+	<Hero id="ROTlord_176" spouse="Hero.ROTlord_175" faction="Faction.ROTclan_45" text="{=ROT022fcbcc5}Lady Sybell Spicer is the wife of Lord Gawen Westerling and is the Lady of the Crag. She is the granddaughter of Maggy the Frog, a well known prophetic fortune teller."/>
+	<Hero id="ROTlord_177" father="Hero.ROTlord_175" faction="Faction.ROTclan_45"/>
+	<Hero id="ROTlord_178" father="Hero.ROTlord_175" faction="Faction.ROTclan_45"/>
+	<Hero id="ROTlord_179" father="Hero.ROTlord_175" faction="Faction.ROTclan_45"/>
+
+	<Hero id="ROTlord_180" faction="Faction.ROTclan_46" text="{=ROT6f63d7d27}The Lord of Stone Hedge and head of House Bracken. Knowing for his glowers and blusters, he has only had one bastard son and five legitimate daughters."/>
+	<Hero id="ROTlord_181" father="Hero.ROTlord_180" faction="Faction.ROTclan_46" text="{=ROTc83100329}Hendry Bracken is a member of House Bracken and nephew to Lord Jonos Bracken of Stone Hedge."/>
+	<Hero id="ROTlord_182" father="Hero.ROTlord_180" faction="Faction.ROTclan_46" text="{=ROTab577b89d}Barbara Bracken is a member of House Bracken, the first daughter of Lord Jonos Bracken of Stone Hedge by his first wife"/>
+	<Hero id="ROTlord_183" father="Hero.ROTlord_180" faction="Faction.ROTclan_46" text="{=ROT417cb0dbd}Jayne Bracken is a member of House Bracken, the second daughter of Lord Jonos Bracken of Stone Hedge by his first wife"/>
+	<Hero id="ROTlord_184" father="Hero.ROTlord_180" faction="Faction.ROTclan_46" text="{=ROT879135b2b}Catelyn Bracken is a member of House Bracken, the third daughter of Lord Jonos Bracken of Stone Hedge, and the first by his third wife"/>
+	<Hero id="ROTlord_185" father="Hero.ROTlord_180" faction="Faction.ROTclan_46" text="{=ROT01c5b03b9}Bess Bracken is a member of House Bracken, the fourth daughter of Lord Jonos Bracken of Stone Hedge, and the second by his third wife"/>
+	<Hero id="ROTlord_186" father="Hero.ROTlord_180" faction="Faction.ROTclan_46" text="{=ROT7646149af}Alysanne Bracken is a member of House Bracken, the fifth daughter of Lord Jonos Bracken of Stone Hedge, and the third by his third wife"/>
+
+	<Hero id="ROTlord_187" faction="Faction.ROTclan_47" text="{=ROTa15780095}Theomar Smallwood is the Lord of Acorn Hall and head of House Smallwood. He is married to Lady Ravella Swann and is the father of Carellen Smallwood"/>
+	<Hero id="ROTlord_188" father="Hero.ROTlord_187" spouse="Hero.ROTlord_189" faction="Faction.ROTclan_47" text="{=ROTfe6f4e44b}Carellen Smallwood is a member of House Smallwood and is the daughter of Lord Theomar Smallwood and Lady Ravella Swann."/>
+	<Hero id="ROTlord_189" spouse="Hero.ROTlord_188" faction="Faction.ROTclan_47"/>
+	<Hero id="ROTlord_190" father="Hero.ROTlord_187" faction="Faction.ROTclan_47"/>
+	<Hero id="ROTlord_191" father="Hero.ROTlord_187" faction="Faction.ROTclan_47"/>
+
+	<Hero id="ROTlord_192" spouse="Hero.ROTlord_194" faction="Faction.ROTclan_48" text="{=ROT1ead37a53}Ser Karyl Vance is a knight of House Vance of Wayfarer's Rest. He has three daughters, Liane, Rhialta, and Emphyria"/>
+	<Hero id="ROTlord_193" faction="Faction.ROTclan_48" text="{=ROTec3eeaa04}Ser Dafyn Vance is the husband of Maegelle Frey. They have three children, Marianne, Walder and Patrek Vance. He is a widower."/>
+	<Hero id="ROTlord_194" spouse="Hero.ROTlord_192" faction="Faction.ROTclan_48"/>
+	<Hero id="ROTlord_195" father="Hero.ROTlord_192" faction="Faction.ROTclan_48" text="{=ROT6d00ce16c}Liane Vance is a noblewoman of House Vance of Wayfarer's Rest. She is the eldest daughter of the heir of Wayfarer's Rest, Ser Karyl Vance."/>
+	<Hero id="ROTlord_196" father="Hero.ROTlord_192" faction="Faction.ROTclan_48" text="{=ROT71d9c784f}Rhialta Vance is a noblewoman of House Vance of Wayfarer's Rest. She is the second eldest daughter of the heir of Wayfarer's Rest, Ser Karyl Vance."/>
+	<Hero id="ROTlord_197" father="Hero.ROTlord_192" faction="Faction.ROTclan_48" text="{=ROT0cbb8bf03}Emphyria Vance is a noblewoman of House Vance of Wayfarer's Rest. She is the youngest daughter of the heir of Wayfarer's Rest, Ser Karyl Vance."/>
+
+	<Hero id="ROTlord_198" spouse="Hero.ROTlord_200" faction="Faction.ROTclan_49" text="{=ROT0c6e649b6}Ser Raymun Darry is a knight of House Darry and the lord of Castle Darry. He is the youngest of four brothers, all slain during Robert's Rebellion."/>
+	<Hero id="ROTlord_199" father="Hero.ROTlord_198" faction="Faction.ROTclan_49" text="{=ROTb9966503a}Lyman Darry is a nobleman of House Darry and the son and heir of Ser Raymun Darry, the lord of Castle Darry."/>
+	<Hero id="ROTlord_200" spouse="Hero.ROTlord_198" faction="Faction.ROTclan_49"/>
+	<Hero id="ROTlord_201" father="Hero.ROTlord_198" faction="Faction.ROTclan_49"/>
+	<Hero id="ROTlord_202" father="Hero.ROTlord_198" faction="Faction.ROTclan_49"/>
+
+	<Hero id="ROTlord_203" spouse="Hero.ROTlord_204" faction="Faction.ROTclan_50" text="{=ROT0ae22dd43}Gyles Rosby is the Lord of Rosby and the head of House Rosby. He is known to be a sickly man."/>
+	<Hero id="ROTlord_204" spouse="Hero.ROTlord_203" faction="Faction.ROTclan_50" text="{=ROTefbce6fdc}Wanda Rosby is the Lady of Rosby and wife of Lord Gyles Rosby. Wanda is the niece of Tanda Stokeworth, the matriarch of House Stokeworth."/>
+	<Hero id="ROTlord_205" father="Hero.ROTlord_203" faction="Faction.ROTclan_50"/>
+	<Hero id="ROTlord_206" father="Hero.ROTlord_203" faction="Faction.ROTclan_50"/>
+
+	<Hero id="ROTlord_207" spouse="Hero.ROTlord_208" faction="Faction.ROTclan_51" text="{=ROT64b6047b6}Eustace Brune is Lord of the Dyre Den. He is the cousin of Lothor and Ser Bennard."/>
+	<Hero id="ROTlord_208" spouse="Hero.ROTlord_207" faction="Faction.ROTclan_51"/>
+	<Hero id="ROTlord_209" father="Hero.ROTlord_207" faction="Faction.ROTclan_51" text="{=ROT75464eb30}Ser Bennard Brune, the Knight of Brownhollow, is the head of House Brune of Brownhollow in the Crackclaw Point area of the Crownlands. He is the cousin of Lord Eustace Brune."/>
+	<Hero id="ROTlord_210" father="Hero.ROTlord_207" faction="Faction.ROTclan_51"/>
+	<Hero id="ROTlord_211" father="Hero.ROTlord_207" faction="Faction.ROTclan_51"/>
+
+	<Hero id="ROTlord_212" spouse="Hero.ROTlord_213" faction="Faction.ROTclan_52"/>
+	<Hero id="ROTlord_213" spouse="Hero.ROTlord_212" faction="Faction.ROTclan_52"/>
+	<Hero id="ROTlord_214" father="Hero.ROTlord_212" faction="Faction.ROTclan_52"/>
+	<Hero id="ROTlord_215" father="Hero.ROTlord_212" faction="Faction.ROTclan_52"/>
+	<Hero id="ROTlord_216" father="Hero.ROTlord_212" faction="Faction.ROTclan_52"/>
+
+	<Hero id="ROTlord_217" spouse="Hero.ROTlord_218" faction="Faction.ROTclan_53" text="{=ROT36cd0868f}Ser Justin Massey is a knight from House Massey, and one of the Queen's Men. Justin once squired for Robert Baratheon, from whom it is said he acquired his appetite for women. Justin is an adviser to Stannis and sits high in his councils."/>
+	<Hero id="ROTlord_218" spouse="Hero.ROTlord_217" faction="Faction.ROTclan_53"/>
+	<Hero id="ROTlord_219" father="Hero.ROTlord_217" faction="Faction.ROTclan_53"/>
+	<Hero id="ROTlord_220" father="Hero.ROTlord_217" faction="Faction.ROTclan_53"/>
+	<Hero id="ROTlord_221" father="Hero.ROTlord_217" faction="Faction.ROTclan_53"/>
+
+	<Hero id="ROTlord_222" spouse="Hero.ROTlord_223" faction="Faction.ROTclan_54" text="{=ROTd4a955ab9}Sebastion Errol is the heir of Haystack Hall and a member of House Errol."/>
+	<Hero id="ROTlord_223" spouse="Hero.ROTlord_222" faction="Faction.ROTclan_54"/>
+	<Hero id="ROTlord_224" father="Hero.ROTlord_222" faction="Faction.ROTclan_54"/>
+	<Hero id="ROTlord_225" father="Hero.ROTlord_222" faction="Faction.ROTclan_54"/>
+	<Hero id="ROTlord_226" father="Hero.ROTlord_222" faction="Faction.ROTclan_54"/>
+
+	<Hero id="ROTlord_227" spouse="Hero.ROTlord_228" faction="Faction.ROTclan_55" text="{=ROTa0f7cea3a}Ser Eldon Estermont is a knight of House Estermont. He is the Lord of Greenstone."/>
+	<Hero id="ROTlord_228" spouse="Hero.ROTlord_227" faction="Faction.ROTclan_55" text="{=ROT5283cfb2e}Lady Sylva Santagar, known as Spotted Sylva, is a member of House Santagar and is the heir of Ser Symon Santagar, the Knight of Spottswood."/>
+	<Hero id="ROTlord_229" father="Hero.ROTlord_228" faction="Faction.ROTclan_55" text="{=ROT5aeb19724}Ser Aemon Estermont is a knight of House Estermont. He is the son of Eldon Estermont."/>
+	<Hero id="ROTlord_230" father="Hero.ROTlord_228" faction="Faction.ROTclan_55"/>
+	<Hero id="ROTlord_231" father="Hero.ROTlord_228" faction="Faction.ROTclan_55"/>
+
+	<Hero id="ROTlord_232" spouse="Hero.ROTlord_233" faction="Faction.ROTclan_56" text="{=ROT7a41f7847}Casper Wylde is Lord of the Rain House and head of House Wylde."/>
+	<Hero id="ROTlord_233" spouse="Hero.ROTlord_232" faction="Faction.ROTclan_56"/>
+	<Hero id="ROTlord_234" father="Hero.ROTlord_232" faction="Faction.ROTclan_56"/>
+	<Hero id="ROTlord_235" father="Hero.ROTlord_232" faction="Faction.ROTclan_56"/>
+	<Hero id="ROTlord_236" father="Hero.ROTlord_232" faction="Faction.ROTclan_56"/>
+
+	<Hero id="ROTlord_237" spouse="Hero.ROTlord_238" faction="Faction.ROTclan_57"/>
+	<Hero id="ROTlord_238" spouse="Hero.ROTlord_237" faction="Faction.ROTclan_57"/>
+	<Hero id="ROTlord_239" mother="Hero.ROTlord_237" faction="Faction.ROTclan_57"/>
+	<Hero id="ROTlord_240" mother="Hero.ROTlord_237" faction="Faction.ROTclan_57"/>
+	<Hero id="ROTlord_241" mother="Hero.ROTlord_237" faction="Faction.ROTclan_57"/>
+
+	
+	<Hero id="ROTlord_243" faction="Faction.ROTclan_58"/>
+	<Hero id="ROTlord_244" faction="Faction.ROTclan_58"/>
+	<Hero id="ROTlord_245" faction="Faction.ROTclan_58"/>
+	<Hero id="ROTlord_246" faction="Faction.ROTclan_58"/>
+
+	<Hero id="ROTlord_247" spouse="Hero.ROTlord_248" faction="Faction.ROTclan_59" text="{=ROT0963a877e}Quenten Banefort is the Lord of Banefort and head of House Banefort."/>
+	<Hero id="ROTlord_248" spouse="Hero.ROTlord_247" faction="Faction.ROTclan_59"/>
+	<Hero id="ROTlord_249" father="Hero.ROTlord_247" faction="Faction.ROTclan_59"/>
+	<Hero id="ROTlord_250" father="Hero.ROTlord_247" faction="Faction.ROTclan_59"/>
+	<Hero id="ROTlord_251" father="Hero.ROTlord_247" faction="Faction.ROTclan_59"/>
+
+	<Hero id="ROTlord_252" spouse="Hero.ROTlord_253" faction="Faction.ROTclan_60" text="{=ROTb70165a18}Lord Serrett is the Lord of Silverhill and the head of House Serrett."/>
+	<Hero id="ROTlord_253" spouse="Hero.ROTlord_252" faction="Faction.ROTclan_60" text="{=ROT44989bab7}Lady Serrett is the Lady of Silverhill and is married to Lord Serrett."/>
+	<Hero id="ROTlord_254" father="Hero.ROTlord_252" faction="Faction.ROTclan_60"/>
+	<Hero id="ROTlord_255" father="Hero.ROTlord_252" faction="Faction.ROTclan_60"/>
+	<Hero id="ROTlord_256" father="Hero.ROTlord_252" faction="Faction.ROTclan_60"/>
+
+	<Hero id="ROTlord_257" spouse="Hero.ROTlord_258" faction="Faction.ROTclan_61" text="{=ROT89ca64829}Lorent Caswell is the Lord of Bitterbridge and head of House Caswell."/>
+	<Hero id="ROTlord_258" spouse="Hero.ROTlord_257" faction="Faction.ROTclan_61"/>
+	<Hero id="ROTlord_259" father="Hero.ROTlord_257" faction="Faction.ROTclan_61"/>
+	<Hero id="ROTlord_260" father="Hero.ROTlord_257" faction="Faction.ROTclan_61"/>
+	<Hero id="ROTlord_261" father="Hero.ROTlord_257" faction="Faction.ROTclan_61"/>
+
+	<Hero id="ROTlord_262" spouse="Hero.ROTlord_263" faction="Faction.ROTclan_62" text="{=ROTb9c9f8d21}Warryn Beesbury is the Lord of Honeyholt and head of House Beesbury."/>
+	<Hero id="ROTlord_263" spouse="Hero.ROTlord_262" faction="Faction.ROTclan_62"/>
+	<Hero id="ROTlord_264" father="Hero.ROTlord_262" faction="Faction.ROTclan_62"/>
+	<Hero id="ROTlord_265" father="Hero.ROTlord_262" faction="Faction.ROTclan_62"/>
+	<Hero id="ROTlord_266" father="Hero.ROTlord_262" faction="Faction.ROTclan_62"/>
+
+	<Hero id="ROTlord_267" spouse="Hero.ROTlord_268" faction="Faction.ROTclan_63"/>
+	<Hero id="ROTlord_268" spouse="Hero.ROTlord_267" faction="Faction.ROTclan_63"/>
+	<Hero id="ROTlord_269" father="Hero.ROTlord_267" faction="Faction.ROTclan_63"/>
+	<Hero id="ROTlord_270" father="Hero.ROTlord_267" faction="Faction.ROTclan_63"/>
+	<Hero id="ROTlord_271" father="Hero.ROTlord_267" faction="Faction.ROTclan_63"/>
+
+	<Hero id="ROTlord_272" spouse="Hero.ROTlord_273" faction="Faction.ROTclan_64" text="{=ROTbc8cd312f}Lord Branston Cuy is the Lord of Sunhouse and Sunflower Hall. He is head of House Cuy in the Reach."/>
+	<Hero id="ROTlord_273" spouse="Hero.ROTlord_272" faction="Faction.ROTclan_64"/>
+	<Hero id="ROTlord_274" father="Hero.ROTlord_272" faction="Faction.ROTclan_64"/>
+	<Hero id="ROTlord_275" father="Hero.ROTlord_272" faction="Faction.ROTclan_64"/>
+	<Hero id="ROTlord_276" father="Hero.ROTlord_272" faction="Faction.ROTclan_64"/>
+
+	<Hero id="ROTlord_277" faction="Faction.ROTclan_65" text="{=ROT022386168}Ser Arys Oakheart is a knight from House Oakheart and a member of the Kingsguard of Robert I Baratheon. Arys is the youngest son of Lady Arwyn Oakheart of Old Oak."/>
+	<Hero id="ROTlord_278" mother="Hero.ROTlord_277" faction="Faction.ROTclan_65" text="{=ROTc8c72fde6}Ser Arys Oakheart is a knight from House Oakheart and a member of the Kingsguard of Robert I Baratheon. Arys is the youngest son of Lady Arwyn Oakheart of Old Oak."/>
+	<Hero id="ROTlord_279" mother="Hero.ROTlord_277" faction="Faction.ROTclan_65"/>
+	<Hero id="ROTlord_280" mother="Hero.ROTlord_277" faction="Faction.ROTclan_65"/>
+
+	<Hero id="ROTlord_281" faction="Faction.ROTclan_66" text="{=ROT1f4742f93}Victaria Tyrell is the daughter of Ser Victor Tyrell and is a cousin of the main branch of House Tyrell. She is the widow of Lord Jon Bulwer."/>
+	<Hero id="ROTlord_282" mother="Hero.ROTlord_281" faction="Faction.ROTclan_66"/>
+	<Hero id="ROTlord_283" mother="Hero.ROTlord_281" faction="Faction.ROTclan_66" text="{=ROTbbdd858b3}Alysanne is the daughter of Lord Jon Bulwer and Lady Victaria Tyrell, and she is a cousin of Lord Mace Tyrell. She succeeded her father after he died of summer fever."/>
+	<Hero id="ROTlord_284" mother="Hero.ROTlord_281" faction="Faction.ROTclan_66"/>
+
+	<Hero id="ROTlord_285" faction="Faction.ROTclan_67" text="{=ROTad2cf8be4}Ondrew Locke is the Lord of Oldcastle and the head of House Locke."/>
+	<Hero id="ROTlord_286" father="Hero.ROTlord_285" faction="Faction.ROTclan_67" text="{=ROTf15bcfef6}Ser Donnel Locke is a knight from House Locke and son of Lord Ondrew Locke."/>
+	<Hero id="ROTlord_287" father="Hero.ROTlord_285" faction="Faction.ROTclan_67"/>
+	<Hero id="ROTlord_288" father="Hero.ROTlord_285" faction="Faction.ROTclan_67"/>
+
+	<Hero id="ROTlord_289" spouse="Hero.ROTlord_290" faction="Faction.ROTclan_68" text="{=ROTe60f166ae}Larra Blackmont is the Lady of Blackmont and the head of House Blackmont."/>
+	<Hero id="ROTlord_290" spouse="Hero.ROTlord_289" faction="Faction.ROTclan_68"/>
+	<Hero id="ROTlord_291" mother="Hero.ROTlord_289" faction="Faction.ROTclan_68" text="{=ROTb27cf7a74}Jynessa Blackmont is a noblewoman of House Blackmont. She is the eldest child and heir of Larra Blackmont, the Lady of Blackmont."/>
+	<Hero id="ROTlord_292" mother="Hero.ROTlord_289" faction="Faction.ROTclan_68" text="{=ROT3039a753d}Perros Blackmont is the son of the Lady of Blackmont and a member of House Blackmont. He is a squire."/>
+	<Hero id="ROTlord_293" mother="Hero.ROTlord_289" faction="Faction.ROTclan_68"/>
+
+	<Hero id="ROTlord_294" spouse="Hero.ROTlord_295" faction="Faction.ROTclan_69" text="{=ROT85003c4a9}Trebor Jordayne is Lord of the Tor and head of House Jordayne in Dorne."/>
+	<Hero id="ROTlord_295" spouse="Hero.ROTlord_284" faction="Faction.ROTclan_69"/>
+	<Hero id="ROTlord_296" father="Hero.ROTlord_294" faction="Faction.ROTclan_69" text="{=ROTfa2524a2b}Myria Jordayne is a member of House Jordayne and the daughter and heir of Lord Trebor Jordayne of the Tor. She is known to have a rivalry with Lady Toland."/>
+	<Hero id="ROTlord_297" father="Hero.ROTlord_294" faction="Faction.ROTclan_69"/>
+	<Hero id="ROTlord_298" father="Hero.ROTlord_294" faction="Faction.ROTclan_69"/>
+
+	<Hero id="ROTlord_299" spouse="Hero.ROTlord_300" faction="Faction.ROTclan_70" text="{=ROTfc4ad117e}Nymella Toland is the Lady of Ghost Hill and is the head of House Toland. She has two daughters, Valena and Teora. Lady Toland has a fierce rivalry with Lady Jordayne."/>
+	<Hero id="ROTlord_300" spouse="Hero.ROTlord_299" faction="Faction.ROTclan_70"/>
+	<Hero id="ROTlord_301" mother="Hero.ROTlord_299" faction="Faction.ROTclan_70" text="{=ROTba3d9acf5}Valena Toland is the eldest daughter of the Lady Nymella Toland of Ghost Hill. Valena is tall, beautiful and fierce, with a blaze of bright red hair tumbling about her shoulders."/>
+	<Hero id="ROTlord_302" mother="Hero.ROTlord_299" faction="Faction.ROTclan_70"/>
+	<Hero id="ROTlord_303" mother="Hero.ROTlord_299" faction="Faction.ROTclan_70"/>
+
+	<Hero id="ROTlord_304" spouse="Hero.ROTlord_305" faction="Faction.ROTclan_71"/>
+	<Hero id="ROTlord_305" spouse="Hero.ROTlord_304" faction="Faction.ROTclan_71"/>
+	<Hero id="ROTlord_306" father="Hero.ROTlord_304" faction="Faction.ROTclan_71"/>
+	<Hero id="ROTlord_307" father="Hero.ROTlord_304" faction="Faction.ROTclan_71"/>
+	<Hero id="ROTlord_308" father="Hero.ROTlord_304" faction="Faction.ROTclan_71"/>
+
+	<Hero id="ROTlord_309" spouse="Hero.ROTlord_310" faction="Faction.ROTclan_72" text="{=ROTbfa97e413}Lord Quentyn Qorgyle is Lord of Sandstone and head of House Qorgyle in Dorne."/>
+	<Hero id="ROTlord_310" spouse="Hero.ROTlord_309" faction="Faction.ROTclan_72"/>
+	<Hero id="ROTlord_311" father="Hero.ROTlord_309" faction="Faction.ROTclan_72"/>
+	<Hero id="ROTlord_312" father="Hero.ROTlord_309" faction="Faction.ROTclan_72" text="{=ROT470854297}Ser Gulian Qorgyle is a knight of House Qorgyle. He is the eldest child and heir of Lord Quentyn Qorgyle, Lord of Sandstone. He has a younger brother, Ser Arron."/>
+	<Hero id="ROTlord_313" father="Hero.ROTlord_309" faction="Faction.ROTclan_72"/>
+
+	<Hero id="ROTlord_314" spouse="Hero.ROTlord_315" faction="Faction.ROTclan_73"/>
+	<Hero id="ROTlord_315" spouse="Hero.ROTlord_314" faction="Faction.ROTclan_73"/>
+	<Hero id="ROTlord_316" father="Hero.ROTlord_314" faction="Faction.ROTclan_73"/>
+	<Hero id="ROTlord_317" father="Hero.ROTlord_314" faction="Faction.ROTclan_73"/>
+	<Hero id="ROTlord_318" father="Hero.ROTlord_314" faction="Faction.ROTclan_73"/>
+
+	<Hero id="ROTlord_319" spouse="Hero.ROTlord_320" faction="Faction.ROTclan_74"/>
+	<Hero id="ROTlord_320" spouse="Hero.ROTlord_319" faction="Faction.ROTclan_74"/>
+	<Hero id="ROTlord_321" father="Hero.ROTlord_319" faction="Faction.ROTclan_74"/>
+	<Hero id="ROTlord_322" father="Hero.ROTlord_319" faction="Faction.ROTclan_74"/>
+	<Hero id="ROTlord_323" father="Hero.ROTlord_319" faction="Faction.ROTclan_74"/>
+
+	<Hero id="ROTlord_324" spouse="Hero.ROTlord_325" faction="Faction.ROTclan_75"/>
+	<Hero id="ROTlord_325" spouse="Hero.ROTlord_324" faction="Faction.ROTclan_75"/>
+	<Hero id="ROTlord_326" father="Hero.ROTlord_324" faction="Faction.ROTclan_75"/>
+	<Hero id="ROTlord_327" father="Hero.ROTlord_324" faction="Faction.ROTclan_75"/>
+	<Hero id="ROTlord_328" father="Hero.ROTlord_324" faction="Faction.ROTclan_75"/>
+
+	<Hero id="ROTlord_329" spouse="Hero.ROTlord_330" faction="Faction.ROTclan_76"/>
+	<Hero id="ROTlord_330" spouse="Hero.ROTlord_329" faction="Faction.ROTclan_76"/>
+	<Hero id="ROTlord_331" father="Hero.ROTlord_329" faction="Faction.ROTclan_76"/>
+	<Hero id="ROTlord_332" father="Hero.ROTlord_329" faction="Faction.ROTclan_76"/>
+	<Hero id="ROTlord_333" father="Hero.ROTlord_329" faction="Faction.ROTclan_76"/>
+
+	<Hero id="ROTlord_334" spouse="Hero.ROTlord_335" faction="Faction.ROTclan_77"/>
+	<Hero id="ROTlord_335" spouse="Hero.ROTlord_334" faction="Faction.ROTclan_77"/>
+	<Hero id="ROTlord_336" father="Hero.ROTlord_334" faction="Faction.ROTclan_77"/>
+	<Hero id="ROTlord_337" father="Hero.ROTlord_334" faction="Faction.ROTclan_77"/>
+	<Hero id="ROTlord_338" father="Hero.ROTlord_334" faction="Faction.ROTclan_77"/>
+
+	<Hero id="ROTlord_339" spouse="Hero.ROTlord_340" faction="Faction.ROTclan_78"/>
+	<Hero id="ROTlord_340" spouse="Hero.ROTlord_339" faction="Faction.ROTclan_78"/>
+	<Hero id="ROTlord_341" father="Hero.ROTlord_339" faction="Faction.ROTclan_78"/>
+	<Hero id="ROTlord_342" father="Hero.ROTlord_339" faction="Faction.ROTclan_78"/>
+	<Hero id="ROTlord_343" father="Hero.ROTlord_339" faction="Faction.ROTclan_78"/>
+
+	<Hero id="ROTlord_344" spouse="Hero.ROTlord_345" faction="Faction.ROTclan_79"/>
+	<Hero id="ROTlord_345" spouse="Hero.ROTlord_344" faction="Faction.ROTclan_79"/>
+	<Hero id="ROTlord_346" father="Hero.ROTlord_344" faction="Faction.ROTclan_79"/>
+	<Hero id="ROTlord_347" father="Hero.ROTlord_344" faction="Faction.ROTclan_79"/>
+	<Hero id="ROTlord_348" father="Hero.ROTlord_344" faction="Faction.ROTclan_79"/>
+
+	<Hero id="ROTlord_349" spouse="Hero.ROTlord_350" faction="Faction.ROTclan_80"/>
+	<Hero id="ROTlord_350" spouse="Hero.ROTlord_349" faction="Faction.ROTclan_80"/>
+	<Hero id="ROTlord_351" father="Hero.ROTlord_349" faction="Faction.ROTclan_80"/>
+	<Hero id="ROTlord_352" father="Hero.ROTlord_349" faction="Faction.ROTclan_80"/>
+	<Hero id="ROTlord_353" father="Hero.ROTlord_349" faction="Faction.ROTclan_80"/>
+
+	<Hero id="ROTlord_354" spouse="Hero.ROTlord_355" faction="Faction.ROTclan_81"/>
+	<Hero id="ROTlord_355" spouse="Hero.ROTlord_354" faction="Faction.ROTclan_81"/>
+	<Hero id="ROTlord_356" father="Hero.ROTlord_354" faction="Faction.ROTclan_81"/>
+	<Hero id="ROTlord_357" father="Hero.ROTlord_354" faction="Faction.ROTclan_81"/>
+	<Hero id="ROTlord_358" father="Hero.ROTlord_354" faction="Faction.ROTclan_81"/>
+
+	<Hero id="ROTlord_359" spouse="Hero.ROTlord_360" faction="Faction.ROTclan_82"/>
+	<Hero id="ROTlord_360" spouse="Hero.ROTlord_359" faction="Faction.ROTclan_82"/>
+	<Hero id="ROTlord_361" father="Hero.ROTlord_359" faction="Faction.ROTclan_82"/>
+	<Hero id="ROTlord_362" father="Hero.ROTlord_359" faction="Faction.ROTclan_82"/>
+	<Hero id="ROTlord_363" father="Hero.ROTlord_359" faction="Faction.ROTclan_82"/>
+
+	<Hero id="ROTlord_364" spouse="Hero.ROTlord_365" faction="Faction.ROTclan_83"/>
+	<Hero id="ROTlord_365" spouse="Hero.ROTlord_364" faction="Faction.ROTclan_83"/>
+	<Hero id="ROTlord_366" father="Hero.ROTlord_364" faction="Faction.ROTclan_83"/>
+	<Hero id="ROTlord_367" father="Hero.ROTlord_364" faction="Faction.ROTclan_83"/>
+	<Hero id="ROTlord_368" father="Hero.ROTlord_364" faction="Faction.ROTclan_83"/>
+
+	<Hero id="ROTlord_369" faction="Faction.ROTclan_84"/>
+	<Hero id="ROTlord_370" faction="Faction.ROTclan_84"/>
+	<Hero id="ROTlord_371" faction="Faction.ROTclan_84"/>
+	<Hero id="ROTlord_372" faction="Faction.ROTclan_84"/>
+
+	<Hero id="ROTlord_373" faction="Faction.ROTclan_85"/>
+	<Hero id="ROTlord_374" faction="Faction.ROTclan_85"/>
+	<Hero id="ROTlord_375" faction="Faction.ROTclan_85"/>
+	<Hero id="ROTlord_376" faction="Faction.ROTclan_85"/>
+
+	<Hero id="ROTlord_377" faction="Faction.ROTclan_86"/>
+	<Hero id="ROTlord_378" faction="Faction.ROTclan_86"/>
+	<Hero id="ROTlord_379" faction="Faction.ROTclan_86"/>
+	<Hero id="ROTlord_380" faction="Faction.ROTclan_86"/>
+
+  <!-- Frozen Shore -->
+  <Hero id="ROTlord_381" spouse="Hero.ROTlord_384" faction="Faction.ROTclan_87" text="{=ROT4325e9062}The Great Walrus is a prominent wildling leader among the people of the Frozen Shore."/>
+  <Hero id="ROTlord_382" spouse="Hero.ROTlord_385" faction="Faction.ROTclan_87" text="{=ROT2bb1ed798}Devyn Sealskinner is a wildling leader among the people of the Frozen Shore."/>
+  <Hero id="ROTlord_383" father="Hero.ROTlord_381" mother="Hero.ROTlord_384" faction="Faction.ROTclan_87" text="{=ROT2053d03c6}Tootega Snowbear is a spearwife among the people of the Frozen Shore and eldest daughter of the Great Walrus and his mate."/>
+  <Hero id="ROTlord_384" spouse="Hero.ROTlord_381" faction="Faction.ROTclan_87" text="{=ROT2681adccb}Ahna Moonsinger is a spearwife among the people of the Frozen Shore and mate of The Great Walrus. She is a Seeress."/>
+  <Hero id="ROTlord_385" spouse="Hero.ROTlord_382" faction="Faction.ROTclan_87" text="{=ROTf7719f2d2}Ookpik is a spearwife among the people of the Frozen Shore and mate of Devyn Sealskinner."/>
+  <Hero id="ROTlord_386" father="Hero.ROTlord_381" mother="Hero.ROTlord_384" faction="Faction.ROTclan_87" text="{=ROT5e8503844}Muktuk is the son of The Great Walrus and Ahna Moonsinger. He is sad to be very fond of whale meat."/>
+  <Hero id="ROTlord_387" father="Hero.ROTlord_382" mother="Hero.ROTlord_385" faction="Faction.ROTclan_87" text="{=ROT5b557ebd9}Tonraq is the son of Devyn Sealskinner and Ookpik."/>
+  <Hero id="ROTlord_388" father="Hero.ROTlord_382" mother="Hero.ROTlord_385" faction="Faction.ROTclan_87" text="{=ROTbdfc8c9b3}Pinga is the daughter of Devyn Sealskinner and Ookpik."/>
+
+  <!-- Clan Norrey Full -->
+  <Hero id="ROTlord_389" spouse="Hero.ROTlord_392" faction="Faction.ROTclan_88" text="{=ROT4e6daa0c1}Brandon Norrey, called 'the Norrey', is the clan chief of House Norrey, one of the mountain clans in the north."/>
+  <Hero id="ROTlord_390" father="Hero.ROTlord_389" mother="Hero.ROTlord_392" faction="Faction.ROTclan_88" text="{=ROTdcd817e1e}Brandon Norrey, called Brandon the Younger, is the son of the elder Brandon Norrey. He is the heir of Clan Norrey."/>
+  <Hero id="ROTlord_391" father="Hero.ROTlord_389" mother="Hero.ROTlord_392" faction="Faction.ROTclan_88" text="{=ROT8ccd5c084}Owen Norrey is a member of the Northern Mountain Clan Norrey and one of Robb Stark's elite battleguard."/>
+  <Hero id="ROTlord_392" spouse="Hero.ROTlord_389" faction="Faction.ROTclan_88" text="{=ROTb6f61efb2}Lady Norrey is a member of the Northern Mountain Clan Norrey and wife of Brandon 'the Norrey' of Clan Norrey. She has several children."/>
+  <Hero id="ROTlord_393" father="Hero.ROTlord_389" mother="Hero.ROTlord_392" faction="Faction.ROTclan_88" text="{=ROT4df0a7d59}Arra Norrey is a member of the Northern Mountain Clan Norrey and daughter of the elder Brandon Norrey."/>
+  <Hero id="ROTlord_394" father="Hero.ROTlord_389" mother="Hero.ROTlord_392" faction="Faction.ROTclan_88" text="{=ROTd91e17c65}Marna Norrey is a member of the Northern Mountain Clan Norrey and daughter of the elder Brandon Norrey."/>
+
+  <!-- House Drumm of Old Wyk -->
+  <Hero id="ROTlord_395" spouse="Hero.ROTlord_399" faction="Faction.ROTclan_89" text="{=ROT6aa382213}Dunstan Drumm, also known as The Drumm and the Bone Hand, is head of House Drumm, Lord of Old Wyk, and captain of Thunderer."/>
+  <Hero id="ROTlord_396" father="Hero.ROTlord_395" mother="Hero.ROTlord_399" faction="Faction.ROTclan_89" text="{=ROTbfb341f00}Denys Drumm is a member of House Drumm, a son of Lord Dunstan Drumm of Old Wyk."/>
+  <Hero id="ROTlord_397" father="Hero.ROTlord_395" mother="Hero.ROTlord_399" faction="Faction.ROTclan_89" text="{=ROT2349bc8f9}Donnel Drumm is a member of House Drumm, a son of Lord Dunstan Drumm of Old Wyk."/>
+  <Hero id="ROTlord_398" faction="Faction.ROTclan_89" text="{=ROTba9a95130}Andrik the Unsmiling is an ironborn warrior serving Lord Dunstan Drumm. According to singers, Andrik is the fiercest living ironborn warrior. The taciturn Andrik has a reputation for not smiling."/>
+  <Hero id="ROTlord_399" spouse="Hero.ROTlord_395" faction="Faction.ROTclan_89" text="{=ROTb30609f77}Wife of Dunstan Drumm, also known as The Drumm and the Bone Hand, is head of House Drumm, Lord of Old Wyk, and captain of Thunderer."/>
+  <Hero id="ROTlord_400" father="Hero.ROTlord_395" mother="Hero.ROTlord_399" faction="Faction.ROTclan_89" text="{=ROT670562e99}Eldest daughter of Dunstan Drumm, also known as The Drumm and the Bone Hand, is head of House Drumm, Lord of Old Wyk, and captain of Thunderer."/>
+  <Hero id="ROTlord_401" father="Hero.ROTlord_395" mother="Hero.ROTlord_399" faction="Faction.ROTclan_89" text="{=ROT052f9de51}Second daughter of Dunstan Drumm, also known as The Drumm and the Bone Hand, is head of House Drumm, Lord of Old Wyk, and captain of Thunderer."/>
+  <Hero id="ROTlord_402" father="Hero.ROTlord_395" mother="Hero.ROTlord_399" faction="Faction.ROTclan_89" text="{=ROT6c70a114a}Youngest daughter of Dunstan Drumm, also known as The Drumm and the Bone Hand, is head of House Drumm, Lord of Old Wyk, and captain of Thunderer."/>
+
+  <!-- House Merlyn of Pebbleton -->
+  <Hero id="ROTlord_403" spouse="Hero.ROTlord_406" faction="Faction.ROTclan_90" text="{=ROTf2ebd4d6e}Meldred Merlyn, also known as the Merlyn, is the Lord of Pebbleton and the head of House Merlyn."/>
+  <Hero id="ROTlord_404" mother="Hero.ROTlord_406" father="Hero.ROTlord_403" faction="Faction.ROTclan_90" text="{=ROT803f49593}Maron Merlyn is the eldest son of Meldred Merlyn."/>
+  <Hero id="ROTlord_405" mother="Hero.ROTlord_406" father="Hero.ROTlord_403" faction="Faction.ROTclan_90" text="{=ROT6ac50156d}Maris Merlyn is the eldest daughter of Meldred Merlyn."/>
+  <Hero id="ROTlord_406" spouse="Hero.ROTlord_403" faction="Faction.ROTclan_90" text="{=ROT327b6f8cd}Wife of Meldred Merlyn, also known as the Merlyn, is the Lord of Pebbleton and the head of House Merlyn."/>
+  <Hero id="ROTlord_407" faction="Faction.ROTclan_90" text="{=ROTeb6dedb88}Manfryd Merlyn is the captain of the ship Kite in the Iron Fleet."/>
+  <Hero id="ROTlord_408" father="Hero.ROTlord_407" faction="Faction.ROTclan_90" text="{=ROTdb348de3b}Merrell is the natural born bastard son of Manfryd Merlyn."/>
+
+  <!-- House Farwynd of Lonely Light -->
+  <Hero id="ROTlord_409" spouse="Hero.ROTlord_413" faction="Faction.ROTclan_91" text="{=ROT4251d0f6f}Gylbert Farwynd is Lord of the Lonely Light and head of House Farwynd. He claims to know of a land without winter beyond the Sunset Sea where death holds no sway and every man will be a king and his wife a queen."/>
+  <Hero id="ROTlord_410" father="Hero.ROTlord_409" mother="Hero.ROTlord_413" faction="Faction.ROTclan_91" text="{=ROTfa051cff3}Gyles Farwynd is the son of Lord Gylbert Farwynd. He resembles his father."/>
+  <Hero id="ROTlord_411" father="Hero.ROTlord_409" mother="Hero.ROTlord_413" faction="Faction.ROTclan_91" text="{=ROTa31d47388}Ygon Farwynd is the son of Lord Gylbert Farwynd. He resembles his father."/>
+  <Hero id="ROTlord_412" father="Hero.ROTlord_409" mother="Hero.ROTlord_413" faction="Faction.ROTclan_91" text="{=ROT96fc52930}Yohn Farwynd is the son of Lord Gylbert Farwynd. He resembles his father."/>
+  <Hero id="ROTlord_413" spouse="Hero.ROTlord_409" faction="Faction.ROTclan_91" text="{=ROT2ad621cd9}Lady Farwynd is the wife of Lord Gylbert Farwynd."/>
+  <Hero id="ROTlord_414" father="Hero.ROTlord_409" mother="Hero.ROTlord_413" faction="Faction.ROTclan_91" text="{=ROTc12bccc75}Daughter of Lord Gylbert Farwynd."/>
+  <Hero id="ROTlord_415" father="Hero.ROTlord_409" mother="Hero.ROTlord_413" faction="Faction.ROTclan_91" text="{=ROTe4f0f05d8}Daughter of Lord Gylbert Farwynd."/>
+  <Hero id="ROTlord_416" faction="Faction.ROTclan_91" text="{=ROT9ea83d8c8}Triston Farwynd is the Lord of Sealskin Point."/>
+  <!-- House Sunderly of Saltcliffe -->
+  <Hero id="ROTlord_417" spouse="Hero.ROTlord_420" faction="Faction.ROTclan_92" text="{=ROT5703d04dc}Wex Sunderly is the Lord of Saltcliffe and head of House Sunderly of Saltcliffe."/>
+  <Hero id="ROTlord_418" mother="Hero.ROTlord_420" father="Hero.ROTlord_417" faction="Faction.ROTclan_92" text="{=ROT1c6e06b54}Sylas Sunderly is the son of Lord of Saltcliffe and head of House Sunderly of Saltcliffe."/>
+  <Hero id="ROTlord_419" mother="Hero.ROTlord_420" father="Hero.ROTlord_417" faction="Faction.ROTclan_92" text="{=ROT8c636dea0}Shiera Sunderly is the daughter of Lord of Saltcliffe and head of House Sunderly of Saltcliffe."/>
+  <Hero id="ROTlord_420" spouse="Hero.ROTlord_417" faction="Faction.ROTclan_92" text="{=ROT88a5241b9}Lady Sunderly is the wife of Lord of Saltcliffe and head of House Sunderly of Saltcliffe."/>
+  <Hero id="ROTlord_421" faction="Faction.ROTclan_92" text="{=ROT711781dd8}Donnor Saltcliffe is a Lord of Saltcliffe and the head of House Saltcliffe."/>
+
+	<Hero id="ROTlord_422" spouse="Hero.ROTlord_423" faction="Faction.ROTclan_93"/>
+	<Hero id="ROTlord_423" spouse="Hero.ROTlord_424" faction="Faction.ROTclan_93"/>
+	<Hero id="ROTlord_424" father="Hero.ROTlord_424" faction="Faction.ROTclan_93"/>
+	<Hero id="ROTlord_425" father="Hero.ROTlord_424" faction="Faction.ROTclan_93"/>
+	<Hero id="ROTlord_426" father="Hero.ROTlord_424" faction="Faction.ROTclan_93"/>
+
+	<Hero id="ROTlord_427" spouse="Hero.ROTlord_428" faction="Faction.ROTclan_94"/>
+	<Hero id="ROTlord_428" spouse="Hero.ROTlord_427" faction="Faction.ROTclan_94"/>
+	<Hero id="ROTlord_429" father="Hero.ROTlord_427" faction="Faction.ROTclan_94"/>
+	<Hero id="ROTlord_430" father="Hero.ROTlord_427" faction="Faction.ROTclan_94"/>
+	<Hero id="ROTlord_431" father="Hero.ROTlord_427" faction="Faction.ROTclan_94"/>
+
+	<Hero id="ROTlord_432" spouse="Hero.ROTlord_433" faction="Faction.ROTclan_95"/>
+	<Hero id="ROTlord_433" spouse="Hero.ROTlord_432" faction="Faction.ROTclan_95"/>
+	<Hero id="ROTlord_434" father="Hero.ROTlord_432" faction="Faction.ROTclan_95"/>
+	<Hero id="ROTlord_435" father="Hero.ROTlord_432" faction="Faction.ROTclan_95"/>
+	<Hero id="ROTlord_436" father="Hero.ROTlord_432" faction="Faction.ROTclan_95"/>
+
+	<Hero id="ROTlord_437" spouse="Hero.ROTlord_438" faction="Faction.ROTclan_96"/>
+	<Hero id="ROTlord_438" spouse="Hero.ROTlord_437" faction="Faction.ROTclan_96"/>
+	<Hero id="ROTlord_439" father="Hero.ROTlord_437" faction="Faction.ROTclan_96"/>
+	<Hero id="ROTlord_440" father="Hero.ROTlord_437" faction="Faction.ROTclan_96"/>
+	<Hero id="ROTlord_441" father="Hero.ROTlord_437" faction="Faction.ROTclan_96"/>
+
+	<Hero id="ROTlord_442" spouse="Hero.ROTlord_443" faction="Faction.ROTclan_97"/>
+	<Hero id="ROTlord_443" spouse="Hero.ROTlord_442" faction="Faction.ROTclan_97"/>
+	<Hero id="ROTlord_444" father="Hero.ROTlord_442" faction="Faction.ROTclan_97"/>
+	<Hero id="ROTlord_445" father="Hero.ROTlord_442" faction="Faction.ROTclan_97"/>
+	<Hero id="ROTlord_446" father="Hero.ROTlord_442" faction="Faction.ROTclan_97"/>
+
+	<Hero id="ROTlord_447" spouse="Hero.ROTlord_448" faction="Faction.ROTclan_98"/>
+	<Hero id="ROTlord_448" spouse="Hero.ROTlord_447" faction="Faction.ROTclan_98"/>
+	<Hero id="ROTlord_449" father="Hero.ROTlord_447" faction="Faction.ROTclan_98"/>
+	<Hero id="ROTlord_450" father="Hero.ROTlord_447" faction="Faction.ROTclan_98"/>
+	<Hero id="ROTlord_451" father="Hero.ROTlord_447" faction="Faction.ROTclan_98"/>
+
+	<Hero id="ROTlord_452" spouse="Hero.ROTlord_453" faction="Faction.ROTclan_99"/>
+	<Hero id="ROTlord_453" spouse="Hero.ROTlord_452" faction="Faction.ROTclan_99"/>
+	<Hero id="ROTlord_454" father="Hero.ROTlord_452" faction="Faction.ROTclan_99"/>
+	<Hero id="ROTlord_455" father="Hero.ROTlord_452" faction="Faction.ROTclan_99"/>
+	<Hero id="ROTlord_456" father="Hero.ROTlord_452" faction="Faction.ROTclan_99"/>
+
+	<Hero id="ROTlord_457" spouse="Hero.ROTlord_458" faction="Faction.ROTclan_100"/>
+	<Hero id="ROTlord_458" spouse="Hero.ROTlord_457" faction="Faction.ROTclan_100"/>
+	<Hero id="ROTlord_459" father="Hero.ROTlord_457" faction="Faction.ROTclan_100"/>
+	<Hero id="ROTlord_460" father="Hero.ROTlord_457" faction="Faction.ROTclan_100"/>
+	<Hero id="ROTlord_461" father="Hero.ROTlord_457" faction="Faction.ROTclan_100"/>
+
+	<Hero id="ROTlord_462" spouse="Hero.ROTlord_463" faction="Faction.ROTclan_101"/>
+	<Hero id="ROTlord_463" spouse="Hero.ROTlord_462" faction="Faction.ROTclan_101"/>
+	<Hero id="ROTlord_464" father="Hero.ROTlord_462" faction="Faction.ROTclan_101"/>
+	<Hero id="ROTlord_465" father="Hero.ROTlord_462" faction="Faction.ROTclan_101"/>
+	<Hero id="ROTlord_466" father="Hero.ROTlord_462" faction="Faction.ROTclan_101"/>
+
+	<Hero id="ROTlord_467" spouse="Hero.ROTlord_468" faction="Faction.ROTclan_102"/>
+	<Hero id="ROTlord_468" spouse="Hero.ROTlord_467" faction="Faction.ROTclan_102"/>
+	<Hero id="ROTlord_469" father="Hero.ROTlord_467" faction="Faction.ROTclan_102"/>
+	<Hero id="ROTlord_470" father="Hero.ROTlord_467" faction="Faction.ROTclan_102"/>
+	<Hero id="ROTlord_471" father="Hero.ROTlord_467" faction="Faction.ROTclan_102"/>
+
+	<Hero id="ROTlord_472" spouse="Hero.ROTlord_473" faction="Faction.ROTclan_103"/>
+	<Hero id="ROTlord_473" spouse="Hero.ROTlord_472" faction="Faction.ROTclan_103"/>
+	<Hero id="ROTlord_474" father="Hero.ROTlord_472" faction="Faction.ROTclan_103"/>
+	<Hero id="ROTlord_475" father="Hero.ROTlord_472" faction="Faction.ROTclan_103"/>
+	<Hero id="ROTlord_476" father="Hero.ROTlord_472" faction="Faction.ROTclan_103"/>
+
+	<Hero id="ROTlord_477" spouse="Hero.ROTlord_478" faction="Faction.ROTclan_104"/>
+	<Hero id="ROTlord_478" spouse="Hero.ROTlord_477" faction="Faction.ROTclan_104"/>
+	<Hero id="ROTlord_479" father="Hero.ROTlord_477" faction="Faction.ROTclan_104"/>
+	<Hero id="ROTlord_480" father="Hero.ROTlord_477" faction="Faction.ROTclan_104"/>
+	<Hero id="ROTlord_481" father="Hero.ROTlord_477" faction="Faction.ROTclan_104"/>
+
+	<Hero id="ROTlord_482" spouse="Hero.ROTlord_483" faction="Faction.ROTclan_105"/>
+	<Hero id="ROTlord_483" spouse="Hero.ROTlord_482" faction="Faction.ROTclan_105"/>
+	<Hero id="ROTlord_484" father="Hero.ROTlord_482" faction="Faction.ROTclan_105"/>
+	<Hero id="ROTlord_485" father="Hero.ROTlord_482" faction="Faction.ROTclan_105"/>
+
+	<Hero id="ROTlord_486" spouse="Hero.ROTlord_487" faction="Faction.ROTclan_106"/>
+	<Hero id="ROTlord_487" spouse="Hero.ROTlord_486" faction="Faction.ROTclan_106"/>
+	<Hero id="ROTlord_488" father="Hero.ROTlord_486" faction="Faction.ROTclan_106"/>
+
+	<Hero id="ROTlord_489" spouse="Hero.ROTlord_491" faction="Faction.ROTclan_107"/>
+	<Hero id="ROTlord_490" father="Hero.ROTlord_489" faction="Faction.ROTclan_107"/>
+	<Hero id="ROTlord_491" spouse="Hero.ROTlord_489" faction="Faction.ROTclan_107"/>
+	<Hero id="ROTlord_492" father="Hero.ROTlord_489" faction="Faction.ROTclan_107"/>
+
+	<Hero id="ROTlord_493" spouse="Hero.ROTlord_494" faction="Faction.ROTclan_108"/>
+	<Hero id="ROTlord_494" spouse="Hero.ROTlord_493" faction="Faction.ROTclan_108"/>
+	<Hero id="ROTlord_495" father="Hero.ROTlord_493" faction="Faction.ROTclan_108"/>
+	<Hero id="ROTlord_496" father="Hero.ROTlord_493" faction="Faction.ROTclan_108"/>
+
+	<Hero id="ROTlord_497" faction="Faction.ROTclan_109"/>
+	<Hero id="ROTlord_498" father="Hero.ROTlord_497" faction="Faction.ROTclan_109"/>
+	<Hero id="ROTlord_499" father="Hero.ROTlord_497" faction="Faction.ROTclan_109"/>
+	<Hero id="ROTlord_500" father="Hero.ROTlord_497" faction="Faction.ROTclan_109"/>
+
+	<Hero id="ROTlord_501" spouse="Hero.ROTlord_502" faction="Faction.ROTclan_110"/>
+	<Hero id="ROTlord_502" spouse="Hero.ROTlord_501" faction="Faction.ROTclan_110"/>
+	<Hero id="ROTlord_503" father="Hero.ROTlord_501" faction="Faction.ROTclan_110"/>
+	<Hero id="ROTlord_504" father="Hero.ROTlord_501" faction="Faction.ROTclan_110"/>
+
+	<Hero id="ROTlord_508" spouse="Hero.ROTlord_511" faction="Faction.ROTclan_111"/>
+	<Hero id="ROTlord_509" faction="Faction.ROTclan_111"/>
+	<Hero id="ROTlord_510" faction="Faction.ROTclan_111"/>
+	<Hero id="ROTlord_511" spouse="Hero.ROTlord_508" faction="Faction.ROTclan_111"/>
+
+	<Hero id="ROTlord_515" spouse="Hero.ROTlord_518" faction="Faction.ROTclan_112"/>
+	<Hero id="ROTlord_516" faction="Faction.ROTclan_112"/>
+	<Hero id="ROTlord_517" faction="Faction.ROTclan_112"/>
+	<Hero id="ROTlord_518" spouse="Hero.ROTlord_515" faction="Faction.ROTclan_112"/>
+
+	<Hero id="ROTlord_519" spouse="Hero.ROTlord_522" faction="Faction.ROTclan_113"/>
+	<Hero id="ROTlord_520" faction="Faction.ROTclan_113"/>
+	<Hero id="ROTlord_521" faction="Faction.ROTclan_113"/>
+	<Hero id="ROTlord_522" spouse="Hero.ROTlord_519" faction="Faction.ROTclan_113"/>
+
+	<Hero id="ROTlord_523" spouse="Hero.ROTlord_524" faction="Faction.ROTclan_114"/>
+	<Hero id="ROTlord_524" spouse="Hero.ROTlord_523" faction="Faction.ROTclan_114"/>
+	<Hero id="ROTlord_525" faction="Faction.ROTclan_114"/>
+	<Hero id="ROTlord_526" faction="Faction.ROTclan_114"/>
+
+	<Hero id="ROTlord_527" spouse="Hero.ROTlord_528" faction="Faction.ROTclan_115"/>
+	<Hero id="ROTlord_528" spouse="Hero.ROTlord_527" faction="Faction.ROTclan_115"/>
+	<Hero id="ROTlord_529" faction="Faction.ROTclan_115"/>
+	<Hero id="ROTlord_530" faction="Faction.ROTclan_115"/>
+
+	<Hero id="ROTlord_531" spouse="Hero.ROTlord_532" faction="Faction.ROTclan_116"/>
+	<Hero id="ROTlord_532" spouse="Hero.ROTlord_531" faction="Faction.ROTclan_116"/>
+	<Hero id="ROTlord_533" faction="Faction.ROTclan_116"/>
+	<Hero id="ROTlord_534" faction="Faction.ROTclan_116"/>
+
+	<Hero id="ROTlord_535" spouse="Hero.ROTlord_536" faction="Faction.ROTclan_117"/>
+	<Hero id="ROTlord_536" spouse="Hero.ROTlord_535" faction="Faction.ROTclan_117"/>
+	<Hero id="ROTlord_537" faction="Faction.ROTclan_117"/>
+	<Hero id="ROTlord_538" faction="Faction.ROTclan_117"/>
+
+	<Hero id="ROTlord_539" spouse="Hero.ROTlord_540" faction="Faction.ROTclan_118"/>
+	<Hero id="ROTlord_540" spouse="Hero.ROTlord_539" faction="Faction.ROTclan_118"/>
+	<Hero id="ROTlord_541" faction="Faction.ROTclan_118"/>
+	<Hero id="ROTlord_542" faction="Faction.ROTclan_118"/>
+
+	<Hero id="ROTlord_543" spouse="Hero.ROTlord_544" faction="Faction.ROTclan_119"/>
+	<Hero id="ROTlord_544" spouse="Hero.ROTlord_543" faction="Faction.ROTclan_119"/>
+	<Hero id="ROTlord_545" faction="Faction.ROTclan_119"/>
+	<Hero id="ROTlord_546" faction="Faction.ROTclan_119"/>
+
+	<Hero id="ROTlord_547" faction="Faction.ROTclan_120"/>
+	<Hero id="ROTlord_548" faction="Faction.ROTclan_120"/>
+
+	<Hero id="ROTlord_549" spouse="Hero.ROTlord_550" faction="Faction.ROTclan_121"/>
+	<Hero id="ROTlord_550" spouse="Hero.ROTlord_549" faction="Faction.ROTclan_121"/>
+	<Hero id="ROTlord_551" faction="Faction.ROTclan_121"/>
+	<Hero id="ROTlord_552" faction="Faction.ROTclan_121"/>
+
+	<Hero id="ROTlord_553" spouse="Hero.ROTlord_554" faction="Faction.ROTclan_122"/>
+	<Hero id="ROTlord_554" spouse="Hero.ROTlord_553" faction="Faction.ROTclan_122"/>
+	<Hero id="ROTlord_555" father="Hero.ROTlord_553" faction="Faction.ROTclan_122"/>
+	<Hero id="ROTlord_556" father="Hero.ROTlord_553" faction="Faction.ROTclan_122"/>
+	<Hero id="ROTlord_557" father="Hero.ROTlord_553" faction="Faction.ROTclan_122"/>
+
+	<Hero id="ROTlord_558" spouse="Hero.ROTlord_559" faction="Faction.ROTclan_123"/>
+	<Hero id="ROTlord_559" spouse="Hero.ROTlord_558" faction="Faction.ROTclan_123"/>
+	<Hero id="ROTlord_560" father="Hero.ROTlord_558" faction="Faction.ROTclan_123"/>
+	<Hero id="ROTlord_561" father="Hero.ROTlord_558" faction="Faction.ROTclan_123"/>
+	<Hero id="ROTlord_562" faction="Faction.ROTclan_123"/>
+
+	<Hero id="ROTlord_563" spouse="Hero.ROTlord_564" faction="Faction.ROTclan_124"/>
+	<Hero id="ROTlord_564" spouse="Hero.ROTlord_563" faction="Faction.ROTclan_124"/>
+	<Hero id="ROTlord_565" father="Hero.ROTlord_564" faction="Faction.ROTclan_124"/>
+	<Hero id="ROTlord_566" spouse="Hero.ROTlord_567" faction="Faction.ROTclan_124"/>
+	<Hero id="ROTlord_567" spouse="Hero.ROTlord_566" faction="Faction.ROTclan_124"/>
+
+	<Hero id="ROTlord_568" faction="Faction.ROTclan_125"/>
+	<Hero id="ROTlord_569" faction="Faction.ROTclan_125"/>
+	<Hero id="ROTlord_570" faction="Faction.ROTclan_125"/>
+
+	<Hero id="ROTlord_571" faction="Faction.ROTclan_127"/>
+	<Hero id="ROTlord_572" faction="Faction.ROTclan_127"/>
+	<Hero id="ROTlord_573" faction="Faction.ROTclan_127"/>
+	<Hero id="ROTlord_574" faction="Faction.ROTclan_127"/>
+
+	<Hero id="ROTlord_575" spouse="Hero.ROTlord_576" faction="Faction.ROTclan_128"/>
+	<Hero id="ROTlord_576" spouse="Hero.ROTlord_575" faction="Faction.ROTclan_128"/>
+	<Hero id="ROTlord_577" father="Hero.ROTlord_575" faction="Faction.ROTclan_128"/>
+	<Hero id="ROTlord_578" father="Hero.ROTlord_575" faction="Faction.ROTclan_128"/>
+
+	<Hero id="ROTlord_579"  faction="Faction.ROTclan_129"/>
+	<Hero id="ROTlord_580"  faction="Faction.ROTclan_129"/>
+	<Hero id="ROTlord_581"  faction="Faction.ROTclan_129"/>
+	<Hero id="ROTlord_582"  faction="Faction.ROTclan_129"/>
+
+	<Hero id="ROTlord_583"  spouse="Hero.ROTlord_584" faction="Faction.ROTclan_130"/>
+	<Hero id="ROTlord_584"  spouse="Hero.ROTlord_583" faction="Faction.ROTclan_130"/>
+	<Hero id="ROTlord_585"  father="Hero.ROTlord_583" faction="Faction.ROTclan_130"/>
+	<Hero id="ROTlord_586"  father="Hero.ROTlord_583" faction="Faction.ROTclan_130" text="{=ROT3dfbb1e89}Ser Balon Swann is a knight from House Swann and the second son of Lord Gulian Swann of Stonehelm.  Balon aspires to be a member of the Kingsguard and is a skilled swordsman."/>
+
+	<Hero id="ROTlord_587"  spouse="Hero.ROTlord_588" faction="Faction.ROTclan_131"/>
+	<Hero id="ROTlord_588"  spouse="Hero.ROTlord_587" faction="Faction.ROTclan_131"/>
+	<Hero id="ROTlord_589"  father="Hero.ROTlord_587" faction="Faction.ROTclan_131"/>
+	<Hero id="ROTlord_590"  father="Hero.ROTlord_587" faction="Faction.ROTclan_131"/>
+
+	<Hero id="ROTlord_591"  spouse="Hero.ROTlord_592" faction="Faction.ROTclan_132"/>
+	<Hero id="ROTlord_592"  spouse="Hero.ROTlord_591" faction="Faction.ROTclan_132"/>
+	<Hero id="ROTlord_593"  father="Hero.ROTlord_591" faction="Faction.ROTclan_132"/>
+	<Hero id="ROTlord_594"  father="Hero.ROTlord_591" faction="Faction.ROTclan_132"/>
+
+	<Hero id="ROTlord_595"  faction="Faction.ROTclan_133"/>
+	<Hero id="ROTlord_596"  mother="Hero.ROTlord_595" faction="Faction.ROTclan_133"/>
+	<Hero id="ROTlord_597"  father="Hero.ROTlord_596" faction="Faction.ROTclan_133"/>
+	<Hero id="ROTlord_598"  mother="Hero.ROTlord_595" faction="Faction.ROTclan_133"/>
+
+	<Hero id="ROTlord_599"  spouse="Hero.ROTlord_600" faction="Faction.ROTclan_134"/>
+	<Hero id="ROTlord_600"  spouse="Hero.ROTlord_599" faction="Faction.ROTclan_134"/>
+	<Hero id="ROTlord_601"  father="Hero.ROTlord_599" faction="Faction.ROTclan_134"/>
+	<Hero id="ROTlord_602"  mother="Hero.ROTlord_600" father="Hero.ROTlord_599" faction="Faction.ROTclan_134"/>
+
+	<Hero id="ROTlord_603"  spouse="Hero.ROTlord_604" faction="Faction.ROTclan_135"/>
+	<Hero id="ROTlord_604"  spouse="Hero.ROTlord_603" faction="Faction.ROTclan_135"/>
+	<Hero id="ROTlord_605"  father="Hero.ROTlord_603" faction="Faction.ROTclan_135"/>
+	<Hero id="ROTlord_606"  father="Hero.ROTlord_603" faction="Faction.ROTclan_135"/>
+
+	<Hero id="ROTlord_607"  faction="Faction.ROTclan_136"/>
+	<Hero id="ROTlord_608"  faction="Faction.ROTclan_136"/>
+	<Hero id="ROTlord_609"  father="Hero.ROTlord_607" faction="Faction.ROTclan_136"/>
+	<Hero id="ROTlord_610"  father="Hero.ROTlord_608" faction="Faction.ROTclan_136"/>
+
+	<Hero id="ROTlord_611"  spouse="Hero.ROTlord_613" faction="Faction.ROTclan_137"/>
+	<Hero id="ROTlord_612"  faction="Faction.ROTclan_137"/>
+	<Hero id="ROTlord_613"  spouse="Hero.ROTlord_611" faction="Faction.ROTclan_137"/>
+	<Hero id="ROTlord_614"  father="Hero.ROTlord_611" faction="Faction.ROTclan_137"/>
+
+	<Hero id="ROTlord_615"  spouse="Hero.ROTlord_616" faction="Faction.ROTclan_138"/>
+	<Hero id="ROTlord_616"  spouse="Hero.ROTlord_615" faction="Faction.ROTclan_138"/>
+	<Hero id="ROTlord_617"  faction="Faction.ROTclan_138"/>
+	<Hero id="ROTlord_618"  father="Hero.ROTlord_615" faction="Faction.ROTclan_138"/>
+	
+	<Hero id="ROTlord_619"  spouse="Hero.ROTlord_620" faction="Faction.ROTclan_139"/>
+	<Hero id="ROTlord_620"  spouse="Hero.ROTlord_619" faction="Faction.ROTclan_139"/>
+	<Hero id="ROTlord_621"  father="Hero.ROTlord_619" faction="Faction.ROTclan_139"/>
+	<Hero id="ROTlord_622"  father="Hero.ROTlord_619" faction="Faction.ROTclan_139"/>
+
+	<Hero id="ROTlord_623"  spouse="Hero.ROTlord_624" faction="Faction.ROTclan_140"/>
+	<Hero id="ROTlord_624"  spouse="Hero.ROTlord_623" faction="Faction.ROTclan_140"/>
+	<Hero id="ROTlord_625"  father="Hero.ROTlord_623" faction="Faction.ROTclan_140"/>
+	<Hero id="ROTlord_626"  father="Hero.ROTlord_623" faction="Faction.ROTclan_140"/>
+
+	<Hero id="ROTlord_627"  spouse="Hero.ROTlord_628" faction="Faction.ROTclan_141"/>
+	<Hero id="ROTlord_628"  spouse="Hero.ROTlord_627" faction="Faction.ROTclan_141"/>
+	<Hero id="ROTlord_629"  father="Hero.ROTlord_627" faction="Faction.ROTclan_141"/>
+	<Hero id="ROTlord_630"  father="Hero.ROTlord_627" faction="Faction.ROTclan_141"/>
+
+	<Hero id="ROTlord_631"  spouse="Hero.ROTlord_632" faction="Faction.ROTclan_142"/>
+	<Hero id="ROTlord_632"  spouse="Hero.ROTlord_631" faction="Faction.ROTclan_142"/>
+	<Hero id="ROTlord_633"  father="Hero.ROTlord_631" faction="Faction.ROTclan_142"/>
+	<Hero id="ROTlord_634"  father="Hero.ROTlord_631" faction="Faction.ROTclan_142"/>
+
+	<Hero id="ROTlord_635"  spouse="Hero.ROTlord_636" faction="Faction.ROTclan_143"/>
+	<Hero id="ROTlord_636"  spouse="Hero.ROTlord_635" faction="Faction.ROTclan_143"/>
+	<Hero id="ROTlord_637"  father="Hero.ROTlord_635" faction="Faction.ROTclan_143"/>
+	<Hero id="ROTlord_638"  father="Hero.ROTlord_635" faction="Faction.ROTclan_143"/>
+
+	<Hero id="ROTlord_639"  spouse="Hero.ROTlord_640" faction="Faction.ROTclan_144"/>
+	<Hero id="ROTlord_640"  spouse="Hero.ROTlord_639" faction="Faction.ROTclan_144"/>
+	<Hero id="ROTlord_641"  father="Hero.ROTlord_639" faction="Faction.ROTclan_144"/>
+	<Hero id="ROTlord_642"  father="Hero.ROTlord_639" faction="Faction.ROTclan_144"/>
+
+	<Hero id="ROTlord_643"  spouse="Hero.ROTlord_644" faction="Faction.ROTclan_145"/>
+	<Hero id="ROTlord_644"  spouse="Hero.ROTlord_643" faction="Faction.ROTclan_145"/>
+	<Hero id="ROTlord_645"  father="Hero.ROTlord_643" faction="Faction.ROTclan_145"/>
+	<Hero id="ROTlord_646"  father="Hero.ROTlord_643" faction="Faction.ROTclan_145"/>
+
+	<Hero id="ROTlord_647"  spouse="Hero.ROTlord_648" faction="Faction.ROTclan_146"/>
+	<Hero id="ROTlord_648"  spouse="Hero.ROTlord_647" faction="Faction.ROTclan_146"/>
+	<Hero id="ROTlord_649"  father="Hero.ROTlord_647" faction="Faction.ROTclan_146"/>
+	<Hero id="ROTlord_650"  father="Hero.ROTlord_647" faction="Faction.ROTclan_146"/>
+	
+	
+</Heroes>
