@@ -42,6 +42,22 @@ mod-backup/
 .\scripts\upload-mod-backups.ps1 -OldSource "D:\old" -NewSource "D:\new" -FullCopy
 ```
 
+## 上传旧版（Cursor 终端，登录成功后执行）
+
+```powershell
+cd qikan
+git pull
+powershell -ExecutionPolicy Bypass -File scripts\upload-mod-backups.ps1 -OldSource "D:\old" -ModuleDataOnly
+```
+
+## 自动合并
+
+```powershell
+python scripts\merge_rot_mod.py
+```
+
+合并结果在 `mod-backup/merged/`，报告见 `mod-backup/merged/MERGE_REPORT.txt`。
+
 ## 上传完成后
 
-在 Cursor 对话里告诉我：**「old 已 push」**，并说明合并要求（例如凯特布莱克、海伊等），我会对比 `mod-backup/old` 与 `mod-backup/new` 并做合并。
+在 Cursor 对话里说 **「old 已 push」** 或 **「合并跑完了」**，Agent 会检查结果并继续微调。
