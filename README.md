@@ -42,13 +42,32 @@ mod-backup/
 .\scripts\upload-mod-backups.ps1 -OldSource "D:\old" -NewSource "D:\new" -FullCopy
 ```
 
-## 上传旧版（Cursor 终端，登录成功后执行）
+## 旧版在 D:\old — 不能拖文件夹到对话时
 
-```powershell
-cd qikan
-git pull
-powershell -ExecutionPolicy Bypass -File scripts\upload-mod-backups.ps1 -OldSource "D:\old" -ModuleDataOnly
-```
+任选 **一种**（都不用自己会 Git 命令）：
+
+### A. 双击脚本（推荐）
+
+1. 浏览器打开并 **下载** 这个文件到桌面：  
+   https://raw.githubusercontent.com/el23xg2/qikan/main/scripts/one-click-upload.bat  
+2. **双击** `one-click-upload.bat`  
+3. 等窗口显示「全部完成」  
+4. 回到 Cursor 说：**传好了**
+
+（梯子保持开启；第一次 push 可能弹出浏览器让你登录 GitHub。）
+
+### B. 传 zip（不能拖文件夹时）
+
+1. 右键 `D:\old\ModuleData`（或 `D:\old`）→ **发送到 → 压缩文件夹**  
+2. 浏览器打开：https://github.com/el23xg2/qikan/upload/main/mod-backup/old  
+3. 把 **zip 文件** 拖进网页（单文件可以传）  
+4. Commit changes → 回 Cursor 说：**zip 传好了**
+
+Agent 会在云端解压并合并。
+
+### C. 网盘链接
+
+把 zip 传到百度网盘/阿里云盘，分享链接发在对话里（需能公开下载）。
 
 ## 自动合并
 
